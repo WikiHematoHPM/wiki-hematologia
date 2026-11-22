@@ -10,8 +10,8 @@ Wiki para **docencia de residentes de medicina interna e internos de medicina** 
 | Bloque | Contenido | Estado |
 |---|---|---|
 | [Hematología benigna](benigna/index.md) | PTI, anemias (ferropénica, megaloblástica, de enfermedad crónica, hemolíticas), aplasia medular, TEV/anticoagulación, hemostasia y trombosis, citopenias | 9 páginas desarrolladas |
-| [Hemato-oncología](hemato-onco/index.md) | LLC, LMA, LLA-B >60/frágiles, **linfomas** (Hodgkin/DLBCL/folicular/manto/zona marginal/Burkitt — diagnóstico y etapificación), mieloma y gammapatías monoclonales, SMD, LMMC | 7 páginas desarrolladas; NMP y soporte oncohematológico por desarrollar |
-| [Transversal](transversal/index.md) | Laboratorio y diagnóstico, medicina transfusional, urgencias hematológicas | 3 páginas desarrolladas; trasplante y fármacos por desarrollar |
+| [Hemato-oncología](hemato-onco/index.md) | LLC, LMA, LLA-B >60/frágiles, **linfomas** (Hodgkin/DLBCL/folicular/manto/zona marginal/Burkitt — diagnóstico y etapificación), mieloma y gammapatías monoclonales (incl. amiloidosis AL y Waldenström), SMD, LMMC, neoplasias mieloproliferativas (PV, TE, mielofibrosis, LMC), soporte oncohematológico | 9 páginas desarrolladas; tratamiento de linfomas pendiente |
+| [Transversal](transversal/index.md) | Laboratorio y diagnóstico, medicina transfusional, urgencias hematológicas, scores y calculadoras | 4 páginas desarrolladas; trasplante y fármacos por desarrollar |
 
 También disponible: [Competencias docentes (mapeo CanMEDS)](competencias-docentes.md), para usar la wiki en la supervisión de residentes e internos.
 
