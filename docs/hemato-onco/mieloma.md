@@ -1,7 +1,7 @@
 # Mieloma múltiple (MM) y gammapatías monoclonales
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-20 · **Fuentes base:** guía EHA-ESMO 2021 [30] (texto completo leído, HemaSphere) para la estructura general del manejo de MM, actualizada con ensayos pivotales 2023–2025 y criterios IMWG vigentes: PERSEUS [121], IMROZ [122], AQUILA [120], CARTITUDE-4 [124], anticuerpos biespecíficos [125]–[127], R2-ISS [123] y criterios diagnósticos IMWG 2014 [117]. Página ampliada para cubrir el **espectro completo de gammapatías monoclonales** (MGUS, SMM, MM, plasmocitoma, **amiloidosis AL** y **macroglobulinemia de Waldenström**), con estadificación Mayo revisada 2012 [156] y ensayo ANDROMEDA [157] para amiloidosis AL, y criterios OMS/ICC 2022 [129][130], IPSSWM/R-IPSSWM [159][160] y ensayo ASPEN [163] para Waldenström. Las dosis exactas por ciclo y el soporte específico (enfermedad ósea, renal, infecciones) siguen **[PV]**; ver sección de Pendientes.
+    **Última revisión:** 2026-11-22 · **Fuentes base:** guía EHA-ESMO 2021 [30] (texto completo leído, HemaSphere) para la estructura general del manejo de MM, actualizada con ensayos pivotales 2023–2025 y criterios IMWG vigentes: PERSEUS [121], IMROZ [122], AQUILA [120], CARTITUDE-4 [124], anticuerpos biespecíficos [125]–[127], R2-ISS [123] y criterios diagnósticos IMWG 2014 [117]. Página ampliada para cubrir el **espectro completo de gammapatías monoclonales** (MGUS, SMM, MM, plasmocitoma, **amiloidosis AL** y **macroglobulinemia de Waldenström**), con estadificación Mayo revisada 2012 [156] y ensayo ANDROMEDA [157] para amiloidosis AL, y criterios OMS/ICC 2022 [129][130], IPSSWM/R-IPSSWM [159][160] y ensayo ASPEN [163] para Waldenström, y actualización 2026 de síndrome POEMS [183] y revisiones de enfermedades de cadenas pesadas [184][185]. Las dosis exactas por ciclo y el soporte específico (enfermedad ósea, renal, infecciones) siguen **[PV]**; ver sección de Pendientes.
 
 ## 1. Resumen rápido
 
@@ -15,6 +15,7 @@
 - **Plasmocitoma solitario** (óseo o extramedular): radioterapia local sigue siendo el tratamiento preferido, pero el riesgo de progresión a MM difiere sustancialmente entre ambas formas (ver §12) **[V-RS]**.
 - **Amiloidosis AL:** el estándar de primera línea es **daratumumab-CyBorD** (ANDROMEDA), que duplicó la tasa de respuesta hematológica completa frente a CyBorD solo (53,3 % vs 18,1 %) [157] **[V-RS]**; la estadificación de riesgo usa la **Mayo revisada 2012** (troponina T, NT-proBNP, diferencia de cadenas livianas) (ver §14) [156] **[V-RS]**.
 - **Macroglobulinemia de Waldenström:** la mutación **MYD88 L265P** está presente en ~90–95 % de los casos y orienta el tratamiento; los inhibidores de BTK (ibrutinib, zanubrutinib) y los esquemas basados en rituximab son los pilares del tratamiento de primera línea en enfermedad sintomática (ver §15) [161,163] **[V-RS]**.
+- **Síndrome POEMS:** diagnóstico con polineuropatía + clon de células plasmáticas + otro criterio mayor (lesiones escleróticas, VEGF elevado o Castleman) + ≥1 menor; radioterapia si hay plasmocitoma dominante y terapia sistémica (alquilantes, lenalidomida, trasplante autólogo) si es diseminado (ver §16) [183] **[V-RS]**.
 
 ## 2. Espectro de gammapatías monoclonales: clasificación general
 
@@ -29,7 +30,7 @@ Todas las gammapatías monoclonales derivan de un clon de células plasmáticas 
 | **Mieloma múltiple** | Variable | ≥10 % (o plasmocitoma biopsiado) | Presente (CRAB) o biomarcador SLiM positivo | Enfermedad activa, requiere tratamiento |
 | **Plasmocitoma solitario** | Ausente o mínima en suero | Médula ósea normal (<10 % clonal) | Ausente, lesión única confirmada por biopsia | ~1/3–2/3 progresan a MM según localización (ver §12) |
 
-**Amiloidosis AL** y **macroglobulinemia de Waldenström** (gammapatía IgM) se desarrollan en profundidad en §14 y §15 de esta página. Otras entidades del espectro que **no** se desarrollan aquí (remitir a wiki específica si se crea): enfermedad por depósito de cadenas livianas, síndrome POEMS, enfermedades de cadenas pesadas — todas comparten el origen en un clon de células plasmáticas (o linfoplasmocítico) pero tienen criterios diagnósticos y manejo propios [117] **[V-RS]**.
+**Amiloidosis AL**, **macroglobulinemia de Waldenström** (gammapatía IgM), **síndrome POEMS** y **enfermedades de cadenas pesadas** se desarrollan en §14–§17 de esta página. La enfermedad por depósito de cadenas livianas y las demás gammapatías de significado renal no se desarrollan aquí — todas comparten el origen en un clon de células plasmáticas (o linfoplasmocítico) pero tienen criterios diagnósticos y manejo propios [117] **[V-RS]**.
 
 ## 3. Gammapatía monoclonal de significado incierto (MGUS)
 
@@ -416,7 +417,80 @@ flowchart TD
 
 Hemograma, electroforesis/inmunofijación sérica, IgM cuantitativa y examen clínico (adenopatías, organomegalia, signos de hiperviscosidad/neuropatía) cada 3–6 meses durante tratamiento activo, y según indicación clínica en observación **[PV]** (periodicidad exacta fuera de tratamiento activo pendiente de verificación directa).
 
-## 16. Puntos clave para residentes e internos
+## 16. Síndrome POEMS
+
+El síndrome POEMS es un **síndrome paraneoplásico** grave causado por una neoplasia de células plasmáticas subyacente, habitualmente con baja carga tumoral medular [183] **[V-RS]**. El acrónimo (polineuropatía, organomegalia, endocrinopatía, proteína M, cambios cutáneos) no recoge todos los criterios: varias manifestaciones clave (lesiones óseas escleróticas, VEGF elevado, sobrecarga de volumen extravascular) no forman parte de él.
+
+### 16.1 Criterios diagnósticos [183] **[V-RS]**
+
+| Tipo | Criterio |
+|---|---|
+| **Mayores obligatorios** | 1. Polineuropatía · 2. Trastorno clonal de células plasmáticas |
+| **Otros mayores** | 3. Lesiones óseas escleróticas · 4. VEGF elevado · 5. Enfermedad de Castleman |
+| **Menores** | Organomegalia · endocrinopatía · cambios cutáneos característicos · papiledema · sobrecarga de volumen extravascular (edema, ascitis, derrame pleural) · trombocitosis |
+
+**Diagnóstico:** **3 criterios mayores**, dos de los cuales deben ser **polineuropatía y trastorno clonal de células plasmáticas**, **más ≥1 criterio menor** [183] **[V-RS]**.
+
+!!! tip "Claves para sospecharlo"
+    - Neuropatía desmielinizante sensitivo-motora progresiva **etiquetada como CIDP que no responde a inmunoglobulina IV**, en un paciente con proteína M pequeña: pensar en POEMS **[PV]**.
+    - La proteína M suele ser pequeña y de cadena liviana **lambda** en la gran mayoría de los casos; una inmunofijación negativa en suero no lo descarta del todo **[PV]**.
+    - La trombocitosis o la poliglobulia en un paciente con neuropatía y gammapatía también deben hacerlo sospechar [183] **[V-RS]** (trombocitosis como criterio menor).
+    - Buscar lesiones escleróticas con TC de baja dosis de cuerpo entero o PET-TC; la radiografía simple puede pasarlas por alto **[PV]**.
+
+### 16.2 Estratificación de riesgo
+
+No hay marcadores moleculares validados: el riesgo se basa en el **fenotipo clínico**. Son factores de mal pronóstico la **albúmina baja**, la **edad**, el **derrame pleural**, la **hipertensión pulmonar** y la **TFGe reducida** [183] **[V-RS]**.
+
+### 16.3 Tratamiento adaptado al riesgo
+
+```mermaid
+flowchart TD
+    A[POEMS confirmado] --> B{Distribución de la enfermedad}
+    B -->|Plasmocitoma dominante o<br/>1–3 lesiones escleróticas,<br/>sin compromiso medular clonal| C[Radioterapia local]
+    B -->|Lesiones escleróticas difusas<br/>o compromiso medular diseminado| D{Candidato a TAPH?}
+    D -->|Sí| E[Melfalán en dosis alta<br/>+ trasplante autólogo]
+    D -->|No| F[Terapia sistémica:<br/>lenalidomida-dexametasona<br/>o alquilantes en dosis baja]
+    C --> G[Seguimiento: VEGF, clínica,<br/>neuropatía, imagen]
+    E --> G
+    F --> G
+    A -.-> H[Soporte desde el inicio:<br/>rehabilitación, manejo de<br/>sobrecarga de volumen,<br/>endocrinopatías]
+
+    style C fill:#e8f5e9,stroke:#2e7d32
+    style E fill:#e3f2fd,stroke:#1565c0
+    style F fill:#fff3e0,stroke:#ef6c00
+```
+
+| Opción | Indicación y notas | Verificación |
+|---|---|---|
+| **Radioterapia** | Primera línea si hay **plasmocitoma dominante** (enfermedad limitada) | [183] **[V-RS]** |
+| **Alquilantes** | Pilar del tratamiento sistémico, en **dosis baja convencional** (p. ej., melfalán-dexametasona **[PV]**) o como **acondicionamiento en dosis alta** para trasplante autólogo | [183] **[V-RS]** |
+| **Lenalidomida (± dexametasona)** | Pilar del tratamiento sistémico en enfermedad diseminada | [183] **[V-RS]** |
+| **Talidomida, bortezomib** | Activos, pero su beneficio debe sopesarse frente al **riesgo de empeorar la neuropatía** | [183] **[V-RS]** |
+| **Daratumumab (combinaciones)** | Promisorio según series de casos | [183] **[V-RS]** |
+| **Corticoides** | Solo **temporizadores**; no son tratamiento definitivo | [183] **[V-RS]** |
+
+!!! warning "Evitar fármacos neurotóxicos de rutina"
+    El "esquema estándar de mieloma" no es automáticamente apropiado: bortezomib y talidomida pueden empeorar una neuropatía que ya es la principal causa de discapacidad. El reconocimiento precoz, el soporte y el tratamiento dirigido al clon dan los mejores resultados [183] **[V-RS]**.
+
+- **Seguimiento:** la mejoría neurológica es lenta (meses a años) y suele quedar por detrás de la respuesta hematológica; el VEGF se usa como marcador de actividad **[PV]**.
+
+## 17. Enfermedades de cadenas pesadas (ECP)
+
+Neoplasias B poco frecuentes que producen una **cadena pesada de inmunoglobulina monoclonal, mutada y truncada, sin cadena liviana asociada**; la detección de la cadena pesada en suero u orina **sin cadena liviana** es el hallazgo característico [184][185] **[V-RS]**. Se clasifican según la clase de cadena pesada:
+
+| Tipo | Presentación característica | Asociaciones | Verificación |
+|---|---|---|---|
+| **α (IgA)** — la más frecuente | **Malabsorción intestinal** en adulto joven de la cuenca mediterránea (forma intestinal, relacionada con el linfoma inmunoproliferativo del intestino delgado) | Linfoma de la zona marginal tipo MALT intestinal **[PV]** | [184] **[V-RS]** |
+| **γ (IgG)** | Adenopatías, hepatoesplenomegalia, síntomas B; puede detectarse como "MGUS" | Linfoma no Hodgkin B; enfermedades autoinmunes **[PV]** | [184] **[V-RS]** |
+| **μ (IgM)** — la más rara | Hepatoesplenomegalia, cuadro tipo LLC | LLC u otros linfomas B; células plasmáticas vacuoladas en médula **[PV]** | [184] **[V-RS]** |
+
+- **Diagnóstico:** la electroforesis puede no mostrar un pico claro; la **inmunofijación** con antisueros para cadenas pesadas y livianas, que muestra una cadena pesada sin cadena liviana unida, y la **biopsia del tejido afectado** son las claves. Requiere interpretación cuidadosa de laboratorio y patología [185] **[V-RS]**.
+- **Tratamiento:** depende del linfoma subyacente. En la ECP α en etapas iniciales se han usado **antibióticos** (por la posible relación con infección intestinal); en etapas avanzadas, quimioterapia tipo linfoma **[PV]**. En γ y μ se trata el linfoma B asociado; las formas asintomáticas pueden observarse **[PV]**.
+
+!!! note "Otra gammapatía con daño de órgano: síndrome de Fanconi adquirido"
+    En el adulto, el síndrome de Fanconi adquirido puede ser una complicación de una gammapatía monoclonal: la mayoría tiene MGUS o mieloma quiescente al diagnóstico, con insuficiencia renal y osteomalacia, y la quimioterapia aporta poco beneficio sobre la función renal [184] **[V-RS]**. Es un ejemplo de **gammapatía monoclonal de significado renal**: un clon "pequeño" no siempre es inocuo.
+
+## 18. Puntos clave para residentes e internos
 
 1. Pensar en el **espectro completo**: MGUS → SMM → MM activo; el diagnóstico diferencial entre SMM y MM activo depende de los criterios SLiM-CRAB, no solo del porcentaje de células plasmáticas.
 2. Todo MM sospechado: **electroforesis + inmunofijación + cadenas livianas + función renal + calcio + imagen de cuerpo entero**.
@@ -430,8 +504,10 @@ Hemograma, electroforesis/inmunofijación sérica, IgM cuantitativa y examen cl�
 10. **Tromboprofilaxis obligatoria** en todo paciente con IMiD: aspirina si bajo riesgo, HBPM/warfarina si ≥2 factores de riesgo o dexametasona alta.
 11. **Amiloidosis AL:** ante proteinuria nefrótica, insuficiencia cardíaca con ecocardiograma "brillante" (patrón infiltrativo) o neuropatía periférica inexplicada, pensar en amiloidosis AL y pedir cadenas livianas libres + biopsia; la estadificación Mayo revisada 2012 (troponina T, NT-proBNP, FLC-diff) define pronóstico y guía la intensidad del tratamiento.
 12. **Macroglobulinemia de Waldenström:** no toda IgM monoclonal con infiltración medular requiere tratamiento; las indicaciones son clínicas (síntomas, citopenias, hiperviscosidad), no solo el nivel de IgM. Confirmar *MYD88* L265P y *CXCR4* antes de elegir entre BTKi e inmunoquimioterapia.
+13. **POEMS:** ante una neuropatía desmielinizante "tipo CIDP" refractaria con proteína M lambda pequeña, buscar lesiones escleróticas, VEGF, trombocitosis y sobrecarga de volumen. Diagnóstico = polineuropatía + clon + 1 mayor adicional + ≥1 menor.
+14. **Enfermedades de cadenas pesadas:** cadena pesada monoclonal **sin** cadena liviana en suero u orina; la α se presenta como malabsorción en adultos jóvenes.
 
-## 17. Referencias de esta página
+## 19. Referencias de esta página
 
 - **[30]** Dimopoulos MA et al., EHA-ESMO 2021 (ver [lista](../referencias.md)).
 - **[31]** Palumbo A et al., IMWG 2008: tromboprofilaxis en mieloma (ver [lista](../referencias.md)).
@@ -439,8 +515,9 @@ Hemograma, electroforesis/inmunofijación sérica, IgM cuantitativa y examen cl�
 - **[129]–[130]** Clasificación OMS 5.ª ed./ICC 2022 de neoplasias linfoides (reutilizadas para WM/LPL) — ver [lista](../referencias.md).
 - **[156]–[158]** Amiloidosis AL: estadificación Mayo revisada 2012, ensayo ANDROMEDA, guías EHA-ISA de trasplante — ver [lista](../referencias.md).
 - **[159]–[165]** Macroglobulinemia de Waldenström: IPSSWM original y revisado, MYD88 L265P, NCCN WM/LPL 2024, ASPEN, guía ESMO 2018, recomendaciones IWWM-8 — ver [lista](../referencias.md).
+- **[183]** Síndrome POEMS: actualización 2026 (Dispenzieri) · **[184]–[185]** Enfermedades de cadenas pesadas — ver [lista](../referencias.md).
 
-## 18. Pendientes
+## 20. Pendientes
 
 - [ ] Dosis y esquemas exactos por ciclo (Dara-VRd, Isa-VRd, DaraVTD, DaraRd) **[PV]**.
 - [ ] Soporte: enfermedad ósea (bifosfonatos/denosumab), infecciones, vacunas, insuficiencia renal **[PV]**.
@@ -449,5 +526,7 @@ Hemograma, electroforesis/inmunofijación sérica, IgM cuantitativa y examen cl�
 - [ ] Secuenciación óptima CAR-T vs. biespecíficos vs. esquemas clásicos en recaída — evidencia en evolución activa **[PV]**.
 - [ ] Amiloidosis AL: criterios de respuesta hematológica/de órgano con umbrales exactos (consenso ISA) y dosis de melfalán por estadio renal/cardíaco — verificación directa pendiente **[PV]**.
 - [ ] Waldenström: dosis exactas de DRC/BR por ciclo, manejo de neuropatía IgM-asociada y rol de venetoclax/inhibidores de BCL2 en investigación — **[PV]**.
-- [ ] Síndrome POEMS y enfermedades de cadenas pesadas — posible página transversal separada (no desarrollados aquí).
+- [ ] POEMS: dosis de melfalán-dexametasona y lenalidomida-dexametasona, umbral de VEGF y criterios de respuesta **[PV]**.
+- [ ] Enfermedades de cadenas pesadas: tratamiento por tipo con fuente de texto completo **[PV]**.
+- [ ] Gammapatías de significado renal y clínico (incluida enfermedad por depósito de cadenas livianas) — posible página propia.
 - [ ] Cobertura GES/PAD en Chile **[PV]**.

@@ -6,6 +6,14 @@
 | 2026-11-11 | Página piloto **PTI del adulto** basada en la guía ASH 2026 (texto completo). | [1]–[5] |
 | 2026-11-11 | Página piloto **LLC** (borrador): iwCLL 2018, ESMO 2020/2024, AMPLIFY, CLL14. Texto completo de guías pendiente. | [6]–[16] |
 
+## 2026-11-22 (27) — Nueva página: Hemocromatosis y sobrecarga de hierro
+- Nueva página `benigna/sobrecarga-hierro.md`: clasificación (hemocromatosis *HFE* y no-*HFE*, sobrecarga transfusional y por eritropoyesis ineficaz, hiperferritinemia sin sobrecarga, enfermedad por ferroportina), clasificación BIOIRON 2022, algoritmo ante ferritina elevada, criterios diagnósticos EASL 2022, flebotomía con metas de ferritina, RM T2\* y quelación (deferasirox, deferoxamina, deferiprona; ensayo TELESTO).
+- Nueva fila **Metabolismo del hierro** en `benigna/index.md`; entrada en `mkdocs.yml`; vigilancia PubMed; referencias **[186]–[191]**.
+
+## 2026-11-22 (26) — Síndrome POEMS y enfermedades de cadenas pesadas en mieloma.md
+- `hemato-onco/mieloma.md`: nuevas secciones **§16 Síndrome POEMS** (criterios diagnósticos, estratificación de riesgo, algoritmo de tratamiento adaptado al riesgo, precaución con fármacos neurotóxicos) y **§17 Enfermedades de cadenas pesadas** (tipos α, γ y μ, diagnóstico por inmunofijación, síndrome de Fanconi adquirido); se renumeran Puntos clave (§18), Referencias (§19) y Pendientes (§20).
+- Índice de hemato-oncología y vigilancia PubMed actualizados; referencias **[183]–[185]**.
+
 ## 2026-11-22 (25) — Portada e índice de hemato-oncología al día
 - `docs/index.md`: el resumen de bloques ya no indica NMP y soporte oncohematológico como "por desarrollar"; se agregan amiloidosis AL/Waldenström y scores y calculadoras.
 - `hemato-onco/index.md`: la LMC enlaza a la página de neoplasias mieloproliferativas y la LPA a su sección en LMA.
