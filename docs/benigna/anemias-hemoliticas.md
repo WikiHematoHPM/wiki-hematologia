@@ -1,7 +1,7 @@
 # Anemias hemolíticas
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-12 · **Fuentes base:** Consenso Internacional AHAI (Jäger et al. 2020) [45], Barcellini & Fattizzo Blood 2021 [46], Berentsen et al. Front Immunol 2023 [47], BSH primary AIHA (Hill et al. 2017) [48], BSH esferocitosis hereditaria 2011 [49], Röth et al. NEJM 2021 (CARDINAL) [50], Hillmen et al. NEJM 2006 [51], Peffault de Latour et al. NEJM 2024 (iptacopan) [52]. **Alcance:** adultos; diagnóstico y tratamiento de las principales anemias hemolíticas autoinmunes (caliente, fría, mixta, HCF), HPN, esferocitosis hereditaria, déficit de G6PD y hemoglobinopatías (resumen). No incluye anemias hemolíticas microangiopáticas (ver MAT).
+    **Última revisión:** 2026-12-01 · **Fuentes base:** Consenso Internacional AHAI (Jäger et al. 2020) [45], Barcellini & Fattizzo Blood 2021 [46], Berentsen et al. Front Immunol 2023 [47], BSH primary AIHA (Hill et al. 2017) [48], BSH esferocitosis hereditaria 2011 [49], Röth et al. NEJM 2021 (CARDINAL) [50], Hillmen et al. NEJM 2006 [51], Peffault de Latour et al. NEJM 2024 (iptacopan) [52], consenso de expertos italianos sobre diagnóstico y monitorización de HPN (Fattizzo et al. 2026) [193]. **Alcance:** adultos; diagnóstico y tratamiento de las principales anemias hemolíticas autoinmunes (caliente, fría, mixta, HCF), HPN, esferocitosis hereditaria, déficit de G6PD y hemoglobinopatías (resumen). No incluye anemias hemolíticas microangiopáticas (ver MAT).
 
 ---
 
@@ -145,9 +145,11 @@ La HPN es un trastorno hematológico adquirido causado por mutaciones somáticas
 
 | Elemento | Detalle | Verificación |
 |---|---|---|
-| **Citometría de flujo** | FLAER (fluorescent aerolysin) + anti-CD59/CD24 en granulocitos y monocitos; identifica clones PNH ≥0.01 % | [51] **[V-RS]** |
-| **Cuándo solicitar** | Hemólisis Coombs-negativa inexplicada; trombosis en sitios inusuales; citopenias (AA, SMD); hemoglobinuria | [51] **[V-RS]** |
+| **Citometría de flujo** | FLAER (fluorescent aerolysin) + anti-CD59/CD24 en granulocitos y monocitos; identifica clones PNH ≥0.01 %. El consenso de expertos 2026 recomienda una citometría de **alta sensibilidad** (límite de cuantificación 0,01 %) en granulocitos **y** eritrocitos | [51] **[V-RS]** · [193] **[V-RS]** |
+| **Cuándo solicitar (tamizaje)** | Hemólisis Coombs-negativa inexplicada; trombosis venosa idiopática (en especial sitios atípicos); disfunción medular primaria (aplasia medular, SMD) con citopenias; hemoglobinuria; o **≥2 signos/síntomas sugerentes** | [51] **[V-RS]** · [193] **[V-RS]** |
 | **Tamaño del clon** | Clon >10 % en granulocitos generalmente asociado a hemólisis clínica; >50 % con mayor riesgo de trombosis | [51] **[V-RS]** |
+| **Evaluación basal (al diagnóstico)** | LDH (actividad de enfermedad si >1,5× LSN con signos/síntomas de HPN), riesgo trombótico, estudio de médula ósea e imágenes si hay sospecha de disfunción orgánica | [193] **[V-RS]** |
+| **Monitorización** | Hemograma y marcadores de hemólisis con frecuencia según gravedad/síntomas; reevaluación anual del tamaño del clon; nueva BMO si aparecen citopenias; educación continua sobre riesgo infeccioso y hemólisis de escape en tratamiento | [193] **[V-RS]** |
 
 ### 4.4 Algoritmo de tratamiento de HPN
 
@@ -318,7 +320,7 @@ El déficit de G6PD es la enzimopatía eritrocitaria más frecuente a nivel mund
 
 ## 11. Referencias de esta página
 
-**[45]** Jäger et al. 2020, **[46]** Barcellini & Fattizzo 2021, **[47]** Berentsen et al. 2023, **[48]** Hill et al. 2017, **[49]** Bolton-Maggs et al. 2011 (BSH EH), **[50]** Röth et al. 2021, **[51]** Hillmen et al. 2006, **[52]** Peffault de Latour et al. 2024 (ver [lista completa](../referencias.md)).
+**[45]** Jäger et al. 2020, **[46]** Barcellini & Fattizzo 2021, **[47]** Berentsen et al. 2023, **[48]** Hill et al. 2017, **[49]** Bolton-Maggs et al. 2011 (BSH EH), **[50]** Röth et al. 2021, **[51]** Hillmen et al. 2006, **[52]** Peffault de Latour et al. 2024, **[193]** Fattizzo et al. 2026, consenso de expertos italianos sobre diagnóstico y monitorización de HPN (ver [lista completa](../referencias.md)).
 
 ---
 
@@ -327,4 +329,4 @@ El déficit de G6PD es la enzimopatía eritrocitaria más frecuente a nivel mund
 - [ ] Profundizar hemoglobinopatías (drepanocitosis y talasemias) en páginas separadas.
 - [ ] Verificar disponibilidad de sutimlimab, pegcetacoplan e iptacopan en Chile (ISP/CENABAST) **[PV]**.
 - [ ] Agregar PTT/SHU como referencia cruzada con futuras páginas de MAT.
-- [ ] Leer textos completos de [45]–[52] para elevar marcas a [V-TF].
+- [ ] Leer textos completos de [45]–[52] y [193] para elevar marcas a [V-TF].
