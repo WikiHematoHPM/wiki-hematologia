@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-01 (29) — Hemocromatosis y sobrecarga de hierro verificada con texto completo
+- `benigna/sobrecarga-hierro.md`: las seis fuentes base ([186]–[191]) se leyeron completas; todas las etiquetas pasan de **[V-RS]** a **[V-TF]**.
+- **Correcciones:** las metas de flebotomía EASL son ferritina **50 µg/L** en inducción y **50–100 µg/L** en mantención (no "<50" y "<100"); umbrales de Hb EASL (<12 g/dL reducir, <11 g/dL suspender); dosis de deferoxamina según ACG (20–60 mg/kg/día en 8–24 h, 5–7 veces por semana); TELESTO sin diferencia significativa en supervivencia global (HR 0,83).
+- **Agregados:** tabla comparativa de flebotomía EASL/ACG/BSH (BSH: 20–30 µg/L y TSAT <50 %), categorías BIOIRON completas (incluye digénica y molecularmente indefinida), fenotipo de la enfermedad por ferroportina, elastografía (≤6,4 kPa), manejo de H63D/S65C, tamizaje familiar (>18 años), embarazo, eritrocitoaféresis, IBP, donación, umbral de 800 ng/mL en anemias no dependientes de transfusión, monitorización de deferasirox y discusiones sobre las discrepancias entre guías (meta de ferritina, carne roja, vigilancia de CHC en F3).
+- Quedan **[PV]**: deferasirox recubierto, umbrales TIF en talasemia, TPH, hierro por unidad transfundida y temas chilenos (GES, donación).
+- `referencias.md`: [186]–[191] marcadas como texto completo.
+
 ## 2026-12-01 (28) — Revisión mensual de novedades (diciembre 2026)
 - **Anemia ferropénica:** se incorpora la guía **ASH 2026 para el diagnóstico de la deficiencia de hierro** (Powers et al., *Blood Adv*, texto completo). Sube el umbral diagnóstico de ferritina de ≤15 a **≤30 ng/mL** en adultos no gestantes/no menstruantes y en personas que menstrúan (≤50 ng/mL si hay síntomas/factores de riesgo), y recomienda **ferritina + TSAT** (en vez de ferritina sola) en anemia de inflamación, con umbral TSAT <20 % o ferritina <100 ng/mL. No modifica el estudio de causa, tratamiento ni monitorización de respuesta, que se mantienen según BSG 2021.
 - **Anemias hemolíticas (HPN):** se incorpora el **consenso de expertos italianos 2026** sobre diagnóstico y monitorización de HPN (Fattizzo et al., *Eur J Haematol*): criterios explícitos de a quién tamizar (citometría de alta sensibilidad en hemólisis Coombs-negativa, trombosis idiopática, disfunción medular primaria o ≥2 signos/síntomas sugerentes), evaluación basal (LDH, riesgo trombótico, BMO/imágenes) y esquema de monitorización (hemograma/hemólisis periódicos, clon anual, educación sobre riesgo infeccioso).
