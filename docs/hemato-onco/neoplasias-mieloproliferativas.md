@@ -1,7 +1,7 @@
 # Neoplasias mieloproliferativas clásicas BCR::ABL1-negativas y LMC
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-20 · **Fuente base:** OMS 2022 [59], ICC 2022 [60], ELN CML 2025 [153] y 2020 [105], MIPSS70+v2.0/GIPSS (Tefferi) [142][143], EBMT/ELN alo-TPH en MF 2024 [150] · **Alcance:** adultos ≥ 18 años. Policitemia vera (PV), trombocitemia esencial (ET), mielofibrosis (primaria y secundaria post-PV/post-ET) y leucemia mieloide crónica (LMC).
+    **Última revisión:** 2026-12-01 · **Fuente base:** OMS 2022 [59], ICC 2022 [60], ELN CML 2025 [153] y 2020 [105], MIPSS70+v2.0/GIPSS (Tefferi) [142][143], EBMT/ELN alo-TPH en MF 2024 [150], RuxoBEAT 2026 (evidencia emergente, PV de primera línea) [194] · **Alcance:** adultos ≥ 18 años. Policitemia vera (PV), trombocitemia esencial (ET), mielofibrosis (primaria y secundaria post-PV/post-ET) y leucemia mieloide crónica (LMC).
 
 ---
 
@@ -143,6 +143,9 @@ flowchart TD
 | **Hidroxiurea** | 500-1500 mg/d VO, ajustar por hemograma | Citorreducción de primera línea en alto riesgo | Mielosupresión, úlceras mucocutáneas con uso prolongado | [V-RS] [96] |
 | **Ropeginterferón alfa-2b** | 100 mcg SC c/2 semanas, titulación hasta 500 mcg | Citorreducción de primera o segunda línea, especialmente en pacientes jóvenes | Basado en PROUD-PV/CONTINUATION-PV; puede reducir carga alélica de *JAK2* V617F a largo plazo | [V-RS] [152] |
 | **Ruxolitinib** | 10 mg VO c/12 h (ajustar según hemograma) | Segunda línea tras resistencia/intolerancia a hidroxiurea | RESPONSE: control de hematocrito + reducción esplénica sostenidos a 5 años en ~74 % de respondedores iniciales | [V-RS] [151] |
+
+!!! note "Evidencia emergente — ensayo RuxoBEAT (2026) [194] **[V-RS]**"
+    El ensayo aleatorizado multicéntrico **RuxoBEAT** (Koschmieder et al., *Blood Cancer J* 2026) comparó **ruxolitinib vs. mejor terapia disponible (BAT, mayoritariamente hidroxiurea) como primera línea** en PV (44 vs. 34 pacientes). El criterio principal (tasa de respuesta completa clínico-hematológica a los 6 meses) **no mostró diferencia** (2,3 % vs. 2,9 %; p = 1,000). En criterios secundarios/exploratorios, ruxolitinib fue superior en control de hematocrito, reducción de esplenomegalia, prurito y fatiga referidos por el paciente, y mayor tiempo en tratamiento, pero menos eficaz reduciendo el recuento de plaquetas; sin nuevas señales de seguridad [194] **[V-RS]**. **[PV]** — un solo ensayo con criterio principal negativo y muestra pequeña; **no cambia** el algoritmo vigente (hidroxiurea o ropeginterferón alfa-2b en primera línea, ruxolitinib reservado para segunda línea tras resistencia/intolerancia), que sigue basado en RESPONSE [151]. Se deja anotado para discusión de Pablo ante la posibilidad de un rol de ruxolitinib de primera línea en subgrupos con prurito/fatiga prominentes.
 
 ---
 
@@ -481,6 +484,7 @@ En PV/TE, el AAS a dosis baja es la base de la prevención de trombosis en todos
 | [153] | Apperley JF, et al. ELN 2025: recomendaciones de manejo de LMC (5.ª versión). *Leukemia* 2025. | Resumen |
 | [154] | Lauseker M, et al. Validación del score ELTS en LMC de fase avanzada. *Am J Hematol* 2019. | Resumen |
 | [155] | Hochhaus A, et al. ASCEMBL, seguimiento a más largo plazo: asciminib vs. bosutinib. *Leukemia* 2023. | Resumen |
+| [194] | Koschmieder S, et al. (GSG-MPN). RuxoBEAT: ruxolitinib vs. mejor terapia disponible como primera línea en PV (criterio principal negativo). *Blood Cancer J* 2026. | Resumen |
 
 ---
 

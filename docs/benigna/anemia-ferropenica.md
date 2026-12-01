@@ -1,11 +1,11 @@
 # Anemia ferropénica del adulto
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-11 · **Fuente base:** guía de la British Society of Gastroenterology 2021 sobre anemia ferropénica (IDA) en adultos [23] (texto completo leído). **Alcance:** adultos; diagnóstico, estudio de la causa y tratamiento con hierro. Embarazo, ERC e insuficiencia cardíaca se remiten a guías específicas. Las dosis son las de la guía británica; confirma presentaciones y disponibilidad locales.
+    **Última revisión:** 2026-12-01 · **Fuente base:** guía de la British Society of Gastroenterology 2021 sobre anemia ferropénica (IDA) en adultos [23] (texto completo leído); umbrales diagnósticos de ferritina actualizados según la guía **ASH 2026 para el diagnóstico de la deficiencia de hierro** [192] (texto completo leído). **Alcance:** adultos; diagnóstico, estudio de la causa y tratamiento con hierro. Embarazo, ERC e insuficiencia cardíaca se remiten a guías específicas. Las dosis son las de la guía británica; confirma presentaciones y disponibilidad locales.
 
 ## 1. Resumen rápido
 
-- La **ferritina** es el mejor marcador aislado; **<15 µg/L** es altamente específica (especificidad 0,99) y **<30 µg/L** indica depósitos bajos. Con inflamación puede estar falsamente normal; **>150 µg/L** hace improbable déficit absoluto [23] **[V-TF]**.
+- La **ferritina** es el mejor marcador aislado. La guía **ASH 2026** actualiza el umbral diagnóstico a **≤30 ng/mL** (en vez de ≤15 ng/mL) para adultos no menstruantes/no embarazadas y para personas que menstrúan; sube a **≤50 ng/mL** si hay síntomas o factores de riesgo de ferropenia [192] **[V-TF]**. Con inflamación puede estar falsamente normal; **>150 µg/L** hace improbable déficit absoluto [23] **[V-TF]**.
 - Una **respuesta a hierro con aumento de Hb ≥10 g/L en 2 semanas** sugiere fuertemente déficit absoluto de hierro [23] **[V-TF]**.
 - En **hombres y mujeres posmenopáusicas** con IDA nueva, la investigación del tubo digestivo (gastroscopia + colonoscopia) es la primera línea; ~1/3 tiene una lesión relevante y se encuentra cáncer en 8–10 % [23] **[V-TF]**.
 - **Tratamiento oral de inicio:** una tableta al día de sulfato, fumarato o gluconato ferroso (50–100 mg de hierro elemental), en ayunas [23] **[V-TF]**.
@@ -17,10 +17,13 @@
 |---|---|---|
 | Anemia | Hb bajo el límite inferior normal; OMS: <130 g/L hombres, <120 g/L mujeres no embarazadas, <110 g/L embarazo (2.º–3.er trimestre) | [23] **[V-TF]** |
 | Hipocromía/microcitosis | HCM más fiable que VCM; pierden sensibilidad en enfermedad crónica, talasemia o déficit de B12/folato | [23] **[V-TF]** |
-| Ferritina | <15 µg/L: depósitos ausentes; <30 µg/L: bajos; corte 45 µg/L: especificidad 0,92 | [23] **[V-TF]** |
+| Ferritina | BSG 2021: <15 µg/L depósitos ausentes, <30 µg/L bajos, corte 45 µg/L especificidad 0,92. **ASH 2026:** umbral diagnóstico **≤30 ng/mL** en adultos no menstruantes/no embarazadas y en personas que menstrúan (reemplaza ≤15 ng/mL); **≤50 ng/mL** si hay síntomas/signos de ferropenia o factores de riesgo (Tabla 1 ASH: EII, cirugía bariátrica, *H. pylori*, uso prolongado de IBP, dieta vegana/vegetariana, donación de sangre, entre otros); en **embarazo**, ≤30 ng/mL (recomienda explícitamente **contra** ≤15 ng/mL) y ≤50 ng/mL si hay anemia y/o factores de riesgo | [23] **[V-TF]** · [192] **[V-TF]** |
 | Saturación de transferrina | <20 % sugiere restricción de hierro; útil si se sospecha ferritina falsamente normal | [23] **[V-TF]** |
 | Microcitosis con estudio de hierro normal | Electroforesis de Hb (descartar talasemia) | [23] **[V-TF]** |
-| Déficit funcional | Inflamación crónica (ERC, IC, AR, EII): hepcidina elevada, hierro "secuestrado"; ferritina hasta 100 µg/L puede reflejar déficit con inflamación | [23] **[V-TF]** |
+| Déficit funcional (anemia de inflamación) | BSG: ferritina hasta 100 µg/L puede reflejar déficit con inflamación. **ASH 2026:** en anemia de inflamación, solicitar **ferritina + saturación de transferrina (TSAT)** en vez de ferritina sola; considerar ferropenia si **TSAT <20 %** o **ferritina <100 ng/mL**; TSAT debe extraerse en ayunas (5–9 h, incluyendo suplementos de hierro/multivitamínicos) | [23] **[V-TF]** · [192] **[V-TF]** |
+
+!!! info "Actualización ASH 2026 — umbrales diagnósticos de ferritina [192] **[V-TF]**"
+    La guía ASH 2026 (*Blood Adv* 2026;10(21):7353-7374, recomendaciones basadas en GRADE) sube el umbral diagnóstico general de ferritina de ≤15 a **≤30 ng/mL** en adultos no gestantes/no menstruantes y en personas que menstrúan, y de forma condicional recomienda **≤30 ng/mL** también en el embarazo (recomendación **fuerte contra** usar ≤15 ng/mL en gestantes). Esta página adopta el umbral ASH 2026 como el vigente; los cortes de la guía BSG 2021 [23] se mantienen como referencia secundaria y para el resto del algoritmo (estudio de causa, tratamiento, monitorización de respuesta), que ASH 2026 no modifica.
 
 ## 3. Algoritmo de estudio y tratamiento
 
@@ -80,10 +83,10 @@ flowchart TD
 
 ## 8. Referencias de esta página
 
-**[23]** BSG 2021 (ver [lista completa](../referencias.md)).
+**[23]** BSG 2021 · **[192]** ASH 2026, guía de diagnóstico de la deficiencia de hierro (ver [lista completa](../referencias.md)).
 
 ## 9. Pendientes
 
-- [ ] Guías ASH/ESH sobre IDA y hierro IV; dosis en gestación.
+- [ ] Guía ASH sobre hierro IV y manejo (la ASH 2026 incorporada cubre solo diagnóstico); dosis de hierro IV en gestación.
 - [ ] Anemia megaloblástica, anemia de enfermedad crónica (páginas separadas).
 - [ ] Contrastar presentaciones y dosis con el vademécum/ficha ISP Chile **[PV]**.

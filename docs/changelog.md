@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-01 (28) — Revisión mensual de novedades (diciembre 2026)
+- **Anemia ferropénica:** se incorpora la guía **ASH 2026 para el diagnóstico de la deficiencia de hierro** (Powers et al., *Blood Adv*, texto completo). Sube el umbral diagnóstico de ferritina de ≤15 a **≤30 ng/mL** en adultos no gestantes/no menstruantes y en personas que menstrúan (≤50 ng/mL si hay síntomas/factores de riesgo), y recomienda **ferritina + TSAT** (en vez de ferritina sola) en anemia de inflamación, con umbral TSAT <20 % o ferritina <100 ng/mL. No modifica el estudio de causa, tratamiento ni monitorización de respuesta, que se mantienen según BSG 2021.
+- **Anemias hemolíticas (HPN):** se incorpora el **consenso de expertos italianos 2026** sobre diagnóstico y monitorización de HPN (Fattizzo et al., *Eur J Haematol*): criterios explícitos de a quién tamizar (citometría de alta sensibilidad en hemólisis Coombs-negativa, trombosis idiopática, disfunción medular primaria o ≥2 signos/síntomas sugerentes), evaluación basal (LDH, riesgo trombótico, BMO/imágenes) y esquema de monitorización (hemograma/hemólisis periódicos, clon anual, educación sobre riesgo infeccioso).
+- **Neoplasias mieloproliferativas (PV):** se agrega una nota de **evidencia emergente** sobre el ensayo RuxoBEAT (Koschmieder et al., *Blood Cancer J* 2026): ruxolitinib vs. mejor terapia disponible como primera línea en PV, con criterio principal (RC clínico-hematológica a 6 meses) **negativo**; mejoras solo en criterios secundarios (hematocrito, bazo, síntomas). **No cambia** el algoritmo vigente de primera línea (hidroxiurea/ropeginterferón), que sigue basado en RESPONSE.
+- Se revisaron ~60 artículos acumulados en `docs/novedades.md` desde la última revisión mensual; el resto no cumplió las tres condiciones de la wiki (relevancia a una página existente + cambio material + calidad suficiente) — en su mayoría por ser confirmatorios de la práctica ya citada, de alcance pediátrico/veterinario, de calidad insuficiente (series de casos, cartas, erratas) o por tratarse de tratamiento de linfomas (fuera del alcance explícito de esa página). Detalle completo en la descripción del PR.
+- Referencias **[192]–[194]** añadidas; se limpia `docs/novedades.md` tras esta revisión.
+
 | Fecha | Cambio | Fuentes |
 |---|---|---|
 | 2026-11-11 | **Creación de la wiki.** Esqueleto de tres bloques, plantilla, metodología y guía de alojamiento. | — |
