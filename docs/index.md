@@ -13,7 +13,7 @@ Wiki para **docencia de residentes de medicina interna e internos de medicina** 
 | [Hemato-oncología](hemato-onco/index.md) | LLC, LMA, LLA-B >60/frágiles, **linfomas** (Hodgkin/DLBCL/folicular/manto/zona marginal/Burkitt — diagnóstico y etapificación), mieloma y gammapatías monoclonales (incl. amiloidosis AL y Waldenström), SMD, LMMC, neoplasias mieloproliferativas (PV, TE, mielofibrosis, LMC), soporte oncohematológico | 9 páginas desarrolladas; tratamiento de linfomas pendiente |
 | [Transversal](transversal/index.md) | Laboratorio y diagnóstico, medicina transfusional, urgencias hematológicas, scores y calculadoras | 4 páginas desarrolladas; trasplante y fármacos por desarrollar |
 
-También disponible: [Competencias docentes (mapeo CanMEDS)](competencias-docentes.md), para usar la wiki en la supervisión de residentes e internos.
+También disponible: [Competencias docentes (mapeo CanMEDS)](competencias-docentes.md).
 
 ## Cómo leer las páginas
 
