@@ -1,7 +1,7 @@
 # Novedades de la literatura
 
 !!! warning "Lista automática, sin revisar"
-    Generada automáticamente el **2026-12-07** desde PubMed: guías, consensos, ensayos aleatorizados y metaanálisis ingresados en los últimos **90 días** (máximo 12 por tema). **No forma parte del contenido verificado de la wiki**: es una lista de candidatos para revisar e incorporar a cada página. Los temas y consultas se definen en `scripts/vigilancia.json`.
+    Generada automáticamente el **2026-12-14** desde PubMed: guías, consensos, ensayos aleatorizados y metaanálisis ingresados en los últimos **90 días** (máximo 12 por tema). **No forma parte del contenido verificado de la wiki**: es una lista de candidatos para revisar e incorporar a cada página. Los temas y consultas se definen en `scripts/vigilancia.json`.
 
 ## Trombocitopenia inmune (PTI)
 
@@ -14,12 +14,12 @@ Página de la wiki: [Trombocitopenia inmune (PTI)](benigna/pti-adulto.md)
 - Hattab M et al. **Helicobacter pylori eradication for immune thrombocytopenia reduces non-response and raises platelet counts: Meta-analysis of randomized trials.** *Ann Hematol* 2026 Jul 28. PMID [42911235](https://pubmed.ncbi.nlm.nih.gov/42911235/) — Meta-Analysis, Systematic Review
 - LeVine DN et al. **Response to: citation clarification regarding feline eltrombopag in the ACVIM consensus statement on the treatment of immune thrombocytopenia in dogs and cats.** *J Vet Intern Med* 2026 Sep 1. PMID [42765737](https://pubmed.ncbi.nlm.nih.gov/42765737/)
 - Kuter DJ et al. **Clinical activity and safety of rilzabrutinib in patients with previously treated immune thrombocytopenia (LUNA3): results from the open-label period of a phase 3 trial.** *Lancet Haematol* 2026 Oct. PMID [42753771](https://pubmed.ncbi.nlm.nih.gov/42753771/) — Clinical Trial, Phase III, Randomized Controlled Trial, Multicenter Study
-- Kim J et al. **Citation clarification regarding feline eltrombopag in the "ACVIM consensus statement on the treatment of immune thrombocytopenia in dogs and cats".** *J Vet Intern Med* 2026 Sep 1. PMID [42725899](https://pubmed.ncbi.nlm.nih.gov/42725899/)
 
 ## Anemia ferropénica
 
 Página de la wiki: [Anemia ferropénica](benigna/anemia-ferropenica.md)
 
+- McManus L et al. **Effect of increasing lean red meat intake on iron status in physically-active females with suboptimal iron status or iron deficiency non-anaemia.** *Eur J Nutr* 2026 Dec 11. PMID [43170824](https://pubmed.ncbi.nlm.nih.gov/43170824/) — Randomized Controlled Trial
 - Hopstadius L et al. **Adherence to iron deficiency testing and treatment guidelines in heart failure: a population-based study from a Swedish region.** *Int J Cardiol Cardiovasc Risk Prev* 2026 Dec. PMID [43141078](https://pubmed.ncbi.nlm.nih.gov/43141078/)
 - Piotrowski B et al. **Delivery of perioperative iron deficiency anaemia educational cases using National Guidelines and large language models.** *Transfus Med* 2026 Dec 1. PMID [43117144](https://pubmed.ncbi.nlm.nih.gov/43117144/)
 - Mubarika M et al. **Comparative efficacy and safety of oral iron polymaltose complex vs. ferrous sulphate in the treatment of pediatric iron deficiency anemia: a systematic review, meta-analysis and trial sequential analysis.** *BMC Pediatr* 2026 Aug 24. PMID [43052861](https://pubmed.ncbi.nlm.nih.gov/43052861/) — Systematic Review, Meta-Analysis, Comparative Study
@@ -42,7 +42,7 @@ Página de la wiki: [Anemia megaloblástica (B12/folato)](benigna/anemia-megalob
 
 Página de la wiki: [Anemias hemolíticas](benigna/anemias-hemoliticas.md)
 
-*Sin artículos nuevos en este período.*
+- Calado RT et al. **IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria.** *Am J Hematol* 2026 Dec 9. PMID [43158024](https://pubmed.ncbi.nlm.nih.gov/43158024/) — Review
 
 ## Aplasia medular
 
@@ -60,20 +60,18 @@ Página de la wiki: [TEV y anticoagulación](benigna/tev-anticoagulacion.md)
 - Mohammad HR et al. **A comparison of the efficacy and safety of direct oral anticoagulants with low molecular weight heparin for venous thromboembolism prophylaxis after total hip arthroplasty : a systematic review and meta-analysis.** *Bone Joint J* 2026 Nov 1. PMID [42966367](https://pubmed.ncbi.nlm.nih.gov/42966367/) — Systematic Review, Meta-Analysis, Comparative Study
 - Ahmed K et al. **A Paradigm Shift of Acute Pulmonary Embolism Management From an Old Classification System to a Novel A-E Approach From 2026 American Heart Association Guideline.** *Br J Hosp Med (Lond)* 2026 Sep 10. PMID [42812096](https://pubmed.ncbi.nlm.nih.gov/42812096/) — Editorial
 - Fei C et al. **Formation and Development of Deep Vein Thrombosis in Hip Fracture Patients With and Without Anticoagulation.** *Clin Appl Thromb Hemost* 2026 Jan-Dec. PMID [42747331](https://pubmed.ncbi.nlm.nih.gov/42747331/) — Randomized Controlled Trial
-- Wu YJ et al. **Direct oral anticoagulants versus low-molecular-weight heparin in Asian patients with cancer-associated venous thromboembolism: A systematic review and meta-analysis.** *Thromb Res* 2026 Sep. PMID [42721543](https://pubmed.ncbi.nlm.nih.gov/42721543/) — Systematic Review, Meta-Analysis
 
 ## Hemostasia y trombosis
 
 Página de la wiki: [Hemostasia y trombosis](benigna/hemostasia-trombosis.md)
 
+- Neupane A et al. **Decreased Bone Mineral Density in the Setting of Hemophilia: Pathophysiology, Current Screening Guidelines, Advances in Treatment, and Future Directions.** *Adv Hematol* 2026. PMID [43157660](https://pubmed.ncbi.nlm.nih.gov/43157660/) — Review
 - Bavinck AP et al. **Coagulation Testing Practices and Guideline Adherence in Hemophilia A: A Retrospective Quality Assessment of a Dutch Expertise Hemophilia Treatment Center.** *Haemophilia* 2026 Nov 1. PMID [42968530](https://pubmed.ncbi.nlm.nih.gov/42968530/)
 - Zhang L et al. **Managing Pediatric Acquired Hemophilia A When Guideline-Recommended Bypassing Agents Are Unavailable: A Case Report.** *J Clin Med* 2026 Oct 12. PMID [42941373](https://pubmed.ncbi.nlm.nih.gov/42941373/) — Case Reports
 - Lindsley K et al. **Bleeding events in people with hemophilia B on prophylactic factor IX treatment: a systematic review and meta-analysis.** *Res Pract Thromb Haemost* 2026 Oct. PMID [42910129](https://pubmed.ncbi.nlm.nih.gov/42910129/) — Systematic Review, Meta-Analysis
 - Jiménez-Yuste V et al. **Denecimig (Mim8) prophylaxis over 52 weeks in adolescents and adults with hemophilia A: FRONTIER2 extension study.** *Res Pract Thromb Haemost* 2026 Aug. PMID [42824064](https://pubmed.ncbi.nlm.nih.gov/42824064/) — Clinical Trial, Phase III, Multicenter Study, Randomized Controlled Trial
 - Wendt R et al. **Clinical Practice Guideline: The Diagnosis, Treatment, and Follow-Up Management of Thrombotic Thrombocytopenic Purpura.** *Dtsch Arztebl Int* 2026 Nov 27. PMID [42808878](https://pubmed.ncbi.nlm.nih.gov/42808878/) — Practice Guideline
 - Maryam B et al. **Heparin-induced thrombocytopenia in patients with mechanical circulatory support: a systematic review and meta-analysis.** *Res Pract Thromb Haemost* 2026 Jul. PMID [42751504](https://pubmed.ncbi.nlm.nih.gov/42751504/) — Systematic Review, Meta-Analysis
-- Srivastava A et al. **Recommendations for harmonizing definition, recording, and reporting of the annual bleeding rate in hemophilia: communication from the ISTH SSC Subcommittee on Factor VIII, Factor IX and Rare Coagulation Disorders.** *J Thromb Haemost* 2026 Dec. PMID [42716226](https://pubmed.ncbi.nlm.nih.gov/42716226/) — Review, Practice Guideline
-- Croteau SE et al. **Assessment of documentation and reporting methods for annual bleeding rate in hemophilia clinical trials: communication from the ISTH SSC Subcommittee on Factor VIII, Factor IX, and Rare Coagulation Disorders.** *J Thromb Haemost* 2026 Dec. PMID [42716225](https://pubmed.ncbi.nlm.nih.gov/42716225/) — Review, Practice Guideline
 
 ## Linfomas
 
@@ -85,12 +83,12 @@ Página de la wiki: [Linfomas](hemato-onco/linfomas.md)
 - Khan I et al. **Efficacy of rituximab plus lenalidomide regimens in follicular lymphoma: a meta-analysis of randomized controlled trials.** *Ann Hematol* 2026 Aug 28. PMID [43069265](https://pubmed.ncbi.nlm.nih.gov/43069265/) — Meta-Analysis, Systematic Review, Review
 - Perks J et al. **Establishing non-inferiority of rituximab plus lenalidomide in the treatment of advanced previously untreated follicular lymphoma.** *BMC Cancer* 2026 Aug 29. PMID [43069117](https://pubmed.ncbi.nlm.nih.gov/43069117/) — Equivalence Trial
 - Matarasso Greenfeld S et al. **Lenalidomide and rituximab for relapsed/refractory follicular lymphoma: a systematic review and meta-analysis.** *Blood Cancer J* 2026 Aug 21. PMID [43039893](https://pubmed.ncbi.nlm.nih.gov/43039893/) — Systematic Review, Meta-Analysis
+- Zinzani PL et al. **Zanubrutinib Plus Obinutuzumab Versus Obinutuzumab Monotherapy in Patients with Relapsed or Refractory Follicular Lymphoma: Final Analysis of the Phase 2 ROSEWOOD Study.** *Target Oncol* 2026 Nov. PMID [42975620](https://pubmed.ncbi.nlm.nih.gov/42975620/) — Clinical Trial, Phase II, Randomized Controlled Trial
 - Ladetto M et al. **Newly diagnosed and relapsed follicular lymphoma: EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up.** *Hemasphere* 2026 Oct. PMID [42903357](https://pubmed.ncbi.nlm.nih.gov/42903357/)
 - Martinez Alcala R et al. **Immunohistochemistry for c-MET, HLA class II, and CD68 does not show prognostic value in early-stage classic Hodgkin lymphoma patients in the EORTC-GELA H9 intergroup randomised trial.** *PLoS One* 2026. PMID [42848781](https://pubmed.ncbi.nlm.nih.gov/42848781/) — Randomized Controlled Trial
 - Candreva H et al. **Rituximab Versus Watchful Waiting for Asymptomatic Advanced-Stage Low-Tumor-Burden Follicular Lymphoma: A Systematic Review and Meta-Analysis.** *Clin Lymphoma Myeloma Leuk* 2026 Nov. PMID [42844116](https://pubmed.ncbi.nlm.nih.gov/42844116/) — Systematic Review, Meta-Analysis
 - Reyes J et al. **Febrile neutropenia in adults with diffuse large B-cell lymphoma receiving first-line R-CHOP-based therapy: a systematic review and meta-analysis of observational and trial evidence.** *Support Care Cancer* 2026 Oct 6. PMID [42839187](https://pubmed.ncbi.nlm.nih.gov/42839187/) — Systematic Review, Meta-Analysis
 - Shah BD et al. **Clinical, economic, and quality-of-life outcomes of brexucabtagene autoleucel for the treatment of relapsed/refractory mantle cell lymphoma and B-cell acute lymphoblastic leukemia: A systematic literature review and meta-analysis.** *J Manag Care Spec Pharm* 2026 Oct. PMID [42808549](https://pubmed.ncbi.nlm.nih.gov/42808549/) — Systematic Review, Meta-Analysis
-- Hagiwara S et al. **Impact of resolved hepatitis B virus infection on clinical outcomes in patients with diffuse large B-cell lymphoma: a supplementary analysis of JCOG0601.** *Int J Hematol* 2026 Nov. PMID [42801438](https://pubmed.ncbi.nlm.nih.gov/42801438/) — Clinical Trial, Phase II, Clinical Trial, Phase III, Randomized Controlled Trial
 
 ## Leucemia linfocítica crónica (LLC)
 
@@ -106,6 +104,7 @@ Página de la wiki: [Leucemia linfocítica crónica (LLC)](hemato-onco/llc.md)
 
 Página de la wiki: [Leucemia mieloide aguda (LMA)](hemato-onco/lma.md)
 
+- Döhner H et al. **2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults.** *Blood* 2026 Dec 11. PMID [43170817](https://pubmed.ncbi.nlm.nih.gov/43170817/)
 - Xu Y et al. **Efficacy and safety of the cladribine, idarubicin, and cytarabine regimen for treating acute myeloid leukemia: a systematic review and single-arm meta-analysis.** *Daru* 2026 Nov 9. PMID [43002273](https://pubmed.ncbi.nlm.nih.gov/43002273/) — Meta-Analysis, Systematic Review
 - Pigneux A et al. **Eltrombopag during induction chemotherapy in older patients with newly diagnosed acute myeloid leukemia is safe and reduces platelet transfusion requirements: The EPAG-2015 French Innovative Leukemia Organization phase 2 randomized trial.** *Cancer* 2026 Nov 1. PMID [42963911](https://pubmed.ncbi.nlm.nih.gov/42963911/) — Clinical Trial, Phase II, Randomized Controlled Trial, Multicenter Study
 - De la Garza-Salazar F et al. **Clinical outcomes with azole and other CYP3A4 inhibitor coadministration during venetoclax plus azacitidine or decitabine therapy in newly diagnosed acute myeloid leukemia: a systematic review and meta-analysis.** *Leuk Lymphoma* 2026 Oct. PMID [42842734](https://pubmed.ncbi.nlm.nih.gov/42842734/) — Systematic Review, Meta-Analysis, Review
@@ -123,6 +122,9 @@ Página de la wiki: [Leucemia linfoblástica aguda (LLA)](hemato-onco/lla.md)
 
 Página de la wiki: [Mieloma múltiple y gammapatías monoclonales](hemato-onco/mieloma.md)
 
+- An G et al. **Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.** *J Hematol Oncol* 2026 Dec 13. PMID [43181799](https://pubmed.ncbi.nlm.nih.gov/43181799/)
+- Corona M et al. **Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models.** *Leukemia* 2026 Dec 9. PMID [43161289](https://pubmed.ncbi.nlm.nih.gov/43161289/)
+- Hannon B et al. **Early outpatient palliative care for patients with multiple myeloma: a randomized pilot study.** *Support Care Cancer* 2026 Dec 9. PMID [43158897](https://pubmed.ncbi.nlm.nih.gov/43158897/) — Randomized Controlled Trial
 - Sonneveld P et al. **Patient-reported outcomes in patients with newly diagnosed multiple myeloma receiving daratumumab plus bortezomib, lenalidomide, and dexamethasone (PERSEUS and CEPHEUS): a post-hoc analysis of two randomised, open-label, multicentre, phase 3 studies.** *Lancet Haematol* 2026 Dec. PMID [43132067](https://pubmed.ncbi.nlm.nih.gov/43132067/) — Multicenter Study, Clinical Trial, Phase III, Randomized Controlled Trial
 - Cook G et al. **Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients with newly diagnosed multiple myeloma (UKMRA-Myeloma XIV (FiTNEss) trial): primary analysis of a multicentre, open-label, randomised, phase 3 trial.** *Lancet Haematol* 2026 Dec. PMID [43132066](https://pubmed.ncbi.nlm.nih.gov/43132066/) — Randomized Controlled Trial, Clinical Trial, Phase III, Multicenter Study
 - Byun JM et al. **Ataxia and Balance Disorders Associated With GPRC5D-Directed Therapies in Relapsed/Refractory Multiple Myeloma: A Case Series With Practical Recommendations for Management.** *Clin Lymphoma Myeloma Leuk* 2026 Oct 27. PMID [43078705](https://pubmed.ncbi.nlm.nih.gov/43078705/) — Case Reports
@@ -132,9 +134,6 @@ Página de la wiki: [Mieloma múltiple y gammapatías monoclonales](hemato-onco/
 - Strelau M et al. **Challenges of Conducting a Feasibility Pilot Randomized Controlled Trial During COVID-19 Restrictions: Rivaroxaban Versus Acetyl Salicylic Acid in Patients with Multiple Myeloma on Lenalidomide-Based Therapy (RithMM).** *Curr Oncol* 2026 Oct 20. PMID [42930200](https://pubmed.ncbi.nlm.nih.gov/42930200/) — Randomized Controlled Trial
 - Perrot A et al. **IFM 2026 Recommendations for First-line Treatment of Newly Diagnosed Multiple Myeloma.** *Clin Lymphoma Myeloma Leuk* 2026 Dec. PMID [42888080](https://pubmed.ncbi.nlm.nih.gov/42888080/) — Review
 - Ji J et al. **Efficacy and specific toxicity profiles of GPRC5D- versus BCMA-targeted bispecific antibodies in relapsed/refractory multiple myeloma: a meta-analysis of clinical trials and real-world studies.** *Front Immunol* 2026. PMID [42871283](https://pubmed.ncbi.nlm.nih.gov/42871283/) — Meta-Analysis, Systematic Review, Research Support, Non-U.S. Gov't
-- Nina W et al. **Plerixafor and G-CSF Versus Placebo and G-CSF in Moderately Mobilizing Patients With Multiple Myeloma to Optimize Hematopoietic Stem Cell Collection Results (OPTIMIZE).** *J Clin Apher* 2026 Oct. PMID [42864656](https://pubmed.ncbi.nlm.nih.gov/42864656/) — Randomized Controlled Trial
-- IFM Supportive Care Working Group et al. **Supportive Care in Multiple Myeloma: Evidence-Based Recommendations From the Intergroupe Francophone du Myélome (IFM).** *Clin Lymphoma Myeloma Leuk* 2026 Nov. PMID [42864252](https://pubmed.ncbi.nlm.nih.gov/42864252/) — Review
-- Merz M et al. **T-cell-redirecting therapies in early relapsed multiple myeloma: a systematic review and network meta-analysis.** *J Hematol Oncol* 2026 Oct 7. PMID [42844619](https://pubmed.ncbi.nlm.nih.gov/42844619/) — Systematic Review, Network Meta-Analysis, Research Support, Non-U.S. Gov't
 
 ## Amiloidosis AL
 
@@ -170,7 +169,7 @@ Página de la wiki: [Leucemia mielomonocítica crónica (LMMC)](hemato-onco/lmmc
 
 Página de la wiki: [Medicina transfusional](transversal/medicina-transfusional.md)
 
-- Aminaho EM et al. **Restrictive versus liberal red blood cell transfusion thresholds in haemodynamically stable adults: explaining variability in patient blood management guidelines.** *Transfus Apher Sci* 2026 Nov 1. PMID [42998532](https://pubmed.ncbi.nlm.nih.gov/42998532/) — Review
+- Aminaho EM et al. **Restrictive versus liberal red blood cell transfusion thresholds in haemodynamically stable adults: explaining variability in patient blood management guidelines.** *Transfus Apher Sci* 2026 Dec. PMID [42998532](https://pubmed.ncbi.nlm.nih.gov/42998532/) — Review
 - Pigneux A et al. **Eltrombopag during induction chemotherapy in older patients with newly diagnosed acute myeloid leukemia is safe and reduces platelet transfusion requirements: The EPAG-2015 French Innovative Leukemia Organization phase 2 randomized trial.** *Cancer* 2026 Nov 1. PMID [42963911](https://pubmed.ncbi.nlm.nih.gov/42963911/) — Clinical Trial, Phase II, Randomized Controlled Trial, Multicenter Study
 - Obi OS et al. **Impact of red blood cell transfusion on clinical outcomes after cardiovascular surgery: a reconstructed time-to-event meta-analysis.** *J Cardiothorac Surg* 2026 Jul 29. PMID [42934787](https://pubmed.ncbi.nlm.nih.gov/42934787/) — Meta-Analysis, Systematic Review
 - Katumba AM et al. **Red blood cell transfusion to treat or prevent complications in sickle cell disease: an overview of Cochrane reviews.** *Cochrane Database Syst Rev* 2026 Sep 24. PMID [42781846](https://pubmed.ncbi.nlm.nih.gov/42781846/) — Systematic Review, Meta-Analysis
@@ -220,3 +219,4 @@ Página de la wiki: [Neoplasias mieloproliferativas (PV/TE/MF/LMC)](hemato-onco/
 
 - Lee SE et al. **Establishing consensus-based recommendations on first-line ruxolitinib failure and transition for myelofibrosis in Korea: A modified Delphi study.** *Ther Adv Hematol* 2026. PMID [43135339](https://pubmed.ncbi.nlm.nih.gov/43135339/)
 - Koschmieder S et al. **Firstline treatment with ruxolitinib versus best available therapy in patients with polycythemia vera: results from the randomized RuxoBEAT trial.** *Blood Cancer J* 2026 Oct 22. PMID [42918761](https://pubmed.ncbi.nlm.nih.gov/42918761/) — Randomized Controlled Trial, Multicenter Study
+- Kuykendall AT et al. **VERIFY: A Phase III Trial of Rusfertide Versus Placebo in Phlebotomy-Dependent Patients With Polycythemia Vera Receiving Standard-of-Care Therapy.** *J Clin Oncol* 2026 Dec 10. PMID [42868322](https://pubmed.ncbi.nlm.nih.gov/42868322/) — Clinical Trial, Phase III, Randomized Controlled Trial, Multicenter Study
