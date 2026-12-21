@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 2026-12-21 (30) — Anemia ferropénica: comparación hierro oral vs endovenoso
+- `benigna/anemia-ferropenica.md`: nueva subsección **§4.1–4.5** con algoritmo de elección de vía, comparación general, indicaciones, dosis y esquemas (oral y endovenoso, con presentaciones de hierro elemental y tiempos de infusión) y efectos secundarios y complicaciones. Resumen rápido, puntos clave y autoevaluación actualizados.
+- Fuentes: guía BSG 2021 [23] (texto completo) y ensayo PHOSPHARE-IBD [195] (texto completo; hipofosfatemia 51,0 % con carboximaltosa vs 8,3 % con derisomaltosa a 35 días, con eficacia hematológica equivalente); dos ensayos de hierro oral en días alternos [196][197] (resumen), realizados en mujeres con depleción de hierro y no en anemia establecida.
+- Quedan **[PV]**: fórmula de Ganzoni, vía de elección en embarazo, extravasación, contraindicaciones adicionales, y disponibilidad/costo en Chile.
+- Referencias **[195]–[197]** añadidas.
+
 ## 2026-12-01 (29) — Hemocromatosis y sobrecarga de hierro verificada con texto completo
 - `benigna/sobrecarga-hierro.md`: las seis fuentes base ([186]–[191]) se leyeron completas; todas las etiquetas pasan de **[V-RS]** a **[V-TF]**.
 - **Correcciones:** las metas de flebotomía EASL son ferritina **50 µg/L** en inducción y **50–100 µg/L** en mantención (no "<50" y "<100"); umbrales de Hb EASL (<12 g/dL reducir, <11 g/dL suspender); dosis de deferoxamina según ACG (20–60 mg/kg/día en 8–24 h, 5–7 veces por semana); TELESTO sin diferencia significativa en supervivencia global (HR 0,83).
