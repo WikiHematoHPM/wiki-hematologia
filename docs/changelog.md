@@ -5,6 +5,7 @@
 - Fuentes: guía BSG 2021 [23] (texto completo) y ensayo PHOSPHARE-IBD [195] (texto completo; hipofosfatemia 51,0 % con carboximaltosa vs 8,3 % con derisomaltosa a 35 días, con eficacia hematológica equivalente); dos ensayos de hierro oral en días alternos [196][197] (resumen), realizados en mujeres con depleción de hierro y no en anemia establecida.
 - Quedan **[PV]**: fórmula de Ganzoni, vía de elección en embarazo, extravasación, contraindicaciones adicionales, y disponibilidad/costo en Chile.
 - Referencias **[195]–[197]** añadidas.
+- Guía ASH 2026 [192] releída desde el PDF original: se añade la tabla de sensibilidad/especificidad por umbral de ferritina y las prevalencias; los umbrales ya incorporados coinciden con el texto.
 
 ## 2026-12-01 (29) — Hemocromatosis y sobrecarga de hierro verificada con texto completo
 - `benigna/sobrecarga-hierro.md`: las seis fuentes base ([186]–[191]) se leyeron completas; todas las etiquetas pasan de **[V-RS]** a **[V-TF]**.

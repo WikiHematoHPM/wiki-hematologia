@@ -26,6 +26,18 @@
 !!! info "Actualización ASH 2026 — umbrales diagnósticos de ferritina [192] **[V-TF]**"
     La guía ASH 2026 (*Blood Adv* 2026;10(21):7353-7374, recomendaciones basadas en GRADE) sube el umbral diagnóstico general de ferritina de ≤15 a **≤30 ng/mL** en adultos no gestantes/no menstruantes y en personas que menstrúan, y de forma condicional recomienda **≤30 ng/mL** también en el embarazo (recomendación **fuerte contra** usar ≤15 ng/mL en gestantes). Esta página adopta el umbral ASH 2026 como el vigente; los cortes de la guía BSG 2021 [23] se mantienen como referencia secundaria y para el resto del algoritmo (estudio de causa, tratamiento, monitorización de respuesta), que ASH 2026 no modifica.
 
+**Rendimiento diagnóstico de los umbrales (ASH 2026, metanálisis de 17 estudios transversales, n = 5327; referencia: tinción de hierro en médula ósea) [192] **[V-TF]**:**
+
+| Umbral de ferritina | Sensibilidad | Especificidad | Comentario del panel |
+|---|---|---|---|
+| ≤15 ng/mL | 0,41 | 0,99 | Deja sin diagnosticar a más de la mitad de las personas con ferropenia |
+| **≤30 ng/mL** | **0,67** | **0,96** | Mejor equilibrio entre falsos negativos y falsos positivos |
+| ≤50 ng/mL | 0,89 | 0,86 | Más falsos positivos (estudio y hierro innecesarios); se reserva para síntomas, factores de riesgo, menorragia, cirugía o embarazo planificado |
+| Inflamación: ferritina <100 ng/mL sola | 0,38 | 0,88 | — |
+| Inflamación: ferritina <100 ng/mL **o** TSAT <20 % | 0,91 | 0,70 | Base de la recomendación de pedir ambas (evidencia de certeza muy baja) |
+
+Prevalencia global estimada de ferropenia en las revisiones de la guía (datos no publicados de los autores): adultos no menstruantes/no gestantes 16 %, personas que menstrúan 27 %, gestantes 37 %, niños de 9 meses a 4 años 30 %. Las recomendaciones son condicionales y de certeza baja a muy baja; los propios autores señalan la falta de ensayos que comparen desenlaces según el umbral. **Esta guía solo trata el diagnóstico, no el tratamiento** [192] **[V-TF]**.
+
 ## 3. Algoritmo de estudio y tratamiento
 
 ```mermaid
@@ -152,7 +164,7 @@ Recomendación formal BSG: considerar hierro parenteral cuando el oral esté **c
 | **Frecuente** | **Digestivos:** náuseas, diarrea, constipación; deposiciones oscuras. Más frecuentes que con placebo (OR 2,32; IC 95 % 1,74–3,08) y que con hierro parenteral (OR 3,05; IC 95 % 2,07–4,48). Sin relación dosis-efecto entre 50 y 400 mg | Cefalea, náuseas, artralgias y nasofaringitis en el ensayo PHOSPHARE-IBD, con frecuencia similar entre formulaciones (eventos adversos 92 % vs 90 %) | [23][195] **[V-TF]** |
 | **Reacciones agudas** | No | **Hipersensibilidad/infusión (≈0,5 %)**, más que oral o placebo; en PHOSPHARE-IBD, dos pacientes con derisomaltosa suspendieron la infusión por hipotensión no grave. Las reacciones **graves** son poco frecuentes y de tasa similar a la vía oral | [23][195] **[V-TF]** |
 | **Metabólica** | No | **Hipofosfatemia** (descrita con todas las formulaciones): carboximaltosa 58 % vs derisomaltosa 4 % vs sacarato 1 % | [23] **[V-TF]** |
-| **Infección** | No | Precaución en infección activa; sin aumento significativo de infecciones clínicamente importantes en los estudios. **No usar con bacteriemia** | [23] **[V-TF]** |
+| **Infección** | No | Precaución en infección activa; sin aumento significativo de infecciones clínicamente importantes en los estudios (la ASH 2026 cita un metanálisis sin mayor riesgo de eventos adversos graves ni infecciones con hierro IV, certeza baja). **No usar con bacteriemia** | [23][192] **[V-TF]** |
 | **Adherencia/abandono** | Hasta 40 % en estudios observacionales | Menor (0–18 % en ensayos) | [23] **[V-TF]** |
 | **Interacciones** | Menor absorción con alimentos (hasta −75 %), té, café, calcio, antiácidos, IPP; el hierro mancha las heces y puede dificultar la colonoscopia (suspender antes de la preparación) | No aplica | [23] **[V-TF]** |
 | **Complicación rara** | — | **Osteomalacia hipofosfatémica** tras carboximaltosa en uso repetido o prolongado; la MHRA (2020) recomienda **medir fosfato** en pacientes con factores de riesgo o con infusiones múltiples/prolongadas de dosis altas | [23][195] **[V-TF]** |
