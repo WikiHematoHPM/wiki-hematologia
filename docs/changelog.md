@@ -10,6 +10,8 @@
 - **Megaloblástica:** precisada la pauta de hidroxocobalamina con clínica neurológica.
 - Apunte visual de hemocromatosis y sobrecarga de hierro.
 - Apunte visual de tromboembolismo venoso (TVP/EP).
+- Apunte visual de hemostasia y trombosis.
+- Corrección del score PLASMIC (criterio de hemólisis y porcentajes de riesgo, en la página y la calculadora) y del DOI de [85].
 
 ## 2026-12-21 (30) — Anemia ferropénica: comparación hierro oral vs endovenoso
 - `benigna/anemia-ferropenica.md`: nueva subsección **§4.1–4.5** con algoritmo de elección de vía, comparación general, indicaciones, dosis y esquemas (oral y endovenoso, con presentaciones de hierro elemental y tiempos de infusión) y efectos secundarios y complicaciones. Resumen rápido, puntos clave y autoevaluación actualizados.

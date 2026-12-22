@@ -5,6 +5,12 @@
 
 ---
 
+## Apunte visual
+
+![Apunte visual: hemostasia y trombosis](../img/apuntes/hemostasia-trombosis.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/hemostasia-trombosis.png){ download }
+
 ## 1. Resumen rápido
 
 - La hemostasia se entiende mejor con el **modelo celular** (iniciación → amplificación → propagación) que con la cascada clásica; el factor tisular y las plaquetas activadas son las plataformas clave [V-RS] [83].
@@ -100,16 +106,18 @@ Guías **ASH/ISTH/NHF/WFH 2021** [75][76]:
 | Parámetro | 1 punto si cumple |
 |---|---|
 | **P**laquetas < 30 × 10⁹/L | Sí |
-| Hemo**L**ysis (reticulocitos > 2,5 %, haptoglobina indetectable o LDH > 2× LSN) | Sí |
+| Hemo**L**ysis (reticulocitos > 2,5 %, haptoglobina indetectable o bilirrubina indirecta > 2 mg/dL) | Sí |
 | Sin c**A**ncer activo | Sí |
 | Sin tra**S**plante de órgano o CPH | Sí |
 | VC**M** < 90 fL | Sí |
 | **I**NR < 1,5 | Sí |
 | **C**reatinina < 2 mg/dL | Sí |
 
-- **0–4:** riesgo bajo (4 %) → buscar diagnóstico alternativo.
-- **5:** riesgo intermedio (57 %) → solicitar ADAMTS13, considerar recambio plasmático.
-- **6–7:** riesgo alto (> 90 %) → iniciar recambio plasmático y solicitar ADAMTS13.
+- **0–4:** riesgo bajo (0–4 %) → buscar diagnóstico alternativo.
+- **5:** riesgo intermedio (5–24 %) → solicitar ADAMTS13, considerar recambio plasmático.
+- **6–7:** riesgo alto (62–82 %) → iniciar recambio plasmático y solicitar ADAMTS13.
+
+Los porcentajes de riesgo provienen de una [tabla de revisión](https://pmc.ncbi.nlm.nih.gov/articles/PMC6332733/table/rth212160-tbl-0001), no del resumen de [85].
 
 Sensibilidad 85–92 %, especificidad 89–92 %, c-estadístico 0,88–0,94 en validaciones externas [V-RS] [85].
 

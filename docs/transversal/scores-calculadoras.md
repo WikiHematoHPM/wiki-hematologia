@@ -285,9 +285,9 @@ Las tablas completas y la conducta según el puntaje están en [Hemostasia y tro
 
 **PLASMIC** [85]: 0–4 bajo · 5 intermedio · 6–7 alto.
 
-<div class="calc" data-bands='[[4,"riesgo bajo (≈4 %): buscar diagnóstico alternativo"],[5,"riesgo intermedio (≈57 %): ADAMTS13, considerar recambio plasmático"],[99,"riesgo alto (&gt;90 %): recambio plasmático y ADAMTS13"]]'>
+<div class="calc" data-bands='[[4,"riesgo bajo (0–4 %): buscar diagnóstico alternativo"],[5,"riesgo intermedio (5–24 %): ADAMTS13, considerar recambio plasmático"],[99,"riesgo alto (62–82 %): recambio plasmático y ADAMTS13"]]'>
 <label><input type="checkbox" data-pts="1"> Plaquetas &lt;30 × 10⁹/L <span class="pts">+1</span></label>
-<label><input type="checkbox" data-pts="1"> Hemólisis (reticulocitos &gt;2,5 %, haptoglobina indetectable o LDH &gt;2× LSN) <span class="pts">+1</span></label>
+<label><input type="checkbox" data-pts="1"> Hemólisis (reticulocitos &gt;2,5 %, haptoglobina indetectable o bilirrubina indirecta &gt;2 mg/dL) <span class="pts">+1</span></label>
 <label><input type="checkbox" data-pts="1"> Sin cáncer activo <span class="pts">+1</span></label>
 <label><input type="checkbox" data-pts="1"> Sin trasplante de órgano o de progenitores <span class="pts">+1</span></label>
 <label><input type="checkbox" data-pts="1"> VCM &lt;90 fL <span class="pts">+1</span></label>
