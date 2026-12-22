@@ -1,7 +1,13 @@
 # Anemia de enfermedad crónica (anemia de la inflamación)
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-11 · **Fuentes base:** Nemeth & Ganz — Anemia of Inflammation (Hematol Oncol Clin North Am, 2014) [43] **[V-RS]**; Weiss et al. — Anemia of chronic disease / iron deficiency (Blood, 2019) [44] **[V-RS]**; Camaschella — Iron-Deficiency Anemia (NEJM, 2015); Cappellini et al. — Iron deficiency across chronic inflammatory conditions (Am J Hematol, 2020); algoritmo diagnóstico ARUP Consult 2024. **Alcance:** adultos; fisiopatología, diagnóstico diferencial con ferropenia y tratamiento.
+    **Última revisión:** 2026-12-22 · **Fuentes base:** Nemeth & Ganz — Anemia of Inflammation (Hematol Oncol Clin North Am, 2014) [43] **[V-RS]**; Weiss et al. — Anemia of chronic disease / iron deficiency (Blood, 2019) [44] **[V-RS]**; Camaschella — Iron-Deficiency Anemia (NEJM, 2015); Cappellini et al. — Iron deficiency across chronic inflammatory conditions (Am J Hematol, 2020); algoritmo diagnóstico ARUP Consult 2024. **Alcance:** adultos; fisiopatología, diagnóstico diferencial con ferropenia y tratamiento.
+
+## Apunte visual
+
+![Apunte visual: anemia de la inflamación](../img/apuntes/anemia-inflamacion.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/anemia-inflamacion.png){ download }
 
 ## 1. Resumen rápido
 
@@ -91,6 +97,9 @@ flowchart TD
     - **Índice sTfR/log ferritina:** el marcador más útil para distinguir AEC pura de AEC + ferropenia; >2 sugiere componente ferropénico significativo [44] **[V-RS]**.
     - **Biopsia de médula ósea** (tinción de Perls): gold standard para evaluar depósitos de hierro, pero rara vez necesaria en la práctica clínica [43] **[V-RS]**.
 
+!!! info "Actualización ASH 2026: ferropenia en anemia de la inflamación [192] **[V-TF]**"
+    En adultos con anemia de la inflamación, la guía ASH 2026 sugiere pedir **ferritina y saturación de transferrina (TSAT)**, no ferritina sola, y considerar ferropenia con **TSAT <20 %** o **ferritina <100 ng/mL** (recomendación condicional, certeza muy baja). La TSAT se toma en ayunas (5–9 h, incluidos suplementos de hierro). Este criterio prevalece sobre los cortes del algoritmo y la tabla de esta sección; el sTfR queda como apoyo en casos dudosos.
+
 ## 4. Tratamiento
 
 ### 4a. Principios generales
@@ -159,4 +168,4 @@ flowchart TD
 
 ## 8. Referencias de esta página
 
-**[43]** Nemeth & Ganz 2014, **[44]** Weiss et al. 2019 (ver [lista completa](../referencias.md)).
+**[192]** ASH 2026, guía de diagnóstico de la deficiencia de hierro · **[43]** Nemeth & Ganz 2014, **[44]** Weiss et al. 2019 (ver [lista completa](../referencias.md)).

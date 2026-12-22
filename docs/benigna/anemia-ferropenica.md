@@ -3,6 +3,12 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-12-21 · **Fuente base:** guía de la British Society of Gastroenterology 2021 sobre anemia ferropénica (IDA) en adultos [23] (texto completo leído); umbrales diagnósticos de ferritina actualizados según la guía **ASH 2026 para el diagnóstico de la deficiencia de hierro** [192] (texto completo leído). La comparación hierro oral vs endovenoso (§4.1–4.5) se apoya además en el ensayo PHOSPHARE-IBD [195] (texto completo) y en dos ensayos de dosificación alterna [196][197] (resumen). **Alcance:** adultos; diagnóstico, estudio de la causa y tratamiento con hierro. Embarazo, ERC e insuficiencia cardíaca se remiten a guías específicas. Las dosis son las de la guía británica; confirma presentaciones y disponibilidad locales.
 
+## Apunte visual
+
+![Apunte visual: anemia ferropénica](../img/apuntes/anemia-ferropenica.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/anemia-ferropenica.png){ download }
+
 ## 1. Resumen rápido
 
 - La **ferritina** es el mejor marcador aislado. La guía **ASH 2026** actualiza el umbral diagnóstico a **≤30 ng/mL** (en vez de ≤15 ng/mL) para adultos no menstruantes/no embarazadas y para personas que menstrúan; sube a **≤50 ng/mL** si hay síntomas o factores de riesgo de ferropenia [192] **[V-TF]**. Con inflamación puede estar falsamente normal; **>150 µg/L** hace improbable déficit absoluto [23] **[V-TF]**.

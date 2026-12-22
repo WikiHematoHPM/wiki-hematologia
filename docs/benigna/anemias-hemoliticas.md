@@ -1,14 +1,20 @@
 # Anemias hemolíticas
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-12-01 · **Fuentes base:** Consenso Internacional AHAI (Jäger et al. 2020) [45], Barcellini & Fattizzo Blood 2021 [46], Berentsen et al. Front Immunol 2023 [47], BSH primary AIHA (Hill et al. 2017) [48], BSH esferocitosis hereditaria 2011 [49], Röth et al. NEJM 2021 (CARDINAL) [50], Hillmen et al. NEJM 2006 [51], Peffault de Latour et al. NEJM 2024 (iptacopan) [52], consenso de expertos italianos sobre diagnóstico y monitorización de HPN (Fattizzo et al. 2026) [193]. **Alcance:** adultos; diagnóstico y tratamiento de las principales anemias hemolíticas autoinmunes (caliente, fría, mixta, HCF), HPN, esferocitosis hereditaria, déficit de G6PD y hemoglobinopatías (resumen). No incluye anemias hemolíticas microangiopáticas (ver MAT).
+    **Última revisión:** 2026-12-22 · **Fuentes base:** Consenso Internacional AHAI (Jäger et al. 2020) [45], Barcellini & Fattizzo Blood 2021 [46], Berentsen et al. Front Immunol 2023 [47], BSH primary AIHA (Hill et al. 2017) [48], BSH esferocitosis hereditaria 2011 [49], Röth et al. NEJM 2021 (CARDINAL) [50], Hillmen et al. NEJM 2006 [51], Peffault de Latour et al. NEJM 2024 (iptacopan) [52], consenso de expertos italianos sobre diagnóstico y monitorización de HPN (Fattizzo et al. 2026) [193]. **Alcance:** adultos; diagnóstico y tratamiento de las principales anemias hemolíticas autoinmunes (caliente, fría, mixta, HCF), HPN, esferocitosis hereditaria, déficit de G6PD y hemoglobinopatías (resumen). No incluye anemias hemolíticas microangiopáticas (ver MAT).
 
 ---
+
+## Apunte visual
+
+![Apunte visual: anemias hemolíticas](../img/apuntes/anemias-hemoliticas.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/anemias-hemoliticas.png){ download }
 
 ## 1. Resumen rápido
 
 - Ante anemia con **reticulocitos elevados, LDH alta, haptoglobina baja y bilirrubina indirecta alta**, pensar en hemólisis; el **test de Coombs directo (DAT)** es la primera bifurcación [45] **[V-RS]**.
-- La **AHAI por anticuerpos calientes (wAIHA)** es la más frecuente (~70 %); primera línea: **predniso(lo)na 1–2 mg/kg/día** (tasa de respuesta 80–90 %); en formas graves, añadir **rituximab** de inicio [46][47] **[V-RS]**.
+- La **AHAI por anticuerpos calientes (wAIHA)** es la más frecuente (~70 %); primera línea: **predniso(lo)na 1 mg/kg/día** (tasa de respuesta 80–90 %); en formas graves, añadir **rituximab** de inicio [46][47] **[V-RS]**.
 - La **enfermedad por crioaglutininas (CAD)** es un trastorno clonal B; los corticoides y la esplenectomía **no** son eficaces; primera línea: **rituximab ± bendamustina**; **sutimlimab** (anti-C1s) aprobado por FDA 2022 [47][50] **[V-RS]**.
 - La **HPN** se diagnostica por citometría de flujo (FLAER); tratamiento estándar: **eculizumab** o **ravulizumab** (anti-C5); inhibidores proximales (pegcetacoplan, iptacopan) amplían el arsenal [51][52] **[V-RS]**.
 - La **esferocitosis hereditaria** se confirma con test de unión a **EMA** (eosina-5-maleimida); la esplenectomía es el tratamiento definitivo, idealmente **después de los 6 años** [49] **[V-RS]**.
@@ -73,8 +79,8 @@ La AHAI se define por un aumento de la destrucción eritrocitaria mediado por au
 ```mermaid
 flowchart TD
     A["wAIHA confirmada"] --> B{"Gravedad"}
-    B -->|Hb >80 g/L, estable| C["Predniso(lo)na<br/>1 mg/kg/día × 3–4 sem"]
-    B -->|Hb <80, rápida caída<br/>o hemólisis masiva| D["Prednisolona 1–2 mg/kg<br/>+ Rituximab 375 mg/m² × 4"]
+    B -->|Hb >80 g/L, estable| C["Predniso(lo)na<br/>1 mg/kg/día × 2–3 sem"]
+    B -->|Hb <80, rápida caída<br/>o hemólisis masiva| D["Prednisolona 1 mg/kg<br/>(± bolo de metilprednisolona)<br/>+ Rituximab 375 mg/m² × 4"]
     C --> E{"Respuesta a 3 sem?"}
     E -->|Sí| F["Descenso gradual prednisona<br/>en 3–6 meses"]
     E -->|No| G["Agregar Rituximab<br/>375 mg/m² semanal × 4"]
@@ -93,7 +99,7 @@ flowchart TD
 
 | Línea | Fármaco | Dosis | Notas | Verificación |
 |---|---|---|---|---|
-| **1.ª** | Predniso(lo)na | 1–2 mg/kg/día × 3–4 sem, luego descenso gradual en 3–6 meses | Tasa de respuesta ~80–90 %; recaída al reducir en ~50 % | [46][48] **[V-RS]** |
+| **1.ª** | Predniso(lo)na | 1 mg/kg/día (no superar 1–1,5 mg/kg); iniciar descenso a los 14–21 días si responde; sin respuesta a los 21 días = falla | Tasa de respuesta ~80–90 %; recaída al reducir en ~50 % | [45][46][48] **[V-RS]** |
 | **1.ª (grave)** | Prednisolona + rituximab | Prednisolona 1–1.5 mg/kg + rituximab 375 mg/m²/sem × 4 | Evidencia de superioridad en primera línea en wAIHA grave | [47] **[V-RS]** |
 | **2.ª** | Rituximab | 375 mg/m² IV semanal × 4 dosis | Respuesta global ~80 %; mediana de duración de respuesta >2 años | [46][47] **[V-RS]** |
 | **2.ª** | Esplenectomía | Laparoscópica preferida | Respuesta ~65–70 %; vacunar antes (neumococo, Hib, meningococo) | [46][48] **[V-RS]** |
@@ -172,8 +178,8 @@ flowchart TD
 | Fármaco | Mecanismo | Dosis | Notas | Verificación |
 |---|---|---|---|---|
 | **Eculizumab** | Anti-C5 (terminal) | Inducción: 600 mg IV semanal × 4; mantenimiento: 900 mg c/2 sem desde sem 5 | Primer anti-complemento aprobado; reduce hemólisis intravascular y trombosis; no elimina hemólisis extravascular por C3b | [51] **[V-RS]** |
-| **Ravulizumab** | Anti-C5 (larga duración) | Según peso: 2400–3600 mg IV d1 y d15; luego mantenimiento c/8 sem | Vida media prolongada; eficacia no inferior a eculizumab con menor carga de infusiones | [52] **[V-RS]** |
-| **Pegcetacoplan** | Anti-C3 (proximal) | 1080 mg SC c/3 días o 1080 mg SC semanal | Actúa sobre hemólisis intra y extravascular; superior a eculizumab en aumento de Hb (PEGASUS) | [52] **[V-RS]** |
+| **Ravulizumab** | Anti-C5 (larga duración) | IV según peso. Carga: 2400 mg (40 a <60 kg), 2700 mg (60 a <100 kg), 3000 mg (≥100 kg). Mantenimiento desde el día 15, c/8 sem: 3000, 3300 y 3600 mg respectivamente | Vida media prolongada; eficacia no inferior a eculizumab con menor carga de infusiones | [198] **[V-RS]** |
+| **Pegcetacoplan** | Anti-C3 (proximal) | 1080 mg SC **2 veces por semana**; si LDH >2× LSN, cada 3 días | Actúa sobre hemólisis intra y extravascular; superior a eculizumab en aumento de Hb (PEGASUS) | [52][199] **[V-RS]** |
 | **Iptacopan** | Inhibidor oral de Factor B | 200 mg VO c/12 h | NEJM 2024: monoterapia no inferior a anti-C5; oral, cómodo. Primer inhibidor oral aprobado | [52] **[V-RS]** |
 | **Danicopan** | Inhibidor de Factor D | 150 mg VO c/8 h (add-on) | Aprobado como add-on a anti-C5 en pacientes con respuesta subóptima; ensayo ALPHA (Lancet Haematol) | [52] **[V-RS]** |
 
@@ -320,7 +326,7 @@ El déficit de G6PD es la enzimopatía eritrocitaria más frecuente a nivel mund
 
 ## 11. Referencias de esta página
 
-**[45]** Jäger et al. 2020, **[46]** Barcellini & Fattizzo 2021, **[47]** Berentsen et al. 2023, **[48]** Hill et al. 2017, **[49]** Bolton-Maggs et al. 2011 (BSH EH), **[50]** Röth et al. 2021, **[51]** Hillmen et al. 2006, **[52]** Peffault de Latour et al. 2024, **[193]** Fattizzo et al. 2026, consenso de expertos italianos sobre diagnóstico y monitorización de HPN (ver [lista completa](../referencias.md)).
+**[45]** Jäger et al. 2020, **[46]** Barcellini & Fattizzo 2021, **[47]** Berentsen et al. 2023, **[48]** Hill et al. 2017, **[49]** Bolton-Maggs et al. 2011 (BSH EH), **[50]** Röth et al. 2021, **[51]** Hillmen et al. 2006, **[52]** Peffault de Latour et al. 2024, **[198]** ficha FDA de ravulizumab · **[199]** ficha FDA de pegcetacoplan · **[193]** Fattizzo et al. 2026, consenso de expertos italianos sobre diagnóstico y monitorización de HPN (ver [lista completa](../referencias.md)).
 
 ---
 

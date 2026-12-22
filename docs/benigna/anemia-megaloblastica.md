@@ -3,6 +3,12 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-11-11 · **Fuentes base:** guía NICE NG239 (2024) sobre déficit de vitamina B12 [40] **[V-RS]**; guías BSH sobre cobalamina y folato (Devalia et al., 2014) [41] **[V-RS]**; Delphi Expert Consensus on B12 deficiency (Obeid et al., 2024) [42] **[V-RS]**; Nemeth & Ganz — Anemia of Inflammation (Hematol Oncol Clin North Am, 2014) [43] **[V-RS]**; BMJ Best Practice B12 deficiency y Folate deficiency (2024–2025). **Alcance:** adultos ≥16 años; diagnóstico, causas y tratamiento del déficit de B12 y de folato. Embarazo y pediatría: solo notas breves.
 
+## Apunte visual
+
+![Apunte visual: anemia megaloblástica](../img/apuntes/anemia-megaloblastica.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/anemia-megaloblastica.png){ download }
+
 ## 1. Resumen rápido
 
 - La **anemia megaloblástica** se caracteriza por eritropoyesis ineficaz con macrocitosis (VCM >100 fL) y **neutrófilos hipersegmentados** (>5 % con ≥5 lóbulos) [41] **[V-RS]**.
@@ -124,7 +130,7 @@ flowchart TD
 
 | Situación | Pauta | Notas | Verificación |
 |---|---|---|---|
-| **Con síntomas neurológicos** | Hidroxocobalamina 1000 µg IM **día por medio** × 2–3 semanas (hasta que no haya mejoría); luego **cada 2 meses** de por vida | No esperar resultados de laboratorio si la clínica es clara. Respuesta neurológica puede tardar meses | [40][41] **[V-RS]** |
+| **Con síntomas neurológicos** | Hidroxocobalamina 1000 µg IM **día por medio** (habitualmente 2–3 semanas) hasta que no haya **más** mejoría; luego **cada 2 meses** de por vida | No esperar resultados de laboratorio si la clínica es clara. Respuesta neurológica puede tardar meses | [40][41] **[V-RS]** |
 | **Sin síntomas neurológicos** | Hidroxocobalamina 1000 µg IM 3 veces/semana × 2 semanas; luego **cada 3 meses** de por vida (si malabsorción) | La frecuencia de mantenimiento varía según causa | [40][41] **[V-RS]** |
 | **Causa dietética** (sin neurológico) | Hidroxocobalamina IM como arriba, o **cianocobalamina oral 1000–2000 µg/día** si hay buena adherencia | B12 oral en altas dosis se absorbe parcialmente por difusión pasiva (~1 %) independiente del FI; evidencia creciente de eficacia | [40][42] **[V-RS]** |
 | **Metformina (prevención)** | Monitorizar B12 periódicamente; suplementar si <180 ng/L | No es necesario retirar metformina; suplemento oral generalmente suficiente | [40] **[V-RS]** |
