@@ -5,6 +5,12 @@
 
 ---
 
+## Apunte visual
+
+![Apunte visual: hemocromatosis y sobrecarga de hierro](../img/apuntes/sobrecarga-hierro.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/sobrecarga-hierro.png){ download }
+
 ## 1. Resumen rápido
 
 1. **Ferritina alta no es sinónimo de sobrecarga de hierro.** La mayoría de las hiperferritinemias tienen otra causa (inflamación, hígado graso, alcohol, síndrome metabólico). Lo primero es mirar la **saturación de transferrina (TSAT)**, que es el criterio principal para sospechar hemocromatosis [187][189] **[V-TF]**.
