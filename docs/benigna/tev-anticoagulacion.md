@@ -3,6 +3,12 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-11-11 · **Fuente base:** guía ASH 2020 de tratamiento de TVP/EP [24] (en esta sesión solo se accedió al **resumen** de PubMed; las recomendaciones adicionales provienen del set de diapositivas oficial de ASH [25] y de resúmenes secundarios [26], marcados como tal) y **fichas técnicas** de apixabán y rivaroxabán [27][28]. **Alcance:** adultos con TVP/EP; no cubre cáncer, embarazo, pediatría, trombofilias, SAF ni TIH (páginas futuras). Diagnóstico, escalas de probabilidad, estratificación del TEP y dosis de heparinas/warfarina/trombolíticos quedan **[PV]**.
 
+## Apunte visual
+
+![Apunte visual: TVP y embolia pulmonar](../img/apuntes/tev-anticoagulacion.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/tev-anticoagulacion.png){ download }
+
 ## 1. Resumen rápido
 
 - Hay **28 recomendaciones** ASH 2020 para manejo inicial, tratamiento primario, prevención secundaria y recurrencias [24] **[V-RS]**.
