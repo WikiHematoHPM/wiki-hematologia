@@ -2,6 +2,7 @@
 
 ## 2026-12-22 (31) — Apuntes visuales de anemias y correcciones
 - Apuntes visuales al inicio de las páginas de anemia ferropénica, megaloblástica, de la inflamación y hemolíticas (`docs/img/apuntes/`).
+- Apunte visual de aplasia medular adquirida (estilo dibujado a mano).
 - **HPN:** corregida la dosificación de ravulizumab (carga y mantenimiento por peso) [198] y de pegcetacoplan (2 veces por semana; cada 3 días si LDH >2× LSN) [199].
 - **AHAI caliente:** unificada la dosis de predniso(lo)na en 1 mg/kg/día en resumen, algoritmo y tabla.
 - **Anemia de la inflamación:** incorporados los criterios ASH 2026 (TSAT <20 % o ferritina <100 ng/mL) [192].

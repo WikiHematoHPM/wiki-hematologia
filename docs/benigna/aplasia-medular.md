@@ -3,6 +3,12 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-11-12 · **Fuente base:** BSH 2024 [53], RACE trial (NEJM 2022) [54], Consenso Blood Adv 2024 [55], ASTCT 2024 [57] · **Alcance:** diagnóstico, clasificación, tratamiento de primera y segunda línea, trasplante, seguimiento y evolución clonal.
 
+## Apunte visual
+
+![Apunte visual: aplasia medular](../img/apuntes/aplasia-medular.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/aplasia-medular.png){ download }
+
 ## 1. Resumen rápido
 
 - La aplasia medular adquirida (AMA) es una insuficiencia medular inmunomediada que produce pancitopenia con médula ósea hipocelular; el diagnóstico exige excluir SMD hipoplásico y síndromes de fallo medular hereditario (SFMH) [53]. **[V-RS]**
