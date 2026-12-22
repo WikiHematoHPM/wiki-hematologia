@@ -3,6 +3,12 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-11-14 · **Fuente base:** guía ASH 2026 (actualización focalizada de la guía ASH 2019) [1] · **Alcance:** PTI primaria en adultos (≥18 años), tratamiento inicial y de segunda línea. Diagnóstico, embarazo, pediatría, PTI secundaria y PTI refractaria **no** están cubiertos por la guía ASH 2026 y se remiten al consenso internacional 2019 [2].
 
+## Apunte visual
+
+![Apunte visual: PTI del adulto](../img/apuntes/pti-adulto.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/pti-adulto.png){ download }
+
 ## 1. Resumen rápido
 
 - La guía **ASH 2026 cambia el tratamiento inicial**: sugiere **corticoide + rituximab** o **corticoide + agente trombopoyético** en lugar de corticoide solo (recomendación **condicional**, certeza **baja**) [1] **[V-TF]**.
