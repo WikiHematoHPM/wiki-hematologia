@@ -11,6 +11,7 @@
 - Apunte visual de hemocromatosis y sobrecarga de hierro.
 - Apunte visual de tromboembolismo venoso (TVP/EP).
 - Apunte visual de hemostasia y trombosis.
+- Seis esquemas visuales de citopenias (mapa general y cinco algoritmos); correcciones en el algoritmo de pancitopenia (SHU) y en el caso 4 de autoevaluación.
 - Corrección del score PLASMIC (criterio de hemólisis y porcentajes de riesgo, en la página y la calculadora) y del DOI de [85].
 
 ## 2026-12-21 (30) — Anemia ferropénica: comparación hierro oral vs endovenoso

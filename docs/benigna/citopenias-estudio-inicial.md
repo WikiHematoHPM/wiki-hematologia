@@ -5,6 +5,44 @@
 
 ---
 
+## Apunte visual
+
+### Mapa general
+
+![Apunte visual: mapa general](../img/apuntes/citopenias-1-mapa.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/citopenias-1-mapa.png){ download }
+
+### Pancitopenia
+
+![Apunte visual: pancitopenia](../img/apuntes/citopenias-2-pancitopenia.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/citopenias-2-pancitopenia.png){ download }
+
+### Trombocitopenia
+
+![Apunte visual: trombocitopenia](../img/apuntes/citopenias-3-trombocitopenia.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/citopenias-3-trombocitopenia.png){ download }
+
+### Neutropenia
+
+![Apunte visual: neutropenia](../img/apuntes/citopenias-4-neutropenia.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/citopenias-4-neutropenia.png){ download }
+
+### Eosinofilia
+
+![Apunte visual: eosinofilia](../img/apuntes/citopenias-5-eosinofilia.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/citopenias-5-eosinofilia.png){ download }
+
+### Eritrocitosis
+
+![Apunte visual: eritrocitosis](../img/apuntes/citopenias-6-eritrocitosis.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/citopenias-6-eritrocitosis.png){ download }
+
 ## 1 · Resumen rápido
 
 | Citopenia | Paso 1 clave | Estudio urgente que no olvidar |
@@ -132,7 +170,7 @@ flowchart TD
     C7 -->|"Infiltrada"| C10["Leucemia, linfoma,<br/>metástasis, fibrosis"]
 
     D --> D1["Haptoglobina, LDH,<br/>bilirrubina indirecta, DAT"]
-    D1 -->|"Hemólisis +"| D2["AHAI, SHE, HPN, MAT<br/>→ ver Anemias hemolíticas"]
+    D1 -->|"Hemólisis +"| D2["AHAI, SHU, HPN, MAT<br/>→ ver Anemias hemolíticas"]
     D1 -->|"Hemólisis −"| D3["Esplenomegalia?"]
     D3 -->|"Sí"| D4["Hiperesplenismo<br/>Ecografía abdominal"]
     D3 -->|"No"| D5["Infecciones (VIH, VHB,<br/>VHC, parvovirus, TBC),<br/>autoinmune (ANA, anti-dsDNA)"]
@@ -455,7 +493,7 @@ Esta página de enfoque diagnóstico no aborda tratamientos específicos, que se
 ??? question "Caso 4 — Eritrocitosis en hombre joven"
     Hombre de 30 años, Hb 18,5 g/dL, Hto 54 %. No fuma, sin uso de testosterona. ¿Cómo enfocas el estudio?
 
-    **Respuesta**: Confirmar persistencia, luego solicitar **JAK2 V617F + EPO sérica** [59]. Si JAK2 positivo y/o EPO baja → PV (criterios OMS 2022). Si JAK2 negativo y EPO elevada → eritrocitosis secundaria: evaluar SAHOS (polisomnografía), hemoglobinas con alta afinidad por O₂, cardiopatía. Si JAK2 negativo y EPO baja → solicitar JAK2 exón 12 y considerar policitemia familiar (mutación EPOR).
+    **Respuesta**: Confirmar persistencia, luego solicitar **JAK2 V617F + EPO sérica** [59]. Si JAK2 positivo (la EPO suele estar baja) → evaluar PV y completar los criterios OMS 2022. Si JAK2 negativo y EPO elevada → eritrocitosis secundaria: evaluar SAHOS (polisomnografía), hemoglobinas con alta afinidad por O₂, cardiopatía. Si JAK2 negativo y EPO baja → solicitar JAK2 exón 12 y considerar policitemia familiar (mutación EPOR).
 
 ---
 
