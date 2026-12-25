@@ -365,19 +365,22 @@ flowchart TD
 - Alopurinol 300 mg/día VO desde 48-72 h antes del inicio
 - Hidratación 2000 cc/24 h VO/EV
 
+!!! warning "Venetoclax: con comida"
+    Se toma una vez al día **junto con o después de los alimentos** (protocolo ANACAN de LMA y ficha técnica). Una versión anterior de esta página decía «en ayuno» por error.
+
 **Ciclo 1 con escalada de venetoclax:**
 
 | Orden | Medicamento | Dosis | Día | Vía | Observaciones |
 |---|---|---|---|---|---|
 | 1 | Azacitidina | 75 mg/m²/día | 1–7 | SC/EV | — |
-| 2 | Venetoclax escalada | 100 mg d1, 200 mg d2, 400 mg d3–28 | 1–28 | VO en ayuno | Monitorizar SLT a 6-8 h y 24 h de cada aumento |
+| 2 | Venetoclax escalada | 100 mg d1, 200 mg d2, 400 mg d3–28 | 1–28 | VO con comida | Monitorizar SLT a 6-8 h y 24 h de cada aumento |
 
 **Ciclos 2–12:**
 
 | Orden | Medicamento | Dosis | Día | Vía |
 |---|---|---|---|---|
 | 1 | Azacitidina | 75 mg/m²/día | 1–7 | SC/EV |
-| 2 | Venetoclax | 400 mg/día | 1–28 | VO en ayuno |
+| 2 | Venetoclax | 400 mg/día | 1–28 | VO con comida |
 
 **Duración total:** hasta **12 ciclos** (tratamiento finito, a diferencia de protocolos internacionales que son hasta progresión) [38].
 

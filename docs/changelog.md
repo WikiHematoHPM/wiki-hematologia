@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 2026-12-25 (33) — Apuntes visuales de LLC y corrección sobre venetoclax
+- Dos apuntes visuales de LLC (tratamiento y seguridad de venetoclax).
+- **Venetoclax se toma con comida:** corregido «en ayuno» en LMA (error de transcripción) y advertencia en LLC (error del protocolo ANACAN de LLC).
+- LLC: advertencia sobre los cortes de baja de peso y esplenomegalia frente a iwCLL 2018.
+
 ## 2026-12-25 (32) — Algoritmo de MAT y apuntes de linfomas
 
 - Algoritmo de microangiopatía trombótica (adaptado de [200]) en hemostasia y trombosis.

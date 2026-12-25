@@ -6,6 +6,16 @@
 !!! warning "Alcance de la verificación en esta versión"
     Se verificaron en PubMed los **resúmenes y metadatos** de las guías iwCLL 2018 y ESMO (2020 y actualización 2024) y los resultados de AMPLIFY y CLL14. **El texto completo de las guías no fue revisado**, por lo que el algoritmo es un **borrador docente** y los ítems **[PV]** deben validarse contra esos documentos antes de usar la página como referencia clínica.
 
+## Apunte visual
+
+![Apunte visual: LLC: cuándo y cómo tratar](../img/apuntes/llc-1-tratamiento.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/llc-1-tratamiento.png){ download }
+
+![Apunte visual: venetoclax en LLC, seguridad](../img/apuntes/llc-2-venetoclax.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/llc-2-venetoclax.png){ download }
+
 ## 1. Resumen rápido
 
 - El tratamiento de primera línea se organiza hoy alrededor de **terapias dirigidas**: inhibidores de **BTK** (continuos) e **inhibidores de BCL2** (venetoclax) en esquemas de **duración fija** [8] **[V-RS]**.
@@ -174,6 +184,9 @@ Los criterios de enfermedad activa o sintomática se basan en las guías iwCLL (
 6. Compromiso extranodal sintomático o de riesgo
 7. Síntomas B (baja peso ≥10 kg en 6 meses, fatiga significativa PS ≤2, fiebre ≥38 °C por ≥2 semanas sin infección, sudoración nocturna ≥1 mes)
 
+!!! warning "Diferencias con iwCLL 2018"
+    El protocolo ANACAN escribe **baja de peso ≥10 kg** en 6 meses y **esplenomegalia masiva >7 cm**. El texto de iwCLL 2018 [6] define **baja de peso ≥10 %** en 6 meses y esplenomegalia masiva **≥6 cm bajo el reborde costal**. Usa los cortes de iwCLL.
+
 !!! note "No constituyen criterio"
     Recuento Plt <100.000 estables en el tiempo, hipogammaglobulinemia, paraproteína monoclonal, alteraciones citogenéticas de alto riesgo ni linfocitosis por sí sola [36].
 
@@ -226,6 +239,9 @@ flowchart TD
 | Seguimiento | Clínico y hemograma | Cada 3-6 meses | No |
 
 ### Esquema Venetoclax-Rituximab (detalle)
+
+!!! danger "Venetoclax se toma CON comida, no en ayuno"
+    Las tablas siguientes reproducen el protocolo ANACAN 2025, que indica «en ayuno». **Es un error:** la ficha técnica de venetoclax indica tomarlo **con una comida** [17]. Con una comida baja en grasa la exposición es unas 3,4 veces mayor que en ayunas, y con una comida grasa, 5,1 a 5,3 veces. En un paciente que lo toma en ayunas, el paso a tomarlo con comida aumenta bruscamente la exposición: hacerlo con control clínico y de laboratorio por el riesgo de lisis tumoral.
 
 !!! danger "Riesgo de síndrome de lisis tumoral"
     El inicio de venetoclax en LLC se asocia a un elevado riesgo de SLT. Evaluar riesgo antes del inicio (TAC + hemograma <30 días). Los azoles (fluconazol, voriconazol, posaconazol, itraconazol) están **contraindicados** durante la fase de escalada por aumento del riesgo de SLT con riesgo vital.
