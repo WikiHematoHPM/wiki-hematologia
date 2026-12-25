@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 2026-12-25 (35) — LMA: solo recomendaciones internacionales, correcciones y apuntes
+- Retirado el apartado de protocolos ANACAN/MINSAL 2025.
+- Corregidos: umbral de blastos; CEBPA y genes adversos de ELN 2022; mantención y aprobación europea de quizartinib; venetoclax con inhibidores de CYP3A.
+- Dos apuntes visuales de LMA.
+
 ## 2026-12-25 (34) — LLC: solo recomendaciones internacionales
 - Retiradas de la página y de los apuntes las recomendaciones del protocolo ANACAN/MINSAL 2025 (criterios, planes, esquemas, evaluación de respuesta, riesgo de lisis y canasta de fármacos); se conserva la epidemiología chilena y el apartado GES.
 - Criterios de tratamiento iwCLL 2018 completos, cotejados con el texto de la guía.

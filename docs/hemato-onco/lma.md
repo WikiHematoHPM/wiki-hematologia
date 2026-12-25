@@ -3,10 +3,20 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-11-14 · **Fuentes base:** recomendaciones ELN 2022 (Döhner et al.) [32] **[V-RS]**, ensayos RATIFY [33] **[V-RS]** y QuANTUM-First [34] **[V-RS]**, datos de CPX-351 [35] **[V-RS]**, resúmenes de AML Hub y fichas técnicas. Las dosis marcadas **[PV]** requieren verificación con fichas técnicas locales antes de uso clínico.
 
+## Apunte visual
+
+![Apunte visual: LMA: diagnóstico y riesgo](../img/apuntes/lma-1-diagnostico.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/lma-1-diagnostico.png){ download }
+
+![Apunte visual: LMA: tratamiento](../img/apuntes/lma-2-tratamiento.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/lma-2-tratamiento.png){ download }
+
 ## 1. Resumen rápido
 
 - La LMA es la **leucemia aguda más frecuente del adulto** (incidencia ~4/100.000/año; mediana de edad al diagnóstico ~68 años).
-- El diagnóstico requiere **≥20 % de blastos en médula ósea o sangre periférica**, o la presencia de **alteraciones citogenéticas/moleculares definitorias** (t(8;21), inv(16), t(15;17), etc.) independientemente del porcentaje de blastos [32] **[V-RS]**.
+- El diagnóstico se basa en **≥20 % de blastos** en médula o sangre. Con una **alteración genética recurrente definitoria** bastan **≥10 %** según ELN 2022/ICC (excepto t(9;22)/*BCR::ABL1*) [32]; la OMS 2022 no exige un mínimo en la mayoría de ellas.
 - El tratamiento depende de la **aptitud del paciente**: intensivo (7+3 ± agentes dirigidos) para aptos; venetoclax + azacitidina/decitabina para no aptos.
 - La **estratificación de riesgo ELN 2022** guía la indicación de alo-TPH en primera remisión.
 
@@ -31,9 +41,9 @@ La clasificación **ELN 2022** [32] **[V-RS]** actualizó las categorías de rie
 
 | Riesgo | Alteraciones genéticas |
 |---|---|
-| **Favorable** | t(8;21)(q22;q22.1) / *RUNX1::RUNX1T1*; inv(16)(p13.1q22) o t(16;16) / *CBFB::MYH11*; *NPM1* mutado **sin** *FLT3*-ITD; mutación bialélica de *CEBPA* (incluye mutación *in-frame* del bZIP) |
+| **Favorable** | t(8;21)(q22;q22.1) / *RUNX1::RUNX1T1*; inv(16)(p13.1q22) o t(16;16) / *CBFB::MYH11*; *NPM1* mutado **sin** *FLT3*-ITD (y sin citogenética adversa); mutación *in-frame* en la región bZIP de *CEBPA* (mono o bialélica) |
 | **Intermedio** | *NPM1* mutado **con** *FLT3*-ITD; *FLT3*-ITD sin otras alteraciones de riesgo definido; cariotipo normal sin lesiones moleculares de riesgo; t(9;11)(p21.3;q23.3) / *MLLT3::KMT2A*; otras alteraciones no clasificadas como favorables ni adversas |
-| **Adverso** | Cariotipo complejo (≥3 anomalías); cariotipo monosómico; del(5q), -5, -7, del(7q); *MECOM* reordenado (no incluye t(9;11)); t(6;9) / *DEK::NUP214*; reordenamiento de *KMT2A* (excepto t(9;11)); *TP53* mutado (VAF ≥10 %); *RUNX1* mutado **[PV]**; *ASXL1* mutado **[PV]**; *BCR::ABL1* |
+| **Adverso** | Cariotipo complejo (≥3 anomalías); cariotipo monosómico; del(5q), -5, -7, del(7q); *MECOM* reordenado (no incluye t(9;11)); t(6;9) / *DEK::NUP214*; reordenamiento de *KMT2A* (excepto t(9;11)); *TP53* mutado (VAF ≥10 %); mutaciones de *ASXL1, BCOR, EZH2, RUNX1, SF3B1, SRSF2, STAG2, U2AF1* o *ZRSR2* (salvo que coexistan con un subtipo favorable); *BCR::ABL1* |
 
 !!! warning "Cambio clave ELN 2022"
     **FLT3-ITD ya no es automáticamente adverso.** La ratio alélica (alta/baja) dejó de ser criterio; FLT3-ITD con NPM1 mutado es **intermedio** (antes era desfavorable con ratio alta). FLT3-ITD sin NPM1 también es intermedio [32] **[V-RS]**.
@@ -104,10 +114,10 @@ El ensayo **QuANTUM-First** [34] **[V-RS]** evaluó quizartinib añadido al 7+3 
 |---|---|---|
 | **Inducción** | 35,4 mg/día VO | 8–21 |
 | **Consolidación** | 35,4 mg/día VO | 6–19 |
-| **Mantención** | 26,5 mg/día VO (ciclos 1–2), luego 53 mg/día | Días 1–14 de ciclos de 28 días, hasta 36 ciclos |
+| **Mantención** | 26,5 mg/día VO las 2 primeras semanas; luego 53 mg/día si QTcF ≤450 ms | Diaria y continua, ciclos de 28 días, hasta 36 ciclos [202] |
 
 - SG mediana: **31,9 vs 15,1 meses** (HR 0,78; p=0,032) [34] **[V-RS]**.
-- Aprobado por FDA (julio 2023). **No aprobado por EMA** a la fecha de esta revisión.
+- Aprobado por FDA (julio 2023) y en la Unión Europea (noviembre 2023) [202].
 - Precaución: prolongación del QTc; monitorizar ECG **[PV]**.
 
 ### 4.5 CPX-351 (Vyxeos) para LMA secundaria / relacionada con terapia
@@ -127,6 +137,7 @@ CPX-351 es una formulación liposomal de citarabina:daunorrubicina (5:1 molar) [
 
 - Anti-CD33 conjugado a calicheamicina; indicado en **LMA CD33+ de riesgo favorable** (especialmente CBF-AML) **[PV]**.
 - Dosis fraccionada: **3 mg/m² IV días 1, 4, 7** de inducción (esquema ALFA-0701) **[PV]**.
+- Ficha técnica: **3 mg/m² (máx. 5 mg) días 1, 4 y 7** de la inducción y **día 1 de cada una de 2 consolidaciones**, junto a daunorrubicina y citarabina, en LMA *de novo* CD33+ (no LPA) [203].
 - Riesgo de **enfermedad venooclusiva hepática (SOS)**; precaución si se planifica alo-TPH posterior **[PV]**.
 
 ### 4.7 Consolidación con HiDAC
@@ -174,11 +185,19 @@ flowchart TD
 | Fármaco | Dosis | Vía | Días | Notas |
 |---|---|---|---|---|
 | **Azacitidina** | 75 mg/m²/día | SC o IV | 1–7 de cada ciclo de 28 d | — |
-| **Venetoclax** | Escalada: 100 mg d1 → 200 mg d2 → **400 mg d3 en adelante** | VO | Continuo | Con inhibidores CYP3A4 moderados (posaconazol): reducir a 100 mg **[PV]** |
+| **Venetoclax** | Escalada: 100 mg d1 → 200 mg d2 → **400 mg d3 en adelante** | VO, **con comida** | Continuo | Ajustar si hay inhibidores de CYP3A (ver abajo) |
 
-- Tasa de RC/RCi: **~66 %** (estudio VIALE-A) **[PV]**.
-- SG mediana: **14,7 vs 9,6 meses** frente a azacitidina sola (HR 0,66) **[PV]**.
+- RC/RCi: **66,4 % vs 28,3 %** con azacitidina sola (VIALE-A) [201] **[V-RS]**.
+- SG mediana: **14,7 vs 9,6 meses** frente a azacitidina sola (HR 0,66) [201] **[V-RS]**.
 - **Síndrome de lisis tumoral:** profilaxis obligatoria; escalada de dosis de venetoclax durante ciclo 1. Monitorizar electrólitos, ácido úrico, creatinina a las 6–8 h y 24 h de cada aumento de dosis **[PV]**.
+
+**Venetoclax con inhibidores de CYP3A en LMA** (ficha técnica de EE. UU.; verificar la ficha local **[PV]**):
+
+| Fármaco asociado | Durante la escalada (días 1–4) | Después |
+|---|---|---|
+| Posaconazol (potente) | 10 → 20 → 50 → 70 mg | 70 mg/día |
+| Otro inhibidor potente (p. ej., voriconazol) | 10 → 20 → 50 → 100 mg | 100 mg/día |
+| Inhibidor moderado (p. ej., fluconazol, isavuconazol) | Reducir ≥50 % | Reducir ≥50 % |
 
 ### 5.3 Venetoclax + decitabina
 
@@ -194,7 +213,7 @@ flowchart TD
 | **Citarabina** | 20 mg/m² c/12 h | SC | 1–10 |
 | **Venetoclax** | Escalada hasta **600 mg/día** | VO | 1–28 |
 
-- Nota: la dosis de venetoclax con LDAC es **600 mg** (mayor que con HMA, 400 mg) por ausencia de interacción CYP3A relevante con citarabina.
+- Nota: la dosis de venetoclax con LDAC es **600 mg** (mayor que con HMA, 400 mg).
 
 ## 6. Inhibidores de IDH
 
@@ -261,168 +280,6 @@ Fuente: [32] **[V-RS]**.
 - Tasa de curación >90 % con ATRA+ATO en riesgo bajo/intermedio.
 - Ver síndrome de diferenciación en sección 6.
 
-## 10b. Manejo en Chile — Protocolos ANACAN/MINSAL 2025
-
-!!! info "Fuente"
-    Protocolos Clínicos del Programa de Cáncer del Adulto 2025, ANACAN/DIPRECE/Subsecretaría de Salud Pública, MINSAL Chile [37][38]. Incorporados a la canasta GES desde el 1 de diciembre de 2025 (D.S. N.º 29/2025). **[V-TF]**
-
-### A. LMA CBF con Gemtuzumab Ozogamicina — Paciente apto (primera línea)
-
-**Indicación:** LMA con core-binding factor (CBF) — t(8;21)(q22;q22) / *RUNX1::RUNX1T1* o inv(16)(p13.1q22) / *CBFB::MYH11* —, paciente **apto** para quimioterapia intensiva, primera línea [37].
-
-#### Escenarios terapéuticos
-
-```mermaid
-flowchart TD
-    A["LMA CBF confirmada<br/>(t(8;21) o inv(16))"] --> B["Inducción 7+3 + GO"]
-    B --> C{Evaluación MO<br/>día 15}
-    C -- "Blastos ≥10 %" --> D["Reinducción<br/>5+2 + GO"]
-    C -- "Blastos <10 %" --> E["Esperar recuperación"]
-    D --> F{Evaluación<br/>día 42}
-    E --> F
-    F -- "RC/RCi" --> G["Consolidación<br/>HiDAC + GO × 2 ciclos"]
-    F -- "No RC" --> H["Refractariedad:<br/>Protocolo institucional"]
-    G --> I["Seguimiento post-consolidación<br/>EMR cada 3 meses × 2 años"]
-```
-
-#### Esquema de tratamiento
-
-**Inducción 7+3 + GO (ciclo 1):**
-
-| Orden | Medicamento | Dosis | Día | Vía | Observaciones |
-|---|---|---|---|---|---|
-| 1 | Citarabina | 200 mg/m²/día | 1–7 | Infusión continua EV 24 h | — |
-| 2 | Daunorrubicina | 60 mg/m²/día | 1–3 | EV en 15–30 min | — |
-| 3 | **Gemtuzumab ozogamicina** | **3 mg/m²** (máx. 5 mg) | 1, 4, 7 | EV en 2 h | Premedicar con paracetamol + clorfenamina + hidrocortisona |
-
-**Reinducción 5+2 + GO (si blastos ≥10 % d15):**
-
-| Orden | Medicamento | Dosis | Día | Vía |
-|---|---|---|---|---|
-| 1 | Citarabina | 200 mg/m²/día | 1–5 | Infusión continua EV 24 h |
-| 2 | Daunorrubicina | 60 mg/m²/día | 1–2 | EV |
-| 3 | GO | 3 mg/m² (máx. 5 mg) | 1 | EV en 2 h |
-
-**Consolidación HiDAC + GO (2 ciclos, cada 28 días):**
-
-| Orden | Medicamento | Dosis | Día | Vía |
-|---|---|---|---|---|
-| 1 | Citarabina | 3 g/m² c/12 h | 1, 3, 5 | EV en 3 h |
-| 2 | GO | 3 mg/m² (máx. 5 mg) | 1 | EV en 2 h |
-
-!!! warning "Precauciones con GO"
-    - Riesgo de **enfermedad venooclusiva hepática (SOS/VOD)**: monitorizar bilirrubina, transaminasas, peso, perímetro abdominal.
-    - Si se planifica alo-TPH posterior, evaluar riesgo/beneficio de GO con el equipo de trasplante.
-    - Ajuste en **>60 años**: citarabina de consolidación se reduce a **1–1,5 g/m²** por riesgo de toxicidad cerebelosa [37].
-
-#### Monitorización EMR post-consolidación
-
-- RT-qPCR para *RUNX1::RUNX1T1* o *CBFB::MYH11* cada **3 meses** durante **2 años**.
-- Aumento de ≥1 log confirmado indica **recaída molecular** → evaluar rescate o alo-TPH.
-
-### B. LMA en mayores de 60 años y/o frágiles — Azacitidina-Venetoclax
-
-**Indicación:** LMA en paciente ≥60 años **no apto** para quimioterapia intensiva, o paciente **frágil** según Escala Clínica de Fragilidad ≥5 (Browne 2025), primera línea [38].
-
-#### Evaluación de fragilidad
-
-Se utiliza la **Escala Clínica de Fragilidad** (1-9), validada en Chile (Browne et al. 2025):
-
-| Puntuación | Estado | Aptitud para AZA-VEN |
-|---|---|---|
-| 1–4 | En buen estado hasta vulnerable | Evaluar quimioterapia intensiva vs AZA-VEN |
-| 5–6 | Fragilidad leve a moderada | **Candidato a AZA-VEN** |
-| 7–9 | Fragilidad severa a terminal | Considerar mejor soporte vs AZA-VEN con ajuste |
-
-#### Escenarios terapéuticos
-
-```mermaid
-flowchart TD
-    A["LMA en ≥60 años / frágil"] --> B["AZA-VEN × hasta 12 ciclos"]
-    B --> C{Evaluación post ciclo 2}
-    C -- "RC/RCi" --> D["Continuar AZA-VEN<br/>hasta 12 ciclos"]
-    C -- "RP" --> E["Evaluar continuar<br/>máx 4 ciclos más"]
-    C -- "Refractariedad/Progresión" --> F["Cuidados paliativos<br/>o protocolo institucional"]
-    D --> G{Evaluación fin de tto}
-    E --> G
-    G -- "RC mantenida" --> H["Seguimiento<br/>c/3-6 meses"]
-    G -- "Recaída" --> I["AZA-VEN de rescate<br/>(si intervalo libre ≥6 meses)"]
-    I --> J{Respuesta}
-    J -- "RC/RP" --> H
-    J -- "No respuesta" --> F
-```
-
-#### Esquema Azacitidina-Venetoclax (detalle)
-
-!!! danger "Riesgo de síndrome de lisis tumoral"
-    Escalar venetoclax en los primeros 4 días. Los azoles están **contraindicados** durante la escalada (ajustar dosis de venetoclax si es imprescindible usarlos).
-
-**Profilaxis y soporte:**
-
-- Cotrimoxazol forte, lunes/miércoles/viernes
-- Aciclovir 400 mg c/12 h VO permanente
-- Levofloxacina 500 mg/día VO (si RAN <500 → antibióticos EV)
-- Alopurinol 300 mg/día VO desde 48-72 h antes del inicio
-- Hidratación 2000 cc/24 h VO/EV
-
-!!! warning "Venetoclax: con comida"
-    Se toma una vez al día **junto con o después de los alimentos** (protocolo ANACAN de LMA y ficha técnica). Una versión anterior de esta página decía «en ayuno» por error.
-
-**Ciclo 1 con escalada de venetoclax:**
-
-| Orden | Medicamento | Dosis | Día | Vía | Observaciones |
-|---|---|---|---|---|---|
-| 1 | Azacitidina | 75 mg/m²/día | 1–7 | SC/EV | — |
-| 2 | Venetoclax escalada | 100 mg d1, 200 mg d2, 400 mg d3–28 | 1–28 | VO con comida | Monitorizar SLT a 6-8 h y 24 h de cada aumento |
-
-**Ciclos 2–12:**
-
-| Orden | Medicamento | Dosis | Día | Vía |
-|---|---|---|---|---|
-| 1 | Azacitidina | 75 mg/m²/día | 1–7 | SC/EV |
-| 2 | Venetoclax | 400 mg/día | 1–28 | VO con comida |
-
-**Duración total:** hasta **12 ciclos** (tratamiento finito, a diferencia de protocolos internacionales que son hasta progresión) [38].
-
-**Ajuste de dosis de venetoclax con azoles:**
-
-| Azol | Dosis de venetoclax |
-|---|---|
-| Fluconazol o Isavuconazol | 200 mg/día |
-| Voriconazol | 100 mg/día |
-| Posaconazol | 70 mg/día |
-
-#### Modificación de dosis por toxicidad hematológica
-
-**Neutropenia:**
-
-| Evento | Conducta |
-|---|---|
-| 1.° episodio RAN <1000 + fiebre/infección | Suspender venetoclax, filgrastim 300 mcg sc/día hasta RAN >1000, reiniciar a igual dosis |
-| 2.° y siguientes episodios | Suspender, filgrastim, reiniciar con reducción: 400→300→200→100 mg |
-
-**Trombocitopenia:**
-
-| Evento | Conducta |
-|---|---|
-| 1.° episodio Plaquetas <25.000 | Suspender, reiniciar a igual dosis una vez resuelto |
-| 2.° y siguientes | Suspender, reiniciar con reducción de dosis |
-
-**Ajuste renal:** ClCr <80 → considerar riesgo elevado de SLT. ClCr ≥30 → dosis completa. ClCr <30 → decisión de equipo.
-
-**Ajuste hepático:** Child Pugh A/B → dosis completa con monitorización. Child Pugh C → venetoclax 50 %, monitorización frecuente.
-
-### Canasta GES 2025 — Fármacos cubiertos para LMA
-
-Desde el 1 de diciembre de 2025, la canasta GES incluye:
-
-- **Quimioterapias:** Citarabina, Daunorrubicina, **Gemtuzumab Ozogamicina** (CBF-AML), Azacitidina, **Venetoclax**, Metotrexato intratecal
-- **Medicamentos de soporte:** Alopurinol, Aciclovir, Levofloxacina, Fluconazol, Cotrimoxazol, Filgrastim (G-CSF), Paracetamol, Clorfenamina, Hidrocortisona, entre otros [37][38]
-- **Incorporaciones 2025:** GO para LMA CBF primera línea y AZA-VEN para LMA ≥60/frágil primera línea
-
-!!! tip "Comité oncológico"
-    Todo paciente con diagnóstico de LMA debe ser presentado en el **Comité Oncológico** local para definir plan terapéutico, de acuerdo con los protocolos ANACAN vigentes [37][38].
-
 ## 11. Puntos clave para residentes e internos
 
 1. **Todo paciente con sospecha de LMA:** hemograma urgente + frotis + derivar para aspirado/biopsia con citometría, cariotipo y panel molecular.
@@ -441,6 +298,10 @@ Desde el 1 de diciembre de 2025, la canasta GES incluye:
 - **[34]** Erba HP et al., QuANTUM-First (ver [lista](../referencias.md)).
 - **[35]** Lancet JE et al., CPX-351 (ver [lista](../referencias.md)).
 - **[139]** Fathi AT et al., PARADIGM — azacitidina-venetoclax vs. inducción 7+3 en pacientes aptos (ver [lista](../referencias.md)).
+
+- **[201]** DiNardo CD et al., VIALE-A (ver [lista](../referencias.md)).
+- **[202]** Ficha técnica de quizartinib (ver [lista](../referencias.md)).
+- **[203]** NICE TA545, gemtuzumab ozogamicina (ver [lista](../referencias.md)).
 
 ## 13. Pendientes
 
