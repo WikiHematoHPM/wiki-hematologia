@@ -4,7 +4,7 @@
     **Última revisión:** 2026-11-11 · **Estado:** *borrador piloto* · **Fuentes base:** iwCLL 2018 [6], guía ESMO 2020 [7] y su actualización intermedia 2024 [8], ensayos AMPLIFY [9] y CLL14 [10][11].
 
 !!! warning "Alcance de la verificación en esta versión"
-    Se verificaron en PubMed los **resúmenes y metadatos** de las guías iwCLL 2018 y ESMO (2020 y actualización 2024) y los resultados de AMPLIFY y CLL14. **El texto completo de las guías no fue revisado**, por lo que el algoritmo es un **borrador docente** y los ítems **[PV]** deben validarse contra esos documentos antes de usar la página como referencia clínica.
+    Salvo las indicaciones de tratamiento de iwCLL 2018 (sección 3, texto completo), se verificaron en PubMed los **resúmenes y metadatos** de las guías iwCLL 2018 y ESMO (2020 y actualización 2024) y los resultados de AMPLIFY y CLL14. **El resto del texto de las guías no fue revisado**, por lo que el algoritmo es un **borrador docente** y los ítems **[PV]** deben validarse contra esos documentos antes de usar la página como referencia clínica.
 
 ## Apunte visual
 
@@ -39,12 +39,21 @@ La guía iwCLL 2018 actualiza diagnóstico, indicaciones de tratamiento, criteri
 
 El **CLL-IPI** es un índice pronóstico internacional que integra los principales parámetros clínicos y biológicos, construido con datos individuales de ensayos [13] **[V-RS]**. La lista exacta de variables y los puntos de corte deben consignarse tras revisar su texto completo **[PV]**.
 
-## 3. ¿Cuándo tratar? (criterios iwCLL)
+## 3. ¿Cuándo tratar? (criterios iwCLL 2018)
 
-!!! warning "[PV] Lista de indicaciones"
-    Los criterios de enfermedad activa de iwCLL 2018 [6] se incluirán tras revisar el texto completo. En general incluyen insuficiencia medular progresiva, esplenomegalia o adenopatías masivas/progresivas, linfocitosis de aumento rápido, citopenias autoinmunes refractarias a corticoides y síntomas B. **No usar esta lista como criterio hasta verificarla.**
+Basta **uno** de los siguientes criterios de enfermedad activa [6] **[V-TF]**:
 
-Sin criterios de enfermedad activa: **observación** (vigilar y esperar) **[PV]**.
+1. **Insuficiencia medular progresiva:** aparición o empeoramiento de anemia o trombocitopenia (en general Hb <10 g/dl o plaquetas <100 ×10⁹/l). Una trombocitopenia <100 ×10⁹/l estable no obliga a tratar.
+2. **Esplenomegalia** masiva (≥6 cm bajo el reborde costal), progresiva o sintomática.
+3. **Adenopatías** masivas (≥10 cm de diámetro mayor), progresivas o sintomáticas.
+4. **Linfocitosis progresiva:** aumento ≥50 % en 2 meses o tiempo de duplicación <6 meses (descartar otras causas, como infección o corticoides).
+5. **Anemia o trombocitopenia autoinmune** con mala respuesta a corticoides.
+6. **Compromiso extranodal** sintomático o funcional (piel, riñón, pulmón, columna).
+7. **Síntomas constitucionales:** baja de peso involuntaria ≥10 % en 6 meses; fatiga significativa (ECOG ≥2); fiebre ≥38 °C por 2 semanas o más sin infección; sudoración nocturna ≥1 mes sin infección.
+
+No son indicación por sí solos la hipogammaglobulinemia, la paraproteína ni el recuento absoluto de linfocitos [6] **[V-TF]**.
+
+Sin criterios de enfermedad activa: **observación** (vigilar y esperar).
 
 ## 4. Algoritmo de primera línea (borrador docente)
 
@@ -76,10 +85,13 @@ flowchart TD
 
 ## 5. Esquemas, calendario y dosis
 
+!!! danger "Venetoclax se toma con una comida"
+    En ayunas la exposición es varias veces menor. Pasar de tomarlo en ayunas a tomarlo con comida la aumenta bruscamente: hacerlo con control clínico y de laboratorio por el riesgo de lisis tumoral [17].
+
 | Esquema | Calendario / dosis | Verificación |
 |---|---|---|
 | **Venetoclax-obinutuzumab (CLL14)** | **6 ciclos** de obinutuzumab y **12 ciclos** de venetoclax (en total 12 meses de tratamiento) | [10] **[V-RS]** |
-| — escalada de venetoclax (estándar, 5 semanas) | Semana 1: **20 mg**; 2: **50 mg**; 3: **100 mg**; 4: **200 mg**; 5: **400 mg**, luego **400 mg/día** (por la mañana, con alimentos según ficha) | [17] ficha técnica UE |
+| — escalada de venetoclax (estándar, 5 semanas) | Semana 1: **20 mg**; 2: **50 mg**; 3: **100 mg**; 4: **200 mg**; 5: **400 mg**, luego **400 mg/día** (por la mañana, con una comida) | [17] ficha técnica UE |
 | — obinutuzumab (esquema con venetoclax) | Ciclo 1: **100 mg** día 1, **900 mg** día 1 o 2, **1.000 mg** días 8 y 15; luego **1.000 mg** día 1 de cada ciclo hasta 6 ciclos. Escalada de venetoclax del día 22 del ciclo 1 al día 28 del ciclo 2; **400 mg/día** desde el ciclo 3 hasta el ciclo 12 | [17] ficha técnica UE |
 | **Ibrutinib-venetoclax** | Ibrutinib **420 mg/día** en monoterapia 3 ciclos; venetoclax desde el día 1 del ciclo 4 con escalada estándar; ambos hasta el último día del ciclo 15 | [17] ficha técnica UE · estudio primario (CLL13/GLOW/FLAIR): **[PV]** |
 | **Acalabrutinib-venetoclax (AV) – AMPLIFY** | Acalabrutinib **ciclos 1–14**; venetoclax **ciclos 3–14** | [9] **[V-RS]** |
@@ -163,245 +175,9 @@ iwCLL 2018 incorporó criterios de respuesta revisados y uso de MRD en la evalua
 - **Glosa ambigua:** un documento de canasta menciona «apto/r venetoclax» sin definir la condición; no la interpretes sin el protocolo oficial **[PV]**.
 - **Valores de canasta 2025/2026** (Resolución Exenta 403, Diario Oficial 25-mar-2026): no transcritos aún **[PV]**.
 
-## 8c. Manejo en Chile — Protocolo ANACAN/MINSAL 2025
+## 8c. Epidemiología en Chile
 
-!!! info "Fuente"
-    Protocolo Clínico «Leucemia Linfática Crónica Primera y Segunda Línea», Programa de Cáncer del Adulto 2025, ANACAN/DIPRECE/Subsecretaría de Salud Pública, MINSAL Chile [36]. Incorporado a la canasta GES desde el 1 de diciembre de 2025 (D.S. N.º 29/2025). **[V-TF]**
-
-### Epidemiología Chile
-
-En 2024 se diagnosticaron **1.028 leucemias** en personas ≥15 años, de las cuales 458 (45 %) correspondieron a leucemia crónica; el **50 % (~229 casos)** correspondería a LLC. Edad media de presentación: **65 años**; incidencia ajustada: **1,1 por 100.000 hab./año** [36].
-
-### Criterios para inicio de tratamiento (protocolo ANACAN)
-
-Los criterios de enfermedad activa o sintomática se basan en las guías iwCLL (ref. 12 del protocolo) y coinciden con los iwCLL 2018 listados en la sección 3 de esta página:
-
-1. Falla medular con anemia y trombocitopenias progresivas (Hb <10 g/dl o Plt <100.000/mm³)
-2. Esplenomegalia masiva (>7 cm BRC) o progresivamente sintomática
-3. Adenopatías de gran tamaño (>10 cm) o progresivas/sintomáticas
-4. Linfocitosis progresiva >50 % en 2 meses o duplicada en <6 meses
-5. Citopenias autoinmunes (AHAI, PTI secundarios) refractarias a corticoides
-6. Compromiso extranodal sintomático o de riesgo
-7. Síntomas B (baja peso ≥10 kg en 6 meses, fatiga significativa PS ≤2, fiebre ≥38 °C por ≥2 semanas sin infección, sudoración nocturna ≥1 mes)
-
-!!! warning "Diferencias con iwCLL 2018"
-    El protocolo ANACAN escribe **baja de peso ≥10 kg** en 6 meses y **esplenomegalia masiva >7 cm**. El texto de iwCLL 2018 [6] define **baja de peso ≥10 %** en 6 meses y esplenomegalia masiva **≥6 cm bajo el reborde costal**. Usa los cortes de iwCLL.
-
-!!! note "No constituyen criterio"
-    Recuento Plt <100.000 estables en el tiempo, hipogammaglobulinemia, paraproteína monoclonal, alteraciones citogenéticas de alto riesgo ni linfocitosis por sí sola [36].
-
-### Planes terapéuticos
-
-```mermaid
-flowchart TD
-    A["LLC con diagnóstico confirmado"] --> B{"¿Cumple criterios<br/>de tratamiento?"}
-    B -- "No" --> P1["Plan 1: Seguimiento<br/>Hemograma c/3-6 meses"]
-    B -- "Sí" --> C["Biología molecular/FISH:<br/>del17p y/o TP53 mutado"]
-    C --> D{"¿Primera línea<br/>o segunda línea?"}
-    D -- "1ª línea" --> P2["Plan 2: Venetoclax-R<br/>Duración fija 2 años<br/>del17p(+)/(-) y/o TP53 mut(+)/(-)"]
-    D -- "2ª línea<br/>(refractariedad/progresión/recaída)" --> P3["Plan 3: Ibrutinib<br/>Indefinido<br/>del17p(-)(+) y/o TP53 mut(-)(+)"]
-```
-
-#### Plan 1 — LLC sin criterio para tratamiento
-
-- Seguimiento clínico y hemograma cada **3 a 6 meses**.
-- Un recuento de linfocitos elevado por sí solo **no** es indicación de inicio de tratamiento.
-- El inicio indebido de tratamiento **no** mejora el pronóstico.
-
-#### Plan 2 — Primera línea: Venetoclax-Rituximab (2 años, finito)
-
-**Indicación:** LLC con criterios para tratamiento, paciente apto, primera línea, **independientemente** del estado de del17p/TP53.
-
-| Paso | Indicación | Día/Plazo | Hospitalización |
-|---|---|---|---|
-| Criterio para tratamiento | Cumple criterios iwCLL | <1 mes antes | No |
-| Evaluación funcionalidad | Escala Clínica de Fragilidad + Charlson | <1 mes antes | No |
-| Definir riesgo de SLT | Clínica, TAC, hemograma <30 días | <1 mes antes | No |
-| Esquema Venetoclax-R | Duración total | **24 meses** | Sí/No |
-| 1.° ciclo Ven escalado | Escalada 5 semanas | Día 1 | Sí/No |
-| 2.° al 7.° ciclo Ven-R | Cada 28 días | Día 28 | No |
-| Evaluación mensual | Progresión o reacción adversa | Mes 1 al 3 | No |
-| 8.° al 24.° ciclo Ven | Venetoclax solo, cada 28 días | Cada 28 días | No |
-| Evaluación post término | 2 meses post fin de tratamiento | Post término | No |
-| Respuesta | RC, RP y EE | — | No |
-| Seguimiento | Clínico y hemograma | Cada 3-6 meses | No |
-
-#### Plan 3 — Segunda línea: Ibrutinib (indefinido)
-
-**Indicación:** LLC con criterios para tratamiento, apto, segunda línea, en **refractariedad, progresión o recaída**, independientemente del estado de del17p/TP53.
-
-| Paso | Indicación | Día/Plazo | Hospitalización |
-|---|---|---|---|
-| Criterio para tratamiento | Cumple criterios iwCLL en 2ª línea | <1 mes antes | No |
-| Esquema Ibrutinib | Tratamiento continuo | **Indefinido** | Sí/No |
-| Evaluación | Respuesta máxima | — | No |
-| Respuesta | RC, RP y EE | — | No |
-| Seguimiento | Clínico y hemograma | Cada 3-6 meses | No |
-
-### Esquema Venetoclax-Rituximab (detalle)
-
-!!! danger "Venetoclax se toma CON comida, no en ayuno"
-    Las tablas siguientes reproducen el protocolo ANACAN 2025, que indica «en ayuno». **Es un error:** la ficha técnica de venetoclax indica tomarlo **con una comida** [17]. Con una comida baja en grasa la exposición es unas 3,4 veces mayor que en ayunas, y con una comida grasa, 5,1 a 5,3 veces. En un paciente que lo toma en ayunas, el paso a tomarlo con comida aumenta bruscamente la exposición: hacerlo con control clínico y de laboratorio por el riesgo de lisis tumoral.
-
-!!! danger "Riesgo de síndrome de lisis tumoral"
-    El inicio de venetoclax en LLC se asocia a un elevado riesgo de SLT. Evaluar riesgo antes del inicio (TAC + hemograma <30 días). Los azoles (fluconazol, voriconazol, posaconazol, itraconazol) están **contraindicados** durante la fase de escalada por aumento del riesgo de SLT con riesgo vital.
-
-**Medidas de soporte:**
-
-- Cotrimoxazol forte, lunes, miércoles y viernes
-- Aciclovir 400 mg cada 12 h VO
-- Iniciar rituximab solo tras completar el escalamiento de venetoclax y con reducción tumoral adecuada (linfocitos reducidos y masa tumoral no masiva) para minimizar SLT
-
-**Escalada de venetoclax (5 semanas):**
-
-| Semana | Dosis | Días |
-|---|---|---|
-| 1 | 20 mg/día | 1–7 |
-| 2 | 50 mg/día | 8–14 |
-| 3 | 100 mg/día | 15–21 |
-| 4 | 200 mg/día | 22–28 |
-
-**Ciclo 1 (escalada) — detalle completo:**
-
-| Orden | Medicamento | Dosis | Día de adm | Dilución | Vía | Observaciones |
-|---|---|---|---|---|---|---|
-| 1 | Alopurinol | 100 mg c/8 h VO | –3 al +30 | — | VO | — |
-| 2 | Aciclovir | 400 mg c/12 h | Permanente | — | VO | — |
-| 4 | Levofloxacina | 500 mg/día | –3 en adelante | — | VO | Con RAN <500 o inicio de ATB EV |
-| 5 | Hidratación | 2000 cc/24 h | –3 al +30 | — | VO/EV | Subir dosis según tolerancia y riesgo |
-| 6 | Hospitalización | Alto riesgo de SLT | –3 a resolución | — | — | Ajustar según función renal |
-| — | Venetoclax (escalada) | 20→50→100→200 mg/día | Sem 1→4 | — | VO | En ayuno |
-
-**Ciclo 2 — Venetoclax-Rituximab:**
-
-| Orden | Medicamento | Dosis | Día de adm | Dilución | Vía | Observaciones |
-|---|---|---|---|---|---|---|
-| 1 | Venetoclax | 400 mg/día | 1 al 28 | — | VO | En ayuno |
-| 3 | Paracetamol | 1 g | 1 | SF 100 ml | EV | 30 min antes de rituximab |
-| 4 | Clorfenamina | 10 mg | 1 | SF 100 ml | EV | 30 min antes de rituximab |
-| 5 | Hidrocortisona | 100 mg | 1 | SF 100 ml | EV | 30 min antes de rituximab |
-| 6 | Rituximab | 375 mg/m² | 1 | SF 500–700 ml | EV | 1ª admin en 4 h lento; 1 mg/ml/min |
-
-**Ciclos 3–7:** Venetoclax 400 mg/día + Rituximab 500 mg/m² día 1 + premedicación.
-
-**Ciclos 8–12 y 13–24 (sin R):** Venetoclax 400 mg/día, 1 al 28, VO, en ayuno.
-
-**Ajuste de dosis de venetoclax con azoles:**
-
-| Azol | Dosis de venetoclax |
-|---|---|
-| Fluconazol o Isavuconazol | 200 mg/día |
-| Voriconazol | 100 mg/día |
-| Posaconazol | 70 mg/día |
-
-**Criterios de exclusión del esquema:**
-
-- Edad >80 años
-- Clearance de creatinina <30 ml/min
-- Insuficiencia cardíaca clínica
-- Deficiencia de 6GPD
-- Imposibilidad de adherencia a tratamientos y seguimiento
-
-**Modificación de dosis por neutropenia:**
-
-| Evento | Conducta |
-|---|---|
-| 1.° episodio RAN <1000 + fiebre/infección | Suspender venetoclax, filgrastim 300 mcg sc/día hasta RAN >1000, reiniciar a igual dosis |
-| 1.° episodio RAN <500 + fiebre/infección | Suspender, filgrastim, reiniciar a igual dosis |
-| 2.° y siguientes episodios RAN <1000 | Suspender, filgrastim, reiniciar con reducción de dosis |
-| Primer episodio Plaquetas <25.000 | Suspender, reiniciar a igual dosis una vez resuelto |
-| 2.° y siguientes Plaquetas <25.000 | Suspender, reiniciar con reducción de dosis |
-
-**Ajuste renal:** ClCr <80 → considerar riesgo elevado de SLT, hospitalización al inicio. ClCr ≥30 → 100 %. ClCr <30 → decisión de equipo.
-
-**Ajuste hepático:** Child Pugh A y B → 100 %. Child Pugh C → 50 %, monitorización frecuente.
-
-**Olvido de dosis:** <8 h → tomar lo antes posible. >8 h → omitir y retomar. >2 semanas → reiniciar con dosis escaladas.
-
-**Reinicio post SLT resuelto:**
-
-| Dosis al suspender | Dosis de reinicio |
-|---|---|
-| 200 mg | 100 mg |
-| 50 mg | 20 mg |
-| 20 mg | 10 mg |
-
-### Esquema Ibrutinib (segunda línea)
-
-**Medidas de soporte:**
-
-- Cotrimoxazol forte, lunes, miércoles y viernes
-- Serología para Ag de superficie Virus B previo a tratamiento
-- **No** requiere profilaxis de SLT
-
-| Orden | Medicamento | Dosis | Día de adm | Dilución | Vía | Observaciones |
-|---|---|---|---|---|---|---|
-| 1 | Ibrutinib | 420 mg/día | 1, 2, 3, 4, 5, 6 y 7 | — | VO | A la misma hora cada día, con agua |
-
-**Precauciones:**
-
-- Con inhibidores potentes de CYP3A4 (ketoconazol, itraconazol, voriconazol, posaconazol, claritromicina, telitromicina): considerar interrupción o reducción a **140 mg** VO/día
-- **No** administrar warfarina ni otros antagonistas de vitamina K ni inhibidores de la agregación plaquetaria junto a ibrutinib (riesgo de sangrado)
-- Vigilar fibrilación auricular/taquiarritmias, hipertensión, sangrado
-
-**Complicaciones cardiovasculares:**
-
-| Condición | Intervención |
-|---|---|
-| Taquiarritmias ventriculares | **Contraindicación** para ibrutinib |
-| Síntomas de IC, palpitaciones, arritmias, dolor retroesternal, disnea, mareos, desmayos | Suspensión temporal |
-| Portación de VHB | Interconsulta a gastroenterología |
-
-**Reinicio de ibrutinib posterior a toxicidad severa resuelta:**
-
-| Dosis al suspender | Dosis de reinicio |
-|---|---|
-| 420 mg/día | 280 mg/día |
-| 280 mg/día | 140 mg/día |
-| 140 mg/día | **Suspender definitivamente** |
-
-**Modificación por neutropenia/trombocitopenia:** Misma estructura que venetoclax (suspender, filgrastim, reiniciar con o sin reducción según número de episodios).
-
-**Ajuste renal:** ClCr ≥30 → 100 %. ClCr <30 → sin información disponible.
-
-**Ajuste hepático:** Child Pugh A → 280 mg/día. Child Pugh B → 140 mg/día. Child Pugh C → sin información disponible.
-
-### Evaluación de respuesta en LLC (protocolo ANACAN)
-
-| Criterio | RC | RP | Enfermedad progresiva | EE |
-|---|---|---|---|---|
-| Tamaño ganglionar | Ninguno >1,5 cm | Disminución ≥50 % | Aumento ≥50 % | Sin cambios objetivos |
-| Tamaño hígado/bazo | Normal, bazo <13 cm | Disminución ≥50 % | Aumento ≥50 % | Sin cambios objetivos |
-| Neutrófilos | >1.500 | >1.500 o elevación ≥50 % | Cualquiera | Cualquiera |
-| Linfocitos | Normal | Disminución >50 % | Aumento >50 % | Sin cambios objetivos |
-| Plaquetas | ≥100.000 | ≥100.000 o elevación ≥50 % | Descenso >50 % por LLC | Sin cambios objetivos |
-| Hemoglobina | >11 g/dl | >11 o elevación ≥50 % | Descenso ≥2 g/dl sobre basal | Sin cambios objetivos |
-| Linfocitosis medular | Normocelular, sin cél LLC | No realizada o presencia de cél LLC | Aumento 50 % | — |
-
-**Definiciones:**
-
-- **Recaída:** progresión en paciente que previamente había conseguido RC o RP durante 6 meses
-- **Enfermedad refractaria:** toda respuesta que no sea RC o RP, o progresión dentro de los 6 primeros meses tras último tratamiento
-- **EMR no detectable:** <1 célula de LLC por 10.000 leucocitos en sangre periférica
-
-### Riesgo de SLT según protocolo ANACAN
-
-| Riesgo | Hallazgos | Tipo de atención | Tratamiento |
-|---|---|---|---|
-| **Alto** | Ganglios ≥5 cm + linfocitos ≥25.000 ó ganglios ≥10 cm | Cerrada o abierta especializada | Alopurinol 100 mg c/8 h desde 48-72 h antes |
-| **Intermedio** | Ganglios <5 cm + linfocitos ≥25.000 ó ganglios 5-10 cm + linfocitos <25.000 | Cerrada/abierta especializada o abierta no especializada | Alopurinol + decisión del equipo |
-| **Bajo** | Ganglios <5 cm + linfocitos <25.000 | Abierta no especializada | Alopurinol 100 mg c/8 h por 7 días desde inicio |
-
-### Canasta GES 2025 — Fármacos cubiertos para LLC
-
-Desde el 1 de diciembre de 2025, la canasta GES incluye:
-
-- **Quimioterapias:** Azacitidina, **Venetoclax**, Metotrexato intratecal (6 dosis)
-- **Medicamentos de soporte:** Alopurinol, Aciclovir, Levofloxacina, Fluconazol, Ceftriaxona, Ceftazidima, Cloxacilina, Amikacina, Cotrimoxazol, Vancomicina, Paracetamol, Factor estimulante de colonias, Hidroxicarbamida, entre otros [36]
-- **Ibrutinib y Venetoclax** incorporados como nuevas terapias en la canasta 2025
-
-!!! tip "Medicamentos DAC"
-    Ibrutinib se obtiene a través del mecanismo de **Drogas de Alto Costo (DAC)**. La solicitud debe ser validada por el Comité Oncológico local y realizada a través de la plataforma correspondiente [36].
+En 2024 se diagnosticaron **1.028 leucemias** en personas ≥15 años, de las cuales 458 (45 %) correspondieron a leucemia crónica; el **50 % (~229 casos)** correspondería a LLC. Edad media de presentación: **65 años**; incidencia ajustada: **1,1 por 100.000 hab./año** [36]. **[V-TF]**
 
 ## 9. Recaída
 

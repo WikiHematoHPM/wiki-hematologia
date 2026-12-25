@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 2026-12-25 (34) — LLC: solo recomendaciones internacionales
+- Retiradas de la página y de los apuntes las recomendaciones del protocolo ANACAN/MINSAL 2025 (criterios, planes, esquemas, evaluación de respuesta, riesgo de lisis y canasta de fármacos); se conserva la epidemiología chilena y el apartado GES.
+- Criterios de tratamiento iwCLL 2018 completos, cotejados con el texto de la guía.
+
 ## 2026-12-25 (33) — Apuntes visuales de LLC y corrección sobre venetoclax
 - Dos apuntes visuales de LLC (tratamiento y seguridad de venetoclax).
 - **Venetoclax se toma con comida:** corregido «en ayuno» en LMA (error de transcripción) y advertencia en LLC (error del protocolo ANACAN de LLC).

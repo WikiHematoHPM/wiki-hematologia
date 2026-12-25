@@ -54,7 +54,7 @@ class D:
 
 
 d=D('Leucemia linfocítica crónica','No toda LLC se trata: se trata la enfermedad activa')
-d.note='Criterios iwCLL y ANACAN cotejados a texto completo; ensayos por resumen [V-RS]. Wiki de Hematología.'
+d.note='Criterios iwCLL cotejados a texto completo; ensayos por resumen [V-RS]. Wiki de Hematología.'
 a=d.box(700,185,1300,'¿Hay enfermedad activa? (iwCLL 2018; basta uno)',['Hb <10 g/dL o plaquetas <100 ×10⁹/L progresivas','Bazo ≥6 cm o ganglios ≥10 cm, o progresivos / sintomáticos','Linfocitos +50 % en 2 meses, o se duplican en <6 meses','Citopenia autoinmune refractaria a corticoides · compromiso extranodal','Baja ≥10 % del peso en 6 meses, fatiga (ECOG ≥2), fiebre ≥2 semanas, sudor nocturno ≥1 mes'],'m')
 y=a['b']+75
 no=d.box(365,y,620,'No: observar',['Control y hemograma cada 3–6 meses'],'g')
@@ -66,12 +66,11 @@ p=d.box(365,y,620,'Sí',['Inhibidor de BTK continuo (práctica habitual, por ver
 n=d.box(1035,y,620,'No',['Duración fija con venetoclax, o inhibidor de BTK continuo'],'g'); d.fan(q,[p,n])
 y=max(p['b'],n['b'])+50
 t=d.box(700,y,1300,'Duración fija: la evidencia',['Venetoclax + obinutuzumab, 12 meses (CLL14): PFS mediana 76,2 vs 36,4 meses','Acalabrutinib + venetoclax ± obinutuzumab (AMPLIFY): PFS 36 meses 76,5 / 83,1 % vs 66,5 %','Ibrutinib + venetoclax (ficha técnica)'],'n')
-c=d.box(700,t['b']+30,1300,'En Chile (protocolo ANACAN/MINSAL 2025, GES)',['1.ª línea: venetoclax + rituximab por 24 meses, con o sin del17p/TP53','2.ª línea: ibrutinib indefinido'],'y')
-d.save('llc-1-tratamiento','iwCLL 2018 [6] · CLL14 [10] · AMPLIFY [9] · Ficha venetoclax [17] · ANACAN 2025 [36]')
+d.save('llc-1-tratamiento','iwCLL 2018 [6] · CLL14 [10] · AMPLIFY [9] · Ficha venetoclax [17]')
 
 d=D('Venetoclax en LLC: seguridad','El riesgo principal al inicio es el síndrome de lisis tumoral')
 d.note='Ficha técnica de la Unión Europea; verificar la ficha ISP Chile y el protocolo local. Wiki de Hematología.'
-a=d.box(700,185,1300,'Tomar SIEMPRE con comida',['En ayuno se absorbe mucho menos. El protocolo ANACAN dice «en ayuno»: es un error'],'r')
+a=d.box(700,185,1300,'Tomar SIEMPRE con comida',['En ayunas se absorbe mucho menos'],'r')
 y=a['b']+35; xs=[195,530,865,1200]; prev=None
 ws=[d.box(x,y,300,f'Semana {i+1}' if i<4 else '',[v],'q') for i,(x,v) in enumerate(zip(xs,['20 mg/día','50 mg/día','100 mg/día','200 mg/día']))]
 for u,v in zip(ws,ws[1:]): d.arrow([(u['r'],u['m']),(v['l'],v['m'])])
@@ -85,4 +84,4 @@ d.fan(h,r)
 y=max(x['b'] for x in r)+35
 i=d.box(700,y,1300,'Interacciones',['Inhibidores potentes de CYP3A (azoles): contraindicados en la escalada','Después: reducir a ≤100 mg. Moderados: evitar en escalada o reducir ≥50 %','Evitar inductores, hierba de San Juan, pomelo, naranja amarga y carambola'],'n')
 d.box(700,i['b']+30,1300,'Vigilar',['Potasio, ácido úrico, fósforo, calcio y creatinina en cada escalón · neutropenia · infecciones'],'q')
-d.save('llc-2-venetoclax','Ficha técnica de venetoclax [17] · ANACAN 2025 [36]')
+d.save('llc-2-venetoclax','Ficha técnica de venetoclax [17]')
