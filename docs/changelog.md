@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 2026-12-25 (32) — Algoritmo de MAT y apuntes de linfomas
+
+- Algoritmo de microangiopatía trombótica (adaptado de [200]) en hemostasia y trombosis.
+- Dos apuntes visuales de linfomas; precisiones sobre sufijos A/B y estadio II voluminoso (Lugano).
+
 ## 2026-12-22 (31) — Apuntes visuales de anemias y correcciones
 - Apuntes visuales al inicio de las páginas de anemia ferropénica, megaloblástica, de la inflamación y hemolíticas (`docs/img/apuntes/`).
 - Apunte visual de aplasia medular adquirida (estilo dibujado a mano).

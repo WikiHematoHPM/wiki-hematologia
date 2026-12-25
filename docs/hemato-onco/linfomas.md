@@ -6,6 +6,16 @@
 !!! info "Alcance de esta página"
     Esta página cubre **solo diagnóstico y etapificación** de los linfomas no Hodgkin más frecuentes y del linfoma de Hodgkin. **No incluye tratamiento** (algoritmos de primera línea, esquemas de quimioterapia/inmunoterapia ni manejo de recaída/refractariedad): eso queda pendiente de desarrollo en una página aparte. La leucemia linfocítica crónica/linfoma linfocítico pequeño (LLC/LLP) y los linfomas T periféricos **no** están incluidos aquí — LLC ya se desarrolla en [Leucemia linfocítica crónica](llc.md).
 
+## Apunte visual
+
+![Apunte visual: linfomas, diagnóstico y etapificación](../img/apuntes/linfomas-1-etapificacion.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/linfomas-1-etapificacion.png){ download }
+
+![Apunte visual: linfomas, subtipos e índices](../img/apuntes/linfomas-2-subtipos.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/linfomas-2-subtipos.png){ download }
+
 ## 1. Resumen rápido
 
 | Entidad | Célula de origen | Alteración genética clave | Marcador distintivo | Patrón clínico típico |
@@ -172,7 +182,7 @@ La **clasificación de Lugano (2014)** [131] **[V-RS]** es el estándar actual d
 
 | Categoría | Estadios | Uso práctico |
 |---|---|---|
-| **Limitada** | I, II (incluyendo IE y IIE contiguo) | Guía decisiones de campo/dosis de radioterapia y duración de tratamiento abreviado en varios linfomas |
+| **Limitada** | I, II (incluyendo IE y IIE contiguo) no voluminoso; el II voluminoso se considera limitado o avanzado según histología y factores pronósticos [131] | Guía decisiones de campo/dosis de radioterapia y duración de tratamiento abreviado en varios linfomas |
 | **Extensa (avanzada)** | III, IV | Guía uso de esquemas sistémicos de duración estándar/prolongada |
 
 ### 9.3 Rol del PET-CT
@@ -187,7 +197,7 @@ La **clasificación de Lugano (2014)** [131] **[V-RS]** es el estándar actual d
 
 ### 9.5 Designadores adicionales
 
-- **A/B**: ausencia (A) o presencia (B) de síntomas sistémicos (fiebre, sudoración nocturna, pérdida de peso >10 % en 6 meses) — relevante principalmente en linfoma de Hodgkin.
+- **A/B**: ausencia (A) o presencia (B) de síntomas sistémicos (fiebre, sudoración nocturna, pérdida de peso >10 % en 6 meses) — en la clasificación de Lugano estos sufijos se usan **solo en linfoma de Hodgkin** [131] **[V-RS]**.
 - **E**: extensión extranodal contigua a un sitio ganglionar.
 - **S**: compromiso esplénico (terminología histórica de Ann Arbor, aún referenciada en algunos informes).
 - **X**: enfermedad voluminosa (*bulky*) — el umbral varía según la entidad y el protocolo (frecuentemente ≥10 cm o relación mediastino/tórax específica), y es relevante para decisiones de campo de radioterapia que no se desarrollan en esta página.

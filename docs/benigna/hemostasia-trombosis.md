@@ -267,6 +267,16 @@ flowchart TD
 
 ---
 
+### 8.4 Microangiopatía trombótica: enfoque diagnóstico global
+
+Adaptado y traducido de la figura de Brocklebank et al. [200] **[V-RS]** (solo se revisó el resumen; el algoritmo proviene de la figura aportada por el equipo docente). La figura es de 2018: los elementos marcados con * se agregaron desde esta wiki [78][84].
+
+![Algoritmo de microangiopatía trombótica](../img/apuntes/mat-algoritmo.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mat-algoritmo.png){ download }
+
+---
+
 ## 9. Fármacos y dosis
 
 ### 9.1 Enfermedad de von Willebrand
@@ -383,7 +393,7 @@ flowchart TD
 
 ## 15. Referencias de esta página
 
-**[73]** ASH 2018 TIH · **[74]** ASH 2023 trombofilias · **[75]** ASH/ISTH/NHF/WFH 2021 VWD (diagnóstico) · **[76]** ASH/ISTH/NHF/WFH 2021 VWD (manejo) · **[77]** ISTH 2020 PTT (diagnóstico) · **[78]** ISTH 2025 PTT (actualización) · **[79]** ISTH 2025 CID · **[80]** ACR/EULAR 2023 SAF · **[81]** ISTH 2024 hemofilia congénita · **[82]** Consenso AHA (Tiede et al. 2020) · **[83]** Modelo celular hemostasia (Hoffman & Monroe / Smith 2009) · **[84]** SHUa/TMA complemento (KDIGO/revisiones) · **[85]** PLASMIC score (Bendapudi et al. 2017; Li et al. 2018) · **[86]** AHA en era emicizumab (JTH 2024) — ver [lista completa](../referencias.md).
+**[73]** ASH 2018 TIH · **[74]** ASH 2023 trombofilias · **[75]** ASH/ISTH/NHF/WFH 2021 VWD (diagnóstico) · **[76]** ASH/ISTH/NHF/WFH 2021 VWD (manejo) · **[77]** ISTH 2020 PTT (diagnóstico) · **[78]** ISTH 2025 PTT (actualización) · **[79]** ISTH 2025 CID · **[80]** ACR/EULAR 2023 SAF · **[81]** ISTH 2024 hemofilia congénita · **[82]** Consenso AHA (Tiede et al. 2020) · **[83]** Modelo celular hemostasia (Hoffman & Monroe / Smith 2009) · **[84]** SHUa/TMA complemento (KDIGO/revisiones) · **[85]** PLASMIC score (Bendapudi et al. 2017; Li et al. 2018) · **[86]** AHA en era emicizumab (JTH 2024) · **[200]** Brocklebank et al. 2018, MAT y riñón — ver [lista completa](../referencias.md).
 
 ---
 
