@@ -3,6 +3,20 @@
 !!! info "Ficha de la página"
     **Última revisión:** 2026-11-22 · **Fuentes base:** guía EHA-ESMO 2021 [30] (texto completo leído, HemaSphere) para la estructura general del manejo de MM, actualizada con ensayos pivotales 2023–2025 y criterios IMWG vigentes: PERSEUS [121], IMROZ [122], AQUILA [120], CARTITUDE-4 [124], anticuerpos biespecíficos [125]–[127], R2-ISS [123] y criterios diagnósticos IMWG 2014 [117]. Página ampliada para cubrir el **espectro completo de gammapatías monoclonales** (MGUS, SMM, MM, plasmocitoma, **amiloidosis AL** y **macroglobulinemia de Waldenström**), con estadificación Mayo revisada 2012 [156] y ensayo ANDROMEDA [157] para amiloidosis AL, y criterios OMS/ICC 2022 [129][130], IPSSWM/R-IPSSWM [159][160] y ensayo ASPEN [163] para Waldenström, y actualización 2026 de síndrome POEMS [183] y revisiones de enfermedades de cadenas pesadas [184][185]. Las dosis exactas por ciclo y el soporte específico (enfermedad ósea, renal, infecciones) siguen **[PV]**; ver sección de Pendientes.
 
+## Apunte visual
+
+![Apunte visual: gammapatías y mieloma, diagnóstico](../img/apuntes/mieloma-1-diagnostico.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mieloma-1-diagnostico.png){ download }
+
+![Apunte visual: mieloma, primera línea](../img/apuntes/mieloma-2-primera-linea.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mieloma-2-primera-linea.png){ download }
+
+![Apunte visual: mieloma, recaída](../img/apuntes/mieloma-3-recaida.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mieloma-3-recaida.png){ download }
+
 ## 1. Resumen rápido
 
 - Las gammapatías monoclonales forman un **espectro continuo**: MGUS → mieloma múltiple quiescente (SMM) → mieloma múltiple (MM) activo, con el plasmocitoma solitario como entidad aparte (clon localizado) [117] **[V-RS]**.
@@ -151,7 +165,7 @@ flowchart TD
     B -->|Sí, trasplantable| C[Inducción cuádruple:<br/>Dara-VRd x4-6 ciclos - PERSEUS]
     C --> D[Melfalán 200 mg/m² + ASCT]
     D --> E[Consolidación Dara-VRd<br/>breve]
-    E --> F[Mantención: daratumumab + lenalidomida<br/>hasta EMR negativa sostenida x12 meses,<br/>luego solo lenalidomida]
+    E --> F[Mantención: daratumumab + lenalidomida;<br/>suspender daratumumab tras >=24 meses<br/>con RC y EMR negativa sostenida 12 meses,<br/>y seguir lenalidomida]
     B -->|No trasplantable, fit| G[Isa-VRd continuo - IMROZ<br/>o Dara-VRd - PERSEUS/CEPHEUS]
     B -->|No trasplantable, frágil| H[Esquemas adaptados:<br/>DaraRd, VRd-lite o DaraVMP]
     G --> I[Continuar hasta progresión<br/>o toxicidad]

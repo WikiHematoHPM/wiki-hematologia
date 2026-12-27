@@ -1,5 +1,8 @@
 # Registro de cambios
 
+## 2026-12-26 (38) — Mieloma: apuntes visuales
+- Tres apuntes visuales; se agrega en el algoritmo la condición de ≥24 meses de mantención antes de suspender daratumumab (PERSEUS).
+
 ## 2026-12-26 (37) — Linfoma primario del SNC y vitreorretiniano
 - Página nueva (subtema de linfomas) según la guía BSH 2026, con dos apuntes visuales.
 
