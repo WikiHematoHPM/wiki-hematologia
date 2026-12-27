@@ -68,7 +68,9 @@ nav:
       - Citopenias y estudio inicial: benigna/citopenias-estudio-inicial.md
   - Hemato-oncología:
       - hemato-onco/index.md
-      - Linfomas (diagnóstico y etapificación): hemato-onco/linfomas.md
+      - Linfomas:
+          - Diagnóstico y etapificación: hemato-onco/linfomas.md
+          - Linfoma primario del SNC: hemato-onco/linfoma-primario-snc.md
       - Leucemia linfocítica crónica (LLC): hemato-onco/llc.md
       - Leucemia mieloide aguda (LMA): hemato-onco/lma.md
       - LLA-B >60 años y frágiles: hemato-onco/lla.md

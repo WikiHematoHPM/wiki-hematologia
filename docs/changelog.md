@@ -1,5 +1,8 @@
 # Registro de cambios
 
+## 2026-12-26 (37) — Linfoma primario del SNC y vitreorretiniano
+- Página nueva (subtema de linfomas) según la guía BSH 2026, con dos apuntes visuales.
+
 ## 2026-12-26 (36) — LLA-B del adulto mayor: reescrita con evidencia internacional
 - Reemplazado el contenido basado en el protocolo ANACAN 2025 por ELN 2024 y ensayos publicados; se conservan los datos chilenos de epidemiología y GES.
 - Dos apuntes visuales.

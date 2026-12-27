@@ -16,6 +16,9 @@
 
 [Descargar en PNG](../img/apuntes/linfomas-2-subtipos.png){ download }
 
+!!! tip "Subtema"
+    [Linfoma primario del sistema nervioso central y vitreorretiniano](linfoma-primario-snc.md)
+
 ## 1. Resumen rápido
 
 | Entidad | Célula de origen | Alteración genética clave | Marcador distintivo | Patrón clínico típico |
