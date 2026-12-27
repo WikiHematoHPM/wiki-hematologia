@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 2026-12-26 (36) — LLA-B del adulto mayor: reescrita con evidencia internacional
+- Reemplazado el contenido basado en el protocolo ANACAN 2025 por ELN 2024 y ensayos publicados; se conservan los datos chilenos de epidemiología y GES.
+- Dos apuntes visuales.
+
 ## 2026-12-25 (35) — LMA: solo recomendaciones internacionales, correcciones y apuntes
 - Retirado el apartado de protocolos ANACAN/MINSAL 2025.
 - Corregidos: umbral de blastos; CEBPA y genes adversos de ELN 2022; mantención y aprobación europea de quizartinib; venetoclax con inhibidores de CYP3A.

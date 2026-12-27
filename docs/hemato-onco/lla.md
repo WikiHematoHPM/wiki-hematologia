@@ -1,305 +1,126 @@
 # Leucemia linfoblástica aguda de células B (LLA-B) en mayores de 60 años y pacientes frágiles
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-11 · **Fuente base:** Protocolo Clínico «Leucemia Linfoblástica Aguda de Células B en Mayores de 60 Años y Frágiles», Programa de Cáncer del Adulto 2025, ANACAN/DIPRECE/Subsecretaría de Salud Pública, MINSAL Chile [39]. Incorporado a la canasta GES desde el 1 de diciembre de 2025 (D.S. N.º 29/2025). Basado en protocolos de la Universidad de Oxford (NSSG). **[V-TF]**
+    **Última revisión:** 2026-12-26 · **Fuente base:** recomendaciones ELN 2024 [204] y ensayos clínicos publicados. ELN revisada por extractos y ensayos por resumen (**[V-RS]**), salvo E1910 [207] (texto completo, **[V-TF]**). Las dosis deben confirmarse en el protocolo del estudio o la ficha técnica antes de prescribir.
+
+## Apunte visual
+
+![Apunte visual: LLA-B Ph positiva y negativa](../img/apuntes/lla-1-primera-linea.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/lla-1-primera-linea.png){ download }
+
+![Apunte visual: LLA-B, soporte y recaída](../img/apuntes/lla-2-seguridad-recaida.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/lla-2-seguridad-recaida.png){ download }
 
 ## 1. Resumen rápido
 
-- La LLA-B representa el **~20-25 %** de las leucemias agudas del adulto.
-- En Chile (2024): 1.028 leucemias en ≥15 años → 570 agudas (55 %) → **~140 LLA-B** estimadas.
-- Los pacientes **>60 años y/o frágiles** tienen peor pronóstico por menor tolerancia a quimioterapia intensiva y mayor frecuencia de **cromosoma Philadelphia** (Ph+).
-- El protocolo ANACAN 2025 estratifica en **8 escenarios para ancianos (OLD)** y **8 para frágiles (FRAIL)**, según estado de CD20 y Ph.
-- El dasatinib (inhibidor de tirosina quinasa, ITK) para pacientes Ph+ se obtiene vía mecanismo **DAC** (Drogas de Alto Costo).
+- En los mayores predomina la estirpe B y la LLA **Ph+** es frecuente (24–51 %) [204] **[V-RS]**.
+- La muerte precoz depende de la edad y la comorbilidad; una **prefase** ayuda a estabilizar antes de inducir [204] **[V-RS]**.
+- **Ph+:** el inhibidor de tirosina quinasa (ITK) es el componente central y permite reducir la quimioterapia [204] **[V-RS]**.
+- **Ph−:** los anticuerpos (inotuzumab, blinatumomab, rituximab) permiten regímenes de menor intensidad [204][208][209] **[V-RS]**.
+- La **enfermedad medible residual (EMR)** guía las decisiones; umbral habitual 0,01 % [204] **[V-RS]**.
 
-## 2. Clasificación del paciente
+### En Chile
 
-### Evaluación de fragilidad
+- En Chile (2024): 1.028 leucemias en ≥15 años → 570 agudas (55 %) → **~140 LLA-B** estimadas. [39]
+- La LLA-B en mayores de 60 años y frágiles está incorporada a la canasta GES desde el 1 de diciembre de 2025 (D.S. N.º 29/2025) [39].
 
-Se utiliza la **Escala Clínica de Fragilidad** (1-9), validada en Chile (Browne et al. 2025):
+## 2. Evaluación inicial
 
-| Puntuación | Estado | Clasificación protocolo |
-|---|---|---|
-| 1–4 | En buen estado hasta vulnerable | **OLD** (anciano apto) |
-| 5–6 | Fragilidad leve a moderada | **FRAIL** (frágil) |
-| 7–9 | Fragilidad severa a terminal | Evaluar caso a caso vs mejor soporte |
-
-### Clasificación biológica
-
-| Marcador | Impacto |
+| Qué definir | Para qué |
 |---|---|
-| **CD20** (+/−) | Define si se agrega **rituximab** al esquema |
-| **Ph (cromosoma Philadelphia)** (+/−) | Define si se agrega **dasatinib** (ITK) al esquema |
+| Comorbilidad (p. ej., HCT-CI), estado funcional y fragilidad | Elegir intensidad |
+| *BCR::ABL1* (Ph) | Agregar ITK |
+| CD20, CD19 y CD22 | Rituximab, blinatumomab, inotuzumab |
+| Citogenética de alto riesgo | Pronóstico y trasplante |
+| Serología de hepatitis B | Antes de rituximab |
 
-Esto genera **4 combinaciones** para cada grupo (OLD y FRAIL):
+No hay consenso sobre el manejo óptimo en los pacientes mayores [204] **[V-RS]**: ofrecer un ensayo clínico cuando exista.
 
-| Combinación | CD20 | Ph | Esquema |
-|---|---|---|---|
-| Esquema base | − | − | LAL-07 OLD / FRAIL |
-| + Rituximab | + | − | LAL-07 OLD-R / FRAIL-R |
-| + Dasatinib | − | + | LAL-07 OLD-ITK / FRAIL-ITK |
-| + Rituximab + Dasatinib | + | + | LAL-07 OLD-R-ITK / FRAIL-R-ITK |
-
-## 3. Algoritmo de tratamiento
+## 3. Algoritmo
 
 ```mermaid
 flowchart TD
-    A["LLA-B en ≥60 años"] --> B["Escala Clínica de Fragilidad"]
-    B -- "1-4" --> OLD["Grupo OLD (anciano apto)"]
-    B -- "5-6" --> FRAIL["Grupo FRAIL (frágil)"]
-    B -- "7-9" --> SOPORTE["Mejor soporte / caso a caso"]
-    
-    OLD --> C1{"CD20 y Ph"}
-    FRAIL --> C2{"CD20 y Ph"}
-    
-    C1 -- "CD20− Ph−" --> O1["LAL-07 OLD"]
-    C1 -- "CD20+ Ph−" --> O2["LAL-07 OLD-R"]
-    C1 -- "CD20− Ph+" --> O3["LAL-07 OLD-ITK"]
-    C1 -- "CD20+ Ph+" --> O4["LAL-07 OLD-R-ITK"]
-    
-    C2 -- "CD20− Ph−" --> F1["LAL-07 FRAIL"]
-    C2 -- "CD20+ Ph−" --> F2["LAL-07 FRAIL-R"]
-    C2 -- "CD20− Ph+" --> F3["LAL-07 FRAIL-ITK"]
-    C2 -- "CD20+ Ph+" --> F4["LAL-07 FRAIL-R-ITK"]
-    
-    O1 --> TX["Fases: Inducción → Consolidación<br/>→ Interinducción → Mantención<br/>→ Profilaxis SNC"]
-    O2 --> TX
-    O3 --> TX
-    O4 --> TX
-    F1 --> TX
-    F2 --> TX
-    F3 --> TX
-    F4 --> TX
+    A["LLA-B en ≥60 años o frágil"] --> P["Prefase y evaluación"]
+    P --> Q{"¿BCR::ABL1?"}
+    Q -- "Ph+" --> T["ITK + corticoides o quimioterapia reducida"]
+    T --> B["Blinatumomab"]
+    Q -- "Ph−" --> I["Inotuzumab + quimioterapia de baja intensidad"]
+    I --> M["Consolidación (blinatumomab) y mantención"]
+    B --> E{"EMR"}
+    M --> E
+    E -- "Persiste o reaparece" --> R["Cambiar de terapia; valorar alo-TPH si es candidato"]
 ```
 
-## 4. Escenarios terapéuticos — Grupo OLD (anciano apto, Fragilidad 1-4)
+## 4. LLA-B Ph positiva
 
-### Escenario 1: OLD — CD20(−) Ph(−)
-
-**Esquema LAL-07 OLD**
-
-| Fase | Fármacos clave | Duración |
+| Estrategia | Evidencia | Resultado |
 |---|---|---|
-| **Inducción fase 1** | Dexametasona, Vincristina, Asparaginasa | 4 semanas |
-| **Inducción fase 2** | Ciclofosfamida, Citarabina, Mercaptopurina | 4 semanas |
-| **Consolidación** | Metotrexato altas dosis, Asparaginasa | Ciclos alternados |
-| **Interinducción** | Dexametasona, Vincristina, Asparaginasa, Metotrexato | — |
-| **Mantención** | Mercaptopurina diaria + Metotrexato semanal | Hasta 2,5 años desde RC |
-| **Profilaxis SNC** | MTX intratecal (6 dosis) | Durante inducción y consolidación |
+| **Dasatinib + glucocorticoides → blinatumomab** (D-ALBA, fase 2, 24–82 años, mediana 54) [205] | Sin quimioterapia | RC 98 %; respuesta molecular 60 % tras 2 ciclos de blinatumomab; SG 95 % y SLE 88 % a 18 meses **[V-RS]** |
+| **Ponatinib vs imatinib** + quimioterapia reducida (PhALLCON, fase 3, ≥18 años, mediana 54) [206] | Aleatorizado | RC con EMR negativa al final del ciclo 3: 34,4 % vs 16,7 %; eventos arteriales 2,5 % vs 1,2 % **[V-RS]** |
 
-### Escenario 2: OLD — CD20(+) Ph(−)
+- **Ponatinib:** 30 mg/día, bajar a 15 mg al lograr RC con EMR negativa [206] **[V-RS]**.
+- Con regímenes sin quimioterapia hay recaídas en SNC: la profilaxis debe ser intensiva [204] **[V-RS]**.
+- El papel del alo-TPH puede reducirse con los ITK de tercera generación; requiere estudios prospectivos [204] **[V-RS]**.
+- Ambos ensayos incluyeron adultos de todas las edades: no son específicos de mayores ni de frágiles.
 
-**Esquema LAL-07 OLD-R:** Idéntico al esquema OLD base, agregando **Rituximab 375 mg/m²** en inducción fase 1 (día 1 y 8) y durante la consolidación.
+## 5. LLA-B Ph negativa
 
-### Escenario 3: OLD — CD20(−) Ph(+)
+### 5.1 Inotuzumab + quimioterapia de baja intensidad
 
-**Esquema LAL-07 OLD-ITK:** Esquema OLD base, agregando **Dasatinib 140 mg/día VO** de forma continua desde el día 1 de la inducción. El dasatinib se mantiene durante todas las fases de tratamiento.
-
-### Escenario 4: OLD — CD20(+) Ph(+)
-
-**Esquema LAL-07 OLD-R-ITK:** Esquema OLD base con **Rituximab** y **Dasatinib** combinados según escenarios 2 y 3.
-
-### Escenarios 5-8: Respuesta a la inducción
-
-| Escenario | Situación | Conducta |
-|---|---|---|
-| 5 | RC tras inducción fase 1 | Continuar con inducción fase 2 y consolidación |
-| 6 | RC tras inducción fase 2 | Continuar consolidación |
-| 7 | Refractariedad post-inducción | Protocolo de rescate institucional o mejor soporte |
-| 8 | Recaída post-RC | Re-inducción (si intervalo libre >6 meses) o rescate |
-
-## 5. Escenarios terapéuticos — Grupo FRAIL (frágil, Fragilidad 5-6)
-
-### Escenario 9: FRAIL — CD20(−) Ph(−)
-
-**Esquema LAL-07 FRAIL**
-
-Las dosis del grupo FRAIL son **reducidas** respecto al grupo OLD:
-
-| Fase | Diferencias vs OLD |
-|---|---|
-| **Inducción fase 1** | Dexametasona a dosis reducida, Vincristina máximo 2 mg, sin Asparaginasa si contraindicada |
-| **Inducción fase 2** | Ciclofosfamida y Citarabina a dosis reducidas |
-| **Consolidación** | Metotrexato a dosis reducidas (1 g/m² vs 3 g/m²) |
-| **Mantención** | Igual que OLD: Mercaptopurina + Metotrexato semanal |
-| **Profilaxis SNC** | MTX intratecal (6 dosis) |
-
-### Escenario 10: FRAIL — CD20(+) Ph(−)
-
-**Esquema LAL-07 FRAIL-R:** Esquema FRAIL base + Rituximab 375 mg/m².
-
-### Escenario 11: FRAIL — CD20(−) Ph(+)
-
-**Esquema LAL-07 FRAIL-ITK:** Esquema FRAIL base + Dasatinib 140 mg/día VO continuo.
-
-### Escenario 12: FRAIL — CD20(+) Ph(+)
-
-**Esquema LAL-07 FRAIL-R-ITK:** Esquema FRAIL base + Rituximab + Dasatinib.
-
-### Escenarios 13-16: Respuesta a la inducción (FRAIL)
-
-Misma lógica que escenarios 5-8 del grupo OLD, con mayor umbral para indicar rescate agresivo en pacientes frágiles.
-
-## 6. Detalle de fármacos — Esquema LAL-07 OLD (base)
-
-### Inducción fase 1 (4 semanas)
-
-| Orden | Medicamento | Dosis | Día | Vía | Observaciones |
-|---|---|---|---|---|---|
-| 1 | Dexametasona | 10 mg/m²/día | 1–5 y 15–19 | VO/EV | Reducir gradualmente |
-| 2 | Vincristina | 2 mg (dosis fija) | 1, 8, 15, 22 | EV | No exceder 2 mg |
-| 3 | Asparaginasa | 5.000 UI/m² | 5, 15 | IM/EV | Vigilar pancreatitis, coagulopatía, alergia |
-| 4 | MTX intratecal | 12,5 mg | 1 y 15 | IT | Profilaxis SNC |
-
-### Inducción fase 2 (4 semanas)
-
-| Orden | Medicamento | Dosis | Día | Vía | Observaciones |
-|---|---|---|---|---|---|
-| 1 | Ciclofosfamida | 500 mg/m² | 1, 15 | EV | Con mesna (60 % de la dosis) |
-| 2 | Citarabina | 75 mg/m²/día | 2–5 y 9–12 | SC | — |
-| 3 | Mercaptopurina | 50 mg/m²/día | 1–28 | VO | Ajustar con alopurinol |
-
-### Consolidación (ciclos alternados)
-
-**Ciclo A — Metotrexato altas dosis:**
-
-| Orden | Medicamento | Dosis | Día | Vía | Observaciones |
-|---|---|---|---|---|---|
-| 1 | Metotrexato | 3 g/m² | 1 | EV en 24 h | Con leucovorina de rescate a las 36 h |
-| 2 | Asparaginasa | 5.000 UI/m² | 2 | IM | — |
-| 3 | MTX intratecal | 12,5 mg | 1 | IT | — |
-
-**Ciclo B — Reinducción:**
-
-| Orden | Medicamento | Dosis | Día | Vía |
-|---|---|---|---|---|
-| 1 | Dexametasona | 10 mg/m²/día | 1–5 | VO |
-| 2 | Vincristina | 2 mg | 1, 8 | EV |
-| 3 | Asparaginasa | 5.000 UI/m² | 5 | IM |
-
-### Mantención (hasta 2,5 años desde RC)
-
-| Orden | Medicamento | Dosis | Frecuencia | Vía |
-|---|---|---|---|---|
-| 1 | Mercaptopurina | 75 mg/m²/día | Diaria | VO |
-| 2 | Metotrexato | 20 mg/m²/semana | Semanal | VO |
-| — | Pulsos de vincristina + dexametasona | Vincristina 2 mg + Dexa 10 mg/m² × 5 d | Mensual (primeros 12 meses) | EV/VO |
-
-### Profilaxis del SNC
-
-- **6 dosis de MTX intratecal** (12,5 mg): 2 en inducción fase 1, 2 en inducción fase 2 (si necesarias), 2 en consolidación.
-- No se indica radioterapia craneal de rutina en >60 años.
-
-## 7. Detalle de fármacos — Esquema LAL-07 FRAIL (base)
-
-### Diferencias con esquema OLD
-
-| Parámetro | OLD | FRAIL |
-|---|---|---|
-| Dexametasona (inducción) | 10 mg/m²/día | 6 mg/m²/día |
-| Ciclofosfamida | 500 mg/m² | 300 mg/m² |
-| Citarabina (fase 2) | 75 mg/m²/día | 50 mg/m²/día |
-| Metotrexato alta dosis | 3 g/m² | 1 g/m² |
-| Asparaginasa | 5.000 UI/m² | Evaluar caso a caso (riesgo aumentado) |
-
-!!! note "Principio de ajuste"
-    Las dosis del grupo FRAIL buscan mantener eficacia con menor toxicidad. El equipo debe ajustar individualmente según tolerancia, función hepática y renal, y respuesta precoz [39].
-
-## 8. Dasatinib en LLA-B Ph+
-
-### Indicaciones
-
-- Todo paciente con LLA-B **Ph+** (t(9;22) / *BCR::ABL1*), tanto OLD como FRAIL.
-- Se inicia desde el **día 1 de la inducción** y se mantiene de forma continua.
-
-### Dosis y administración
-
-| Parámetro | Detalle |
-|---|---|
-| Dosis | **140 mg/día** VO |
-| Administración | Una vez al día, con o sin alimentos |
-| Duración | Continuo durante todo el tratamiento, incluida la mantención |
-
-### Precauciones
-
-- **Derrame pleural:** complicación frecuente (~20 %). Monitorizar síntomas respiratorios. Manejo: diuréticos, corticoides, reducción de dosis o suspensión temporal.
-- **Mielosupresión:** puede potenciar la citopenia de la quimioterapia. Suspender si RAN <500 o plaquetas <10.000.
-- **Prolongación del QTc:** monitorizar ECG basal y periódico.
-- **Sangrado:** vigilar en pacientes con trombocitopenia.
-- **Interacciones CYP3A4:** evitar inhibidores potentes (azoles); inductores (rifampicina, fenitoína) reducen niveles de dasatinib.
-
-### Obtención vía DAC
-
-- El dasatinib se obtiene a través del mecanismo de **Drogas de Alto Costo (DAC)**.
-- Requiere: confirmación de Ph+ por cariotipo, FISH o biología molecular; aprobación del Comité Oncológico local; solicitud a través de la plataforma DAC.
-
-## 9. Rituximab en LLA-B CD20+
-
-### Indicaciones
-
-- LLA-B con **CD20 ≥20 %** por citometría de flujo, tanto OLD como FRAIL.
-
-### Dosis y administración
-
-| Ciclo | Dosis | Día | Premedicación |
+| Estudio | Población | Esquema | Resultado |
 |---|---|---|---|
-| 1.ª administración | 375 mg/m² | Día 1 y 8 de inducción fase 1 | Paracetamol 1 g + Clorfenamina 10 mg + Hidrocortisona 100 mg EV |
-| Administraciones siguientes | 500 mg/m² | Día 1 de consolidación | Misma premedicación |
+| **EWALL-INO** (fase 2) [208] | ≥55 años (mediana 68), CD22+ | Prefase; inducción 1: vincristina, dexametasona e inotuzumab 0,8 mg/m² d1 y 0,5 mg/m² d8 y d15; inducción 2: ciclofosfamida, dexametasona e inotuzumab 0,5 mg/m² d1 y d8; consolidación y mantención de 18 meses | RC/RCp 90 %; SG a 1 año 73,2 %; 1 caso de obstrucción sinusoidal **[V-RS]** |
+| **Mini-hyper-CVD + inotuzumab ± blinatumomab** (fase 2) [209] | ≥60 años (mediana 68) | Quimioterapia atenuada; inotuzumab fraccionado y 4 ciclos de blinatumomab (tras enmienda) | SLP a 5 años 44 %; obstrucción sinusoidal 8 %; muertes por infección 10 % y por neoplasia mieloide secundaria 11 % **[V-RS]** |
 
-### Precauciones
+### 5.2 Blinatumomab en consolidación
 
-- Riesgo de **reactivación de VHB:** serología obligatoria (HBsAg, anti-HBc) antes de iniciar. Si positivo → profilaxis antiviral con entecavir.
-- **Reacción infusional:** primera infusión lenta (1 mg/ml/min); premedicar siempre.
+- **E1910** (fase 3, 30–70 años, Ph−, EMR negativa tras inducción e intensificación) [207] **[V-TF]**: SG a 3 años 85 % vs 68 % (HR 0,41) al agregar blinatumomab a la quimioterapia de consolidación.
+- En **≥55 años** el beneficio fue menor y el intervalo de confianza incluye el 1: SG 70 % vs 65 % (HR 0,66; IC 95 % 0,33–1,35) [207] **[V-TF]**.
+- Dosis: 28 µg/día durante 4 semanas por ciclo [207] **[V-TF]**.
+- Más eventos neuropsiquiátricos grado ≥3 (23 % vs 5 %) [207] **[V-TF]**.
 
-## 10. Profilaxis y medidas de soporte
+### 5.3 Rituximab (CD20+)
 
-| Medida | Detalle |
-|---|---|
-| **Profilaxis SNC** | MTX intratecal 12,5 mg × 6 dosis |
-| **Profilaxis infecciosa** | Cotrimoxazol forte L/Mi/Vi; Aciclovir 400 mg c/12 h VO; Fluconazol 200 mg/día VO |
-| **Profilaxis de SLT** | Alopurinol 300 mg/día VO; hidratación 2-3 L/día; monitorizar electrólitos, ácido úrico, función renal |
-| **Soporte transfusional** | Según criterios institucionales (Hb <7, Plt <10.000 o <20.000 con fiebre) |
-| **Factor estimulante** | Filgrastim 300 mcg/día SC si neutropenia febril o RAN <500 sostenido |
+- ELN recomienda agregarlo, con al menos 8 dosis [204] **[V-RS]**.
+- El ensayo aleatorizado que lo demostró incluyó solo pacientes de **18–59 años** [212] **[V-RS]**.
 
-## 11. Criterios de respuesta
+!!! warning "Toxicidad en mayores"
+    En la primera experiencia con inotuzumab, quimioterapia en dosis reducidas y rituximab en mayores de 63 años, la mortalidad en remisión fue 22–25 %: usar con cautela [204] **[V-RS]**.
 
-| Categoría | Definición |
-|---|---|
-| **RC (remisión completa)** | Blastos en MO <5 %, sin blastos circulantes, RAN ≥1.000, Plt ≥100.000, sin enfermedad extramedular |
-| **RCi** | Blastos <5 % pero sin recuperación hematológica completa |
-| **Refractariedad** | No RC tras 2 ciclos de inducción |
-| **Recaída** | Reaparición de blastos ≥5 % en MO o enfermedad extramedular tras RC |
-| **EMR no detectable** | <10⁻⁴ por citometría multiparamétrica o qPCR para *BCR::ABL1* |
+## 6. Profilaxis del SNC y soporte
 
-## 12. Canasta GES 2025 — Fármacos cubiertos para LLA-B
+- Profilaxis del SNC en **todos**: quimioterapia intratecal (8–15 dosis en total) y fármacos sistémicos que penetren al SNC [204] **[V-RS]**.
+- La asparaginasa, si se usa, suele iniciarse más tarde, en la consolidación [204] **[V-RS]**.
+- Profilaxis antiinfecciosa, de lisis tumoral y soporte transfusional según protocolo institucional.
 
-Desde el 1 de diciembre de 2025, la canasta GES incluye:
+## 7. Recaída o refractariedad
 
-- **Quimioterapias:** Dexametasona, Vincristina, Ciclofosfamida, Citarabina, Mercaptopurina, Metotrexato (sistémico e intratecal), Asparaginasa
-- **Anticuerpo monoclonal:** Rituximab (para CD20+)
-- **ITK:** Dasatinib (para Ph+, vía DAC)
-- **Soporte:** Alopurinol, Aciclovir, Fluconazol, Cotrimoxazol, Filgrastim (G-CSF), Mesna, Leucovorina, Paracetamol, Clorfenamina, Hidrocortisona
+| Fármaco | Ensayo (frente a quimioterapia) | Resultado |
+|---|---|---|
+| **Blinatumomab** | TOWER [210] | SG mediana 7,7 vs 4,0 meses **[V-RS]** |
+| **Inotuzumab** | INO-VATE [211] | RC/RCi 80,7 % vs 29,4 %; obstrucción sinusoidal 11 % vs 1 % **[V-RS]** |
 
-!!! tip "Comité oncológico"
-    Todo paciente con LLA-B debe ser presentado en el **Comité Oncológico** local para definir grupo (OLD vs FRAIL), estado de CD20 y Ph, y plan terapéutico correspondiente [39].
+- **Inotuzumab antes de alo-TPH:** no más de 2 ciclos, evitar doble alquilante en el acondicionamiento y vigilar el hígado [204] **[V-RS]**.
+- La recaída es una urgencia: derivar a un centro con experiencia [204] **[V-RS]**.
 
-## 13. Puntos clave para residentes e internos
+## 8. Puntos clave para residentes e internos
 
-1. **Evaluar fragilidad** con la Escala Clínica de Fragilidad (1-9): determina si el paciente es OLD (1-4) o FRAIL (5-6).
-2. **Solicitar siempre:** citometría de flujo con CD20, cariotipo, FISH y/o biología molecular para *BCR::ABL1* (Ph).
-3. **4 combinaciones posibles** según CD20 y Ph: cada una modifica el esquema base con rituximab y/o dasatinib.
-4. **Dasatinib 140 mg/día** continuo en Ph+; obtención vía DAC. Vigilar derrame pleural.
-5. **Rituximab** si CD20 ≥20 %: serología de VHB obligatoria antes de iniciar.
-6. **6 dosis de MTX intratecal** para profilaxis de SNC.
-7. **Mantención prolongada** (hasta 2,5 años): mercaptopurina diaria + metotrexato semanal.
-8. **Grupo FRAIL** usa dosis reducidas de todos los agentes; la asparaginasa se evalúa caso a caso.
+1. En un adulto mayor con LLA-B, pedir siempre *BCR::ABL1*, CD20 y CD22.
+2. Ph+: el ITK es la base; puede evitarse gran parte de la quimioterapia.
+3. Ph−: inmunoterapia con quimioterapia de baja intensidad.
+4. Profilaxis del SNC siempre.
+5. Con inotuzumab, vigilar la obstrucción sinusoidal hepática.
+6. La EMR decide el siguiente paso.
 
-## 14. Referencias de esta página
+## 9. Referencias de esta página
 
-- **[39]** Protocolo Clínico «LLA-B en Mayores de 60 Años y Frágiles», Programa de Cáncer del Adulto 2025, ANACAN/MINSAL (ver [lista](../referencias.md)).
+[39], [204] a [212]: ver la [lista completa](../referencias.md).
 
-## 15. Pendientes
+## 10. Pendientes
 
-- [ ] Datos de respuesta y SG del protocolo Oxford original en >60 años **[PV]**.
-- [ ] Inotuzumab ozogamicina y blinatumomab en LLA-B R/R: datos para futura incorporación **[PV]**.
-- [ ] Esquema de rescate institucional para refractariedad **[PV]**.
-- [ ] Seguimiento de EMR por qPCR para *BCR::ABL1* en Ph+: intervalos y umbrales **[PV]**.
+- [ ] Leer completas las recomendaciones ELN 2024 y las publicaciones de los ensayos **[PV]**.
+- [ ] Dosis y seguridad de dasatinib según ficha técnica **[PV]**.
+- [ ] Criterios de respuesta (ELN 2024, diagnóstico) **[PV]**.
+- [ ] Manejo específico del paciente frágil no candidato a inmunoterapia **[PV]**.
