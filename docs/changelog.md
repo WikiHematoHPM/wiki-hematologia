@@ -1,5 +1,10 @@
 # Registro de cambios
 
+## 2026-12-28 (39) — SMD: apuntes visuales y correcciones; algoritmo de trombocitosis
+
+- SMD: 3 apuntes visuales. Corregidos: clasificación OMS 2022 e ICC, genes y sobrevidas del IPSS-M, criterios IWG 2023, momento del trasplante, dosis de imetelstat, VERONA (cita reemplazada), eprenetapopt fase 3, cobertura GES y PMID de las referencias [63] y [64]. Nuevas referencias [214] y [215].
+- Neoplasias mieloproliferativas: algoritmo de enfoque de la trombocitosis.
+
 ## 2026-12-26 (38) — Mieloma: apuntes visuales
 - Tres apuntes visuales; se agrega en el algoritmo la condición de ≥24 meses de mantención antes de suspender daratumumab (PERSEUS).
 

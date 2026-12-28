@@ -524,4 +524,4 @@ Las referencias [87]–[96] se encuentran en la [lista de referencias](../refere
 - [ ] Desarrollar sección de trombocitopatías congénitas (Bernard-Soulier, Glanzmann, trastornos MYH9)
 - [ ] Incluir score MASCC para neutropenia febril (ambulatorio vs. hospitalario)
 - [ ] Ampliar enfoque de linfocitosis y monocitosis (no cubiertos en esta versión)
-- [ ] Agregar enfoque de trombocitosis reactiva vs. clonal (diagnóstico diferencial con TE)
+- [x] Enfoque de trombocitosis reactiva vs. clonal: ver [Neoplasias mieloproliferativas](../hemato-onco/neoplasias-mieloproliferativas.md)

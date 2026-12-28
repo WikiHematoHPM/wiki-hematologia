@@ -151,6 +151,20 @@ flowchart TD
 
 ## 5. Trombocitemia esencial (TE)
 
+### Enfoque del paciente con trombocitosis (plaquetas ≥ 450 × 10⁹/L)
+
+![Apunte visual: enfoque inicial de la trombocitosis](../img/apuntes/trombocitosis-algoritmo.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/trombocitosis-algoritmo.png){ download }
+
+!!! note "Origen del algoritmo"
+    Traducido y redibujado de «Thrombocytosis for the generalist» (la imagen no indica autoría ni año). Su contenido no se ha cotejado punto por punto contra una guía.
+
+- **No iniciar aspirina solo por la cifra**: antes hay que aclarar la causa y el riesgo de sangrado.
+- Una causa reactiva **puede coexistir** con una neoplasia mieloproliferativa.
+- Un panel negativo (*JAK2*, *CALR*, *MPL*) **no descarta** la trombocitemia esencial.
+
+
 ### 5.1 Diagnóstico (criterios OMS 2022 / ICC 2022) [59][60]
 
 | Criterio mayor | Detalle |
