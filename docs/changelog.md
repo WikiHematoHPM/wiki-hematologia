@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 2026-12-28 (40) — LMMC: corrección y apuntes visuales
+
+- Criterios OMS 2022 corregidos (requisitos y criterios de apoyo); eliminada la LMMC-0.
+- Puntajes, grupos y sobrevidas del CPSS-Mol corregidos; agregado el Mayo Molecular Model.
+- iCPSS descrito según su publicación; agregado el ensayo fase 3 DACOTA.
+- Recomendaciones EBMT 2024 para trasplante y criterios de respuesta MDS/MPN.
+- Referencias 69 y 70: PMID corregidos; 71 identificada; nuevas [216]–[220].
+- Tres apuntes visuales.
+
 ## 2026-12-28 (39) — SMD: apuntes visuales y correcciones; algoritmo de trombocitosis
 
 - SMD: 3 apuntes visuales. Corregidos: clasificación OMS 2022 e ICC, genes y sobrevidas del IPSS-M, criterios IWG 2023, momento del trasplante, dosis de imetelstat, VERONA (cita reemplazada), eprenetapopt fase 3, cobertura GES y PMID de las referencias [63] y [64]. Nuevas referencias [214] y [215].
