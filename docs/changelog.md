@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 2026-12-30 (42) — Urgencias hematológicas: verificación, correcciones y apuntes visuales
+
+- Lisis tumoral: umbral de ácido úrico ≥ 8 mg/dL; rasburicasa en alto riesgo independiente del ácido úrico; calcio solo si hay síntomas; hidratación y no alcalinización.
+- Neutropenia febril: definición con descenso esperado en 48 h; antibiótico empírico, vancomicina y antifúngico.
+- Hemorragia crítica: se agrega ácido tranexámico (trauma y posparto sí, digestiva no), umbral de fibrinógeno ≤ 1,5 g/L, metas, reversión de anticoagulantes y retiro de andexanet en EE. UU.
+- Variceal: se corrige lo atribuido a Baveno VII (no define un umbral de fibrinógeno). Se elimina una mnemotecnia sin respaldo.
+- Referencias nuevas [225]-[233] y 4 apuntes visuales.
+
 ## 2026-12-29 (41) — Neoplasias mieloproliferativas: corrección y apuntes visuales
 
 - Corregidos los identificadores (PMID o DOI) de varias referencias entre [140] y [155]; [152] y [154] sustituidas por los artículos originales; nuevas [221]–[224].
