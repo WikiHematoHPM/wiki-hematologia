@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 2026-12-29 (41) — Neoplasias mieloproliferativas: corrección y apuntes visuales
+
+- Corregidos los identificadores (PMID o DOI) de varias referencias entre [140] y [155]; [152] y [154] sustituidas por los artículos originales; nuevas [221]–[224].
+- TE: IPSET-trombosis revisado y regla diagnóstica.
+- PV: umbral para omitir la biopsia.
+- Mielofibrosis: puntajes MIPSS70+ v2.0 y candidatos a trasplante.
+- LMC: hitos y criterios de suspensión ELN 2025; asciminib en primera línea.
+- Cuatro apuntes visuales.
+
 ## 2026-12-28 (40) — LMMC: corrección y apuntes visuales
 
 - Criterios OMS 2022 corregidos (requisitos y criterios de apoyo); eliminada la LMMC-0.
