@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-30 (43) — Soporte oncohematológico: verificación, correcciones y apuntes visuales
+
+- Antieméticos: citarabina es de riesgo moderado sobre 1000 mg/m² (decía 200); tabla rehecha según MASCC/ESMO 2023.
+- Herpes: indicaciones por tratamiento (daratumumab solo en casos seleccionados) y dosis verificadas.
+- Se agregan interacciones de posaconazol con venetoclax y vincristina, dosis de G-CSF según ficha, vacunas según ECIL 7 e hiperviscosidad.
+- Referencias nuevas [234]-[240] y 3 apuntes visuales.
+
 ## 2026-12-30 (42) — Urgencias hematológicas: verificación, correcciones y apuntes visuales
 
 - Lisis tumoral: umbral de ácido úrico ≥ 8 mg/dL; rasburicasa en alto riesgo independiente del ácido úrico; calcio solo si hay síntomas; hidratación y no alcalinización.
