@@ -77,12 +77,12 @@ s+=banner(240,1,'G-CSF según riesgo de neutropenia febril'); y=280
 box(y,210,TE,'≈ 20 % o más',['Profilaxis primaria, si no hay un esquema igual de eficaz que no la requiera'],'#e8f4e9',50,620,30)
 box(y,210,'#8a6414','Menos de 20 %',['Considerar si hay alto riesgo por edad, comorbilidad o enfermedad'],'#fdf3dc',700,650,30); y+=240
 box(y,165,TE,'Dosis',['Filgrastim 5 µg/kg/día SC desde ≥ 24 h tras la quimioterapia','Pegfilgrastim 6 mg por ciclo; no entre 14 días antes y 24 h después']); y+=235
-s+=banner(y,2,'Poca inmunoglobulina'); y+=40
-box(y,180,RUST,'IgG < 4 g/L o infecciones graves o repetidas',['IgIV 0,4 g/kg cada 4 semanas, o cotrimoxazol 160/800 mg diario','RATIONAL (63 pacientes): resultados similares; no demuestra equivalencia']); y+=250
+s+=banner(y,2,'Hipogammaglobulinemia'); y+=40
+box(y,260,RUST,'IgG < 4 g/L o infecciones graves o repetidas',['IgIV 0,4 g/kg cada 4 semanas, o cotrimoxazol 160/800 mg diario','RATIONAL (63 pacientes): resultados similares; no demuestra equivalencia','Cochrane 2026: sin efecto claro en mortalidad; evidencia antigua, de certeza muy baja a baja']); y+=330
 s+=banner(y,3,'Vacunas'); y+=40
 box(y,400,TE,'Inactivadas: sí',['Influenza anual','Neumococo: conjugada y, ≥ 8 semanas después, polisacárida 23 (linfoides)','Zóster recombinante','Anti-CD20: vacunar antes; hasta 6 meses después casi no responden'],'#e8f4e9',50,620,28)
 box(y,400,RD,'Vivas: no',['Mientras haya inmunosupresión','Habitualmente ≥ 3 meses tras quimioterapia y ≥ 6 meses tras rituximab','Tampoco con ruxolitinib o ITK'],'#fdeae6',700,650,28); y+=460
-y=foot(y,'ASCO 2026 [167] · fichas FDA [236] [237] · RATIONAL [173]','ECIL 7 [169] · AGIHO 2022 [234].')
+y=foot(y,'ASCO 2026 [167] · fichas FDA [236] [237] · RATIONAL [173] · Cochrane [243]','ECIL 7 [169] · AGIHO 2022 [234].')
 out('sop-2-gcsf-vacunas',y+30)
 
 title('Soporte: náuseas y viscosidad','Antieméticos según riesgo · síndrome de hiperviscosidad')

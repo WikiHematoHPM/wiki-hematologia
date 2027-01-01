@@ -1,5 +1,9 @@
 # Registro de cambios
 
+## 2027-01-01 (45) — Soporte oncohematológico: revisión Cochrane de inmunoglobulina
+
+- Se agrega la revisión Cochrane 2026 (29 ECA) sobre inmunoglobulina profiláctica [243], con tablas y apunte visual actualizado.
+
 ## 2026-12-30 (44) — Medicina transfusional: actualización, correcciones y apuntes visuales
 
 - Plaquetas según AABB/ICTMG 2025: punción lumbar < 20 (antes 50) y CVC compresible < 10 (antes 20); sin profilaxis en autotrasplante de adultos ni aplasia.

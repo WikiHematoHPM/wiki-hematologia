@@ -1,7 +1,7 @@
 # Soporte oncohematológico
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-12-30 · **Fuentes base:** guía ASCO/IDSA 2018 de profilaxis antimicrobiana [166], guía ASCO 2026 de factores de crecimiento leucocitario [167], opinión clínica ASCO 2020 sobre virus hepatitis B [168], guías ECIL 7 de vacunación [169], guía ASCO 2020 de antieméticos [170], y ensayos pivotales de profilaxis (levofloxacino [172], posaconazol [171]) e inmunoglobulina [173]; guías AGIHO de herpes [234] y ECIL 5 de *Pneumocystis* [235]; fichas técnicas [236]-[238]; guía MASCC/ESMO 2023 de antieméticos [239]. **Alcance:** adultos con neoplasias hematológicas en tratamiento activo, fuera del trasplante alogénico (el TPH tendrá página propia).
+    **Última revisión:** 2027-01-01 · **Fuentes base:** guía ASCO/IDSA 2018 de profilaxis antimicrobiana [166], guía ASCO 2026 de factores de crecimiento leucocitario [167], opinión clínica ASCO 2020 sobre virus hepatitis B [168], guías ECIL 7 de vacunación [169], guía ASCO 2020 de antieméticos [170], y ensayos pivotales de profilaxis (levofloxacino [172], posaconazol [171]) e inmunoglobulina [173]; guías AGIHO de herpes [234] y ECIL 5 de *Pneumocystis* [235]; fichas técnicas [236]-[238]; guía MASCC/ESMO 2023 de antieméticos [239]. **Alcance:** adultos con neoplasias hematológicas en tratamiento activo, fuera del trasplante alogénico (el TPH tendrá página propia).
 
 !!! note "Qué está en otra página"
     Las **urgencias** del paciente oncohematológico —neutropenia febril, síndrome de lisis tumoral, leucostasis, CID y hemorragia crítica— están desarrolladas en [Urgencias hematológicas](../transversal/urgencias-hematologicas.md). El **soporte transfusional** (umbrales de GR y plaquetas, reacciones, aféresis) está en [Medicina transfusional](../transversal/medicina-transfusional.md). Esta página cubre la **prevención**: lo que se indica *antes* de que aparezca la complicación.
@@ -158,6 +158,31 @@ Dosis según las fichas técnicas de la FDA [236][237]. La guía ASCO 2026 [167]
 - **Inmunoglobulina vs antibióticos profilácticos:** en el ensayo de factibilidad RATIONAL (63 pacientes con hipogammaglobulinemia secundaria a neoplasia hematológica e infección recurrente/grave o IgG <4 g/L), **IgIV 0,4 g/kg cada 4 semanas** y **cotrimoxazol 160/800 mg diario** (o doxiciclina 100 mg) tuvieron tasas similares de permanencia en tratamiento a 12 meses (76 % vs 71 %) y de infección mayor [173] **[V-RS]**. Es un ensayo pequeño de factibilidad: **no demuestra equivalencia**, pero apoya que los antibióticos profilácticos son una alternativa razonable mientras hay ensayos fase 3.
 - **Indicaciones habituales de IgIV de reemplazo:** IgG baja (<4 g/L) con infecciones bacterianas recurrentes o graves pese a profilaxis antibiótica **[PV]** (umbrales y criterios exactos varían por país y financiador).
 
+### 9.1 Revisión Cochrane 2026: inmunoglobulina para prevenir infecciones
+
+Chai et al. reunieron **29 ECA (3.292 participantes)** en neoplasias hematológicas, con búsqueda hasta julio de 2025. La comparación principal es inmunoglobulina frente a placebo o atención estándar [243] **[V-RS]**.
+
+**Sin alo-TPH** (14 ECA, 927 participantes):
+
+| Desenlace | Efecto (IC 95 %) | Certeza |
+|---|---|---|
+| Mortalidad global | RR 1,47 (0,65-3,33); 4 estudios, 439 pacientes | Muy baja |
+| Infecciones clínicamente documentadas | RR 0,91 (0,78-1,06); 4 estudios, 353 pacientes | Baja |
+| Infección grave a 12 meses | RR 0,38 (0,16-0,91); **1 estudio, 42 pacientes** | Baja |
+| Eventos adversos | RR 1,99 (0,98-4,04); 3 estudios, 300 pacientes | Muy baja |
+
+**Tras alo-TPH** (15 ECA, 2.365 participantes):
+
+| Desenlace | Efecto (IC 95 %) | Certeza |
+|---|---|---|
+| Mortalidad global | RR 1,13 (0,96-1,34); 5 estudios, 560 pacientes | Muy baja |
+| Infecciones clínicamente documentadas | RR 1,00 (0,92-1,09); 2 estudios, 441 pacientes | Baja |
+| Eventos adversos | RR 2,00 (0,82-4,88); 1 estudio, 200 pacientes | Muy baja |
+| Infecciones graves | Ningún estudio las evaluó | — |
+
+!!! warning "Cómo leerla"
+    La evidencia es antigua: 24 de los 29 ensayos son anteriores al año 2000. No demuestra que la inmunoglobulina no sirva; muestra que su beneficio está **poco documentado**, sobre todo con los tratamientos actuales. Apoya indicarla de forma selectiva y reevaluar periódicamente (interpretación docente, no recomendación de la revisión) [243].
+
 ## 10. Vacunación (ECIL 7, pacientes sin trasplante) [169] **[V-RS]**
 
 - El riesgo infeccioso depende de la enfermedad (mieloide vs linfoide) y del tratamiento; algunas de estas infecciones son **prevenibles por vacuna** y la vacunación es un área frecuentemente descuidada por los hematólogos.
@@ -227,6 +252,7 @@ El manejo de urgencia está en [Urgencias hematológicas](../transversal/urgenci
 | **GIMEMA levofloxacino** (Bucaneve, *NEJM* 2005) [172] | 760 adultos con neutropenia esperada >7 días | Fiebre 65 % vs 85 %; menos bacteriemias e infecciones documentadas; mortalidad sin diferencia | Alta (ECA doble ciego) |
 | **Posaconazol vs fluconazol/itraconazol** (Cornely, *NEJM* 2007) [171] | 602 pacientes en quimioterapia de LMA/SMD | IFI 2 % vs 8 %; aspergilosis 1 % vs 7 %; mejor supervivencia | Alta (ECA) |
 | **RATIONAL** (McQuilten, *Blood Adv* 2024) [173] | 63 pacientes con hipogammaglobulinemia secundaria | IgIV vs antibióticos: permanencia en tratamiento 76 % vs 71 %; infecciones mayores similares | Baja (ensayo de factibilidad) |
+| **Cochrane 2026** (Chai) [243] | 29 ECA, 3.292 pacientes | Ig vs placebo/estándar: sin efecto claro en mortalidad; posible menor infección grave sin alo-TPH (1 estudio) | Muy baja a baja |
 | **ASCO/IDSA 2018** [166] | Revisión sistemática | Profilaxis antibacteriana/antifúngica solo en riesgo alto; antiviral VHS en inducción/alo-TPH; PJP si riesgo >3,5 % | Guía basada en evidencia |
 | **ASCO 2020 VHB** [168] | Opinión clínica provisional | Tamizaje universal con 3 marcadores; profilaxis en VHB crónico y pasado con anti-CD20/TPH | Consenso de expertos |
 | **ASCO 2026 G-CSF** [167] | 33 ECA y 16 revisiones sistemáticas | Profilaxis primaria si riesgo de NF ≈≥20 % | Guía basada en evidencia |
@@ -291,6 +317,7 @@ El manejo de urgencia está en [Urgencias hematológicas](../transversal/urgenci
 | [170] | Hesketh PJ, et al. Antieméticos, actualización ASCO. *J Clin Oncol* 2020. | Resumen |
 | [171] | Cornely OA, et al. Posaconazol vs fluconazol o itraconazol en neutropenia. *N Engl J Med* 2007. | Resumen |
 | [172] | Bucaneve G, et al. Levofloxacino para prevenir infección bacteriana en neutropenia. *N Engl J Med* 2005. | Resumen |
+| [243] | Chai KL, et al. Revisión Cochrane de inmunoglobulina en neoplasias hematológicas. *Cochrane Database Syst Rev* 2026. | Resumen |
 | [173] | McQuilten ZK, et al. Inmunoglobulina vs antibióticos profilácticos en hipogammaglobulinemia secundaria (RATIONAL). *Blood Adv* 2024. | Resumen |
 | [234] | Henze L, et al. Guía AGIHO de herpes simple y zóster. *Ann Hematol* 2022. | Texto completo (parcial) |
 | [235] | Maertens J, et al. Guía ECIL 5 de profilaxis de *Pneumocystis*. *J Antimicrob Chemother* 2016. | Resumen |
