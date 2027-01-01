@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-30 (44) — Medicina transfusional: actualización, correcciones y apuntes visuales
+
+- Plaquetas según AABB/ICTMG 2025: punción lumbar < 20 (antes 50) y CVC compresible < 10 (antes 20); sin profilaxis en autotrasplante de adultos ni aplasia.
+- ASFA: trombocitaféresis sintomática es categoría II (decía I); se agregan hiperviscosidad y anemia falciforme.
+- IAM con anemia: se agrega el ensayo MINT.
+- Referencias nuevas [241]-[242] y 4 apuntes visuales.
+
 ## 2026-12-30 (43) — Soporte oncohematológico: verificación, correcciones y apuntes visuales
 
 - Antieméticos: citarabina es de riesgo moderado sobre 1000 mg/m² (decía 200); tabla rehecha según MASCC/ESMO 2023.

@@ -1,7 +1,27 @@
 # Medicina transfusional
 
 !!! info "Ficha de la página"
-    **Última revisión:** 2026-11-12 · **Fuente base:** Carson et al. AABB 2023 (umbral GR) [106], Kaufman et al. AABB 2015 (plaquetas, procedimientos) [107], Schiffer et al. ASCO 2018 (plaquetas, oncología) [108], Connelly-Smith et al. ASFA 9.ª edición 2023 (aféresis) [109], Delaney et al. Lancet 2016 (reacciones transfusionales) [110] · **Alcance:** indicaciones y umbrales de transfusión de glóbulos rojos y plaquetas, clasificación y manejo de reacciones transfusionales, y categorías de aféresis terapéutica. La transfusión masiva en el contexto de hemorragia crítica se desarrolla en [Urgencias hematológicas](urgencias-hematologicas.md).
+    **Última revisión:** 2026-12-30 · **Fuente base:** Carson et al. AABB 2023 (umbral GR) [106], Metcalf et al. AABB/ICTMG 2025 (plaquetas) [241], Kaufman et al. AABB 2015 (dosis de plaquetas) [107], Schiffer et al. ASCO 2018 (plaquetas, oncología) [108], Connelly-Smith et al. ASFA 9.ª edición 2023 (aféresis) [109], Delaney et al. Lancet 2016 (reacciones transfusionales) [110] · **Alcance:** indicaciones y umbrales de transfusión de glóbulos rojos y plaquetas, clasificación y manejo de reacciones transfusionales, y categorías de aféresis terapéutica. La transfusión masiva en el contexto de hemorragia crítica se desarrolla en [Urgencias hematológicas](urgencias-hematologicas.md).
+
+---
+
+## Apunte visual
+
+![Apunte visual: Transfusión de glóbulos rojos](../img/apuntes/mt-1-globulos-rojos.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mt-1-globulos-rojos.png){ download }
+
+![Apunte visual: Transfusión de plaquetas](../img/apuntes/mt-2-plaquetas.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mt-2-plaquetas.png){ download }
+
+![Apunte visual: Reacciones transfusionales](../img/apuntes/mt-3-reacciones.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mt-3-reacciones.png){ download }
+
+![Apunte visual: Aféresis terapéutica](../img/apuntes/mt-4-aferesis.png){ width="660" }
+
+[Descargar en PNG](../img/apuntes/mt-4-aferesis.png){ download }
 
 ---
 
@@ -9,10 +29,10 @@
 
 1. Para adultos hospitalizados hemodinámicamente estables, la **estrategia restrictiva** (transfundir con Hb < 7 g/dL) es tan segura como la liberal y evita exposición innecesaria — incluida la mayoría de los pacientes hemato-oncológicos [106].
 2. Los umbrales de GR se ajustan por contexto: 7,5 g/dL en cirugía cardíaca, 8 g/dL en cirugía ortopédica o enfermedad cardiovascular preexistente; en cardiopatía congénita pediátrica el umbral depende de la lesión y el estado de corrección [106].
-3. El umbral plaquetario profiláctico estándar es **< 10 × 10⁹/L** en trombocitopenia hipoproliferativa inducida por quimioterapia o trasplante [107][108]. Los umbrales procedimentales (CVC, punción lumbar, cirugía mayor) son distintos y están basados en evidencia de baja calidad [107].
-4. En trasplante autólogo de precursores hematopoyéticos en centros con experiencia, es razonable **transfundir plaquetas recién al primer signo de sangrado** en lugar de profilaxis por umbral — el cambio más relevante de la actualización ASCO 2018 [108].
+3. El umbral plaquetario profiláctico estándar es **< 10 × 10⁹/L** en trombocitopenia hipoproliferativa inducida por quimioterapia o trasplante alogénico [108][241]. En procedimientos, AABB/ICTMG 2025 propone umbrales más restrictivos: punción lumbar **< 20**, CVC en sitio compresible **< 10** y cirugía mayor no neuroaxial **< 50 × 10⁹/L** [241].
+4. En trasplante autólogo de precursores hematopoyéticos en centros con experiencia, se puede **transfundir plaquetas recién al primer signo de sangrado** [108]; AABB/ICTMG 2025 recomienda no hacer profilaxis en adultos con autotrasplante ni con aplasia medular (condicional) [241].
 5. Las reacciones transfusionales se clasifican por **tiempo de aparición** (agudas < 24 h vs. tardías) y la distinción clínica más relevante en agudas graves es **TRALI vs. TACO**, que comparten disnea pero difieren en mecanismo y respuesta a diuréticos [110].
-6. La aféresis terapéutica se guía por el sistema de **categorías ASFA** (I a IV) y grados de recomendación (1A–2C); el recambio plasmático es de primera línea en PTT y la trombocitaféresis es categoría I en trombocitosis sintomática [109].
+6. La aféresis terapéutica se guía por el sistema de **categorías ASFA** (I a IV) y grados de recomendación (1A–2C); el recambio plasmático es de primera línea en PTT y la trombocitaféresis en trombocitosis sintomática es categoría II [109].
 
 ---
 
@@ -36,6 +56,8 @@ Las guías AABB 2023 se basan en 45 ensayos aleatorizados en adultos (20.599 par
 !!! note "IAM agudo"
     AABB 2023 **no emite recomendación** a favor ni en contra de un umbral específico en infarto agudo de miocardio — evidencia insuficiente [106].
 
+    **Ensayo MINT (posterior, 2023):** en 3.504 pacientes con IAM y Hb < 10 g/dL, la estrategia restrictiva (7-8 g/dL) frente a la liberal (< 10 g/dL) tuvo muerte o reinfarto a 30 días en 16,9 % vs 14,5 % (RR 1,15; IC 95 % 0,99-1,34; p = 0,07). No fue significativo, pero no se puede descartar daño con la estrategia restrictiva [242] **[V-RS]**.
+
 ### 2.2 Principio general
 
 La transfusión de GR debe considerar siempre el **contexto clínico global** y las alternativas terapéuticas disponibles antes de decidir por un paciente individual — el umbral numérico orienta, no sustituye el juicio clínico [106].
@@ -44,29 +66,34 @@ La transfusión de GR debe considerar siempre el **contexto clínico global** y 
 
 ## 3 · Transfusión de plaquetas
 
-### 3.1 Umbrales profilácticos — hipoproliferación y oncología
+### 3.1 Umbrales sin procedimiento
 
-| Indicación | Umbral | Fuente |
+| Situación (sin sangrado mayor) | Conducta | Fuerza / certeza |
 |---|---|---|
-| Trombocitopenia hipoproliferativa en hospitalizados (profilaxis general) | ≤ 10 × 10⁹/L | AABB 2015 [107] |
-| Quimioterapia (tumores sólidos y neoplasias hematológicas) | < 10 × 10⁹/L | ASCO 2018 [108] |
-| Trasplante alogénico de precursores hematopoyéticos | < 10 × 10⁹/L (profilaxis por umbral) | ASCO 2018 [108] |
-| Trasplante autólogo en adultos, centros con experiencia | **Alternativa**: transfundir al primer signo de sangrado en vez de por umbral | ASCO 2018 [108] |
-| Trasplante autólogo pediátrico | Profilaxis por umbral definido | ASCO 2018 [108] |
-| Dosis por transfusión | Hasta 1 unidad de aféresis o equivalente; dosis mayores no son más eficaces y media unidad es igualmente eficaz | AABB 2015, fuerte/calidad moderada [107] |
+| Hipoproliferativa por quimioterapia o alo-TPH | Transfundir con **< 10 × 10⁹/L** | Fuerte, alta/moderada [241] |
+| Autotrasplante en adultos | **Sin profilaxis** | Condicional, baja/muy baja [241] |
+| Aplasia medular | **Sin profilaxis** | Condicional, baja/muy baja [241] |
+| Trombocitopenia por consumo en adultos | **< 10 × 10⁹/L** | Condicional [241] |
+| Dengue sin sangrado mayor | No transfundir | Fuerte [241] |
+| Autotrasplante pediátrico | Profilaxis por umbral definido | ASCO 2018 [108] |
 
-### 3.2 Umbrales procedimentales
+- **ASCO 2018** coincide: umbral < 10 × 10⁹/L en quimioterapia y alo-TPH; en autotrasplante de adultos en centros con experiencia permite transfundir al primer signo de sangrado [108] **[V-RS]**.
+- **Dosis:** hasta 1 unidad de aféresis o equivalente; dosis mayores no son más eficaces y media unidad es igualmente eficaz [107] **[V-RS]**.
 
-| Procedimiento | Umbral sugerido | Grado |
+### 3.2 Umbrales para procedimientos (AABB/ICTMG 2025)
+
+| Procedimiento | Transfundir con | Fuerza / certeza |
 |---|---|---|
-| Colocación electiva de catéter venoso central | < 20 × 10⁹/L | Débil, calidad baja [107] |
-| Punción lumbar diagnóstica electiva | < 50 × 10⁹/L | Débil, calidad muy baja [107] |
-| Cirugía mayor electiva no neuroaxial | < 50 × 10⁹/L | Débil, calidad muy baja [107] |
-| Cirugía cardíaca con circulación extracorpórea, sin trombocitopenia | **En contra** de profilaxis de rutina; transfundir solo si hay sangrado perioperatorio con trombocitopenia o disfunción plaquetaria | Débil, calidad muy baja [107] |
-| Hemorragia intracraneal (traumática o espontánea) en terapia antiplaquetaria | Sin recomendación a favor ni en contra | Incierto, calidad muy baja [107] |
+| Punción lumbar | **< 20 × 10⁹/L** | Fuerte, alta/moderada [241] |
+| CVC en sitio anatómico compresible | **< 10 × 10⁹/L** | Condicional [241] |
+| Radiología intervencional, bajo riesgo | **< 20 × 10⁹/L** | Condicional [241] |
+| Radiología intervencional, alto riesgo | **< 50 × 10⁹/L** | Condicional [241] |
+| Cirugía mayor no neuroaxial | **< 50 × 10⁹/L** | Condicional [241] |
+| Cirugía cardiovascular sin trombocitopenia ni hemorragia mayor | No transfundir | Condicional [241] |
+| Hemorragia intracraneal no quirúrgica con plaquetas > 100 × 10⁹/L, incluso con antiagregantes | No transfundir | Condicional [241] |
 
-!!! warning "No extrapolar umbrales entre contextos"
-    El umbral de < 10 × 10⁹/L para profilaxis hipoproliferativa **no aplica** a procedimientos invasivos, y viceversa — cada contexto tiene su propia evidencia (y en general, de menor calidad para los procedimientos) [107].
+!!! warning "Qué cambió respecto de 2015"
+    La guía AABB 2015 [107] sugería < 50 × 10⁹/L para punción lumbar y < 20 × 10⁹/L para CVC. La guía 2025 los baja a < 20 y < 10 [241]. Aplica a poblaciones estudiadas; el contexto clínico (coagulopatía, fármacos, dificultad técnica) sigue pesando.
 
 ---
 
@@ -93,6 +120,8 @@ flowchart TD
 ```
 
 ### 5.2 Reacciones agudas — resumen por mecanismo
+
+Mecanismos, incidencias y manejo de esta sección no se han verificado contra el texto completo de [110] (solo existencia de la referencia y su resumen general) **[PV]**.
 
 | Reacción | Mecanismo | Incidencia aproximada | Manejo inicial |
 |---|---|---|---|
@@ -130,17 +159,22 @@ La fuerza de la recomendación (1 = fuerte, 2 = débil) se combina con la calida
 
 ### 6.2 Ejemplos relevantes para hematología
 
-| Indicación | Categoría / grado | Comentario |
+| Indicación | Categoría / grado [109] | Comentario |
 |---|---|---|
-| Trombocitaféresis en trombocitosis sintomática | I | Reduce rápidamente el recuento plaquetario en crisis sintomáticas [109] |
-| Púrpura trombocitopénica trombótica (PTT) | I (recambio plasmático) | Tratamiento de primera línea; ver [Hemostasia y trombosis § 8.1](../benigna/hemostasia-trombosis.md) |
-| Leucaféresis en hiperleucocitosis/leucostasis | III | Rol individualizado; no debe retrasar el inicio de quimioterapia definitiva — ver [Urgencias hematológicas § 3](urgencias-hematologicas.md) |
-| Recambio de GR en babesiosis grave | III, grado 2C | — |
-| Recambio plasmático en resucitación de shock por quemadura | III, grado 2B | — |
+| PTT (recambio plasmático) | **I**, 1A | Primera línea; ver [Hemostasia y trombosis § 8.1](../benigna/hemostasia-trombosis.md) |
+| Hiperviscosidad por hipergammaglobulinemia, sintomática (recambio plasmático) | **I**, 1B | Ver [Soporte oncohematológico](../hemato-onco/soporte-oncohematologico.md) |
+| Hiperviscosidad: profilaxis antes de rituximab (recambio plasmático) | **I**, 1C | — |
+| Anemia falciforme con ACV agudo (recambio de GR) | **I**, 1C | — |
+| Trombocitosis sintomática (trombocitaféresis) | **II**, 2C | Profiláctica o secundaria: III, 2C |
+| Hiperleucocitosis (leucaféresis) | **III**, 2B | No debe retrasar la citorreducción; ver [Urgencias hematológicas](urgencias-hematologicas.md) |
+| Babesiosis grave (recambio de GR) | **III**, 2C | — |
+| Shock por quemadura (recambio plasmático) | **III**, 2B | — |
+
+Categorías y grados tomados de la 9.ª edición (2023) **[V-TF]**.
 
 ### 6.3 Mecanismo y complicaciones
 
-El recambio plasmático (TPE) remueve componentes plasmáticos patogénicos (autoanticuerpos, complejos inmunes, paraproteínas, toxinas); un recambio de un volumen plasmático elimina aproximadamente 65 % de dichos componentes, reponiendo con plasma de donante o albúmina [109]. Las complicaciones incluyen fiebre, escalofríos, hipotensión, **hipocalcemia por toxicidad por citrato**, reacciones alérgicas (si se usa plasma de donante como reposición), infección y complicaciones del catéter. ASFA recomienda medir INR/TTPA/fibrinógeno antes del primer TPE y periódicamente durante el curso de tratamiento [109]. La citaféresis (p. ej. leucaféresis, trombocitaféresis) evita las complicaciones relacionadas con el líquido de reposición, ya que el plasma propio del paciente se retorna.
+El recambio plasmático (TPE) remueve componentes plasmáticos patogénicos (autoanticuerpos, complejos inmunes, paraproteínas, toxinas); un recambio de un volumen plasmático elimina aproximadamente 65 % de dichos componentes **[PV]**, reponiendo con plasma de donante o albúmina [109]. Las complicaciones incluyen fiebre, escalofríos, hipotensión, **hipocalcemia por toxicidad por citrato**, reacciones alérgicas (si se usa plasma de donante como reposición), infección y complicaciones del catéter. ASFA recomienda medir INR/TTPA/fibrinógeno antes del primer TPE y periódicamente durante el curso de tratamiento [109]. La citaféresis (p. ej. leucaféresis, trombocitaféresis) evita las complicaciones relacionadas con el líquido de reposición, ya que el plasma propio del paciente se retorna.
 
 ---
 
@@ -155,8 +189,8 @@ flowchart TD
     D -->|"GR"| E["Aplicar umbral Hb<br/>según población<br/>(AABB 2023)"]
     D -->|"Plaquetas"| F{"¿Profilaxis o<br/>procedimiento?"}
 
-    F -->|"Profilaxis<br/>hipoproliferativa"| G["< 10 × 10⁹/L"]
-    F -->|"Procedimiento<br/>(CVC, PL, cirugía)"| H["Umbral específico<br/>por procedimiento"]
+    F -->|"Profilaxis en quimioterapia<br/>o alo-TPH"| G["< 10 × 10⁹/L<br/>(autotrasplante o aplasia:<br/>sin profilaxis)"]
+    F -->|"Procedimiento"| H["CVC < 10 · PL < 20<br/>cirugía mayor < 50"]
 
     E --> I["Reevaluar tras transfusión;<br/>vigilar reacción transfusional"]
     G --> I
@@ -174,7 +208,9 @@ flowchart TD
 | Fuente | Aporte principal | Ref |
 |---|---|---|
 | Carson et al. AABB 2023 (JAMA) | Umbrales de transfusión de GR en adultos y niños, restrictivo vs. liberal | [106] |
-| Kaufman et al. AABB 2015 (Ann Intern Med) | Guía de transfusión de plaquetas: umbrales profilácticos y procedimentales | [107] |
+| Metcalf et al. AABB/ICTMG 2025 (JAMA) | Guía vigente de plaquetas: estrategia restrictiva y umbrales por procedimiento | [241] |
+| Carson et al. MINT 2023 (NEJM) | Restrictiva vs liberal en IAM con anemia | [242] |
+| Kaufman et al. AABB 2015 (Ann Intern Med) | Dosis de plaquetas; umbrales previos | [107] |
 | Schiffer et al. ASCO 2018 (JCO) | Actualización de transfusión de plaquetas en cáncer; alternativa de transfusión al primer sangrado en TAPH autólogo | [108] |
 | Connelly-Smith et al. ASFA 2023, 9.ª edición (J Clin Apher) | Sistema de categorías y grados para 166 indicaciones de aféresis terapéutica | [109] |
 | Delaney et al. 2016 (Lancet) | Revisión internacional de fisiopatología, diagnóstico y manejo de reacciones transfusionales | [110] |
@@ -195,10 +231,10 @@ flowchart TD
 !!! success "Lo esencial"
 
     1. Para la mayoría de los adultos hospitalizados estables, incluidos los hemato-oncológicos, el umbral de GR es **Hb < 7 g/dL** — no transfundas "para que se vea mejor el hemograma" [106].
-    2. El umbral plaquetario profiláctico estándar es **< 10 × 10⁹/L**, pero los umbrales de procedimiento (CVC < 20, PL y cirugía mayor < 50) son distintos y se basan en evidencia más débil [107].
-    3. En TAPH autólogo en centros con experiencia, **esperar al primer sangrado** en vez de transfundir profilácticamente por umbral es una alternativa válida — no la única opción, pero sí la novedad principal de ASCO 2018 [108].
+    2. Plaquetas: profilaxis **< 10 × 10⁹/L** en quimioterapia o alo-TPH; para procedimientos, CVC compresible < 10, punción lumbar < 20 y cirugía mayor < 50 × 10⁹/L [241].
+    3. En TAPH autólogo en centros con experiencia, **esperar al primer sangrado** en vez de transfundir profilácticamente por umbral es válido [108], y la guía 2025 recomienda no hacer profilaxis en adultos (condicional) [241].
     4. Ante disnea aguda durante o después de una transfusión, distingue **TRALI de TACO**: la respuesta a diuréticos y los factores de riesgo cardiorrenales apuntan a TACO; su ausencia, a TRALI [110].
-    5. La aféresis terapéutica no es un tratamiento único — su indicación, categoría ASFA y grado de evidencia cambian completamente según la enfermedad; el recambio plasmático en PTT es categoría I, la leucaféresis en leucostasis es categoría III [109].
+    5. La aféresis terapéutica no es un tratamiento único — su indicación, categoría ASFA y grado de evidencia cambian completamente según la enfermedad; el recambio plasmático en PTT es categoría I, la trombocitaféresis sintomática II y la leucaféresis III [109].
     6. La transfusión masiva en hemorragia crítica tiene sus propias reglas (razones de componentes, umbral de fibrinógeno) — ver [Urgencias hematológicas](urgencias-hematologicas.md).
 
 ---
@@ -213,7 +249,7 @@ flowchart TD
 ??? question "Caso 2 — Plaquetas antes de punción lumbar"
     Paciente con LLA, plaquetas 35 × 10⁹/L, se programa punción lumbar diagnóstica electiva. ¿Transfundes plaquetas antes del procedimiento?
 
-    **Respuesta**: Sí, es razonable. El umbral sugerido para punción lumbar diagnóstica electiva es plaquetas < 50 × 10⁹/L (recomendación débil, evidencia de muy baja calidad) [107]. Con 35 × 10⁹/L, está por debajo del umbral.
+    **Respuesta**: No, en principio. AABB/ICTMG 2025 recomienda transfundir antes de una punción lumbar con plaquetas < 20 × 10⁹/L [241]. Con 35 × 10⁹/L está sobre el umbral; la guía de 2015 (< 50) habría indicado transfundir [107].
 
 ??? question "Caso 3 — Disnea durante transfusión"
     Durante transfusión de 2 unidades de GR, paciente con antecedente de insuficiencia cardíaca desarrolla disnea, hipertensión y crépitos bibasales a los 90 minutos. ¿TRALI o TACO, y por qué?
@@ -229,12 +265,14 @@ flowchart TD
 
 ## 12 · Referencias
 
-Las referencias [106]–[110] se encuentran en la [lista de referencias](../referencias.md) de la wiki.
+Las referencias [106]–[110] y [241]–[242] se encuentran en la [lista de referencias](../referencias.md) de la wiki.
 
 | Cita | Descripción breve |
 |---|---|
 | [106] | Carson et al. — guías internacionales AABB 2023 de transfusión de GR (JAMA) |
 | [107] | Kaufman et al. — guía AABB 2015 de transfusión de plaquetas (Ann Intern Med) |
+| [241] | Metcalf et al. — guía AABB/ICTMG 2025 de transfusión de plaquetas (JAMA) |
+| [242] | Carson et al. — ensayo MINT: transfusión en IAM con anemia (NEJM) |
 | [108] | Schiffer et al. — actualización ASCO 2018 de transfusión de plaquetas en cáncer (JCO) |
 | [109] | Connelly-Smith et al. — guías ASFA 9.ª edición 2023 de aféresis terapéutica (J Clin Apher) |
 | [110] | Delaney et al. — revisión de reacciones transfusionales (Lancet 2016) |
@@ -248,4 +286,4 @@ Las referencias [106]–[110] se encuentran en la [lista de referencias](../refe
 - [ ] Incluir manejo de refractariedad plaquetaria y aloinmunización HLA/HPA
 - [ ] Ampliar sección de aféresis con fichas adicionales relevantes a hematología benigna (PTT atípica, enfermedad de cadenas ligeras, hiperviscosidad en macroglobulinemia de Waldenström)
 - [ ] Agregar protocolo local (Hospital Puerto Montt / red pública Chile) de solicitud y disponibilidad de componentes y aféresis
-- [ ] Verificar PMID/DOI de todas las referencias contra texto completo (actualmente verificadas por metadatos/resumen vía PubMed)
+- [ ] Verificar incidencias de reacciones transfusionales y fracción removida por recambio contra texto completo **[PV]**
