@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 2027-01-01 (44) — Revisión mensual de novedades (enero 2027)
+
+- LMA: se señala como pendiente de revisión la publicación de **2027 ELN Recommendations for AML** (Döhner et al., *Blood* 2026); no se modifican las tablas de riesgo/tratamiento vigentes (ELN 2022) a la espera de revisión del texto completo. Referencia nueva [241].
+- Anemias hemolíticas (HPN): se agrega el marco de clasificación en tres categorías y el umbral de clon ≥1 % del consenso Delphi IPIG 2026 (Calado et al., *Am J Hematol*), como complemento al consenso italiano ya citado [193]. Referencia nueva [242].
+- Mieloma: se señala como evidencia emergente la primera guía GRADE dedicada a mieloma de alto riesgo (An et al., *J Hematol Oncol* 2026) y el modelo genómico de consenso (CGS) de refinamiento de riesgo (Corona et al., *Leukemia* 2026); no se modifica el algoritmo de primera línea ni el R2-ISS vigentes. Referencias nuevas [243]–[244].
+- Se revisaron ~90 artículos acumulados en `docs/novedades.md` desde las vigilancias semanales de PubMed; el resto no cumplió los tres criterios de incorporación (relevancia + cambio material + calidad de evidencia) y se descarta sin cambios de contenido — ver detalle en el PR.
+- `docs/novedades.md` se limpia y queda con la nota de revisión mensual.
+
 ## 2026-12-30 (43) — Soporte oncohematológico: verificación, correcciones y apuntes visuales
 
 - Antieméticos: citarabina es de riesgo moderado sobre 1000 mg/m² (decía 200); tabla rehecha según MASCC/ESMO 2023.

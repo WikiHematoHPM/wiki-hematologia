@@ -48,6 +48,9 @@ La clasificación **ELN 2022** [32] **[V-RS]** actualizó las categorías de rie
 !!! warning "Cambio clave ELN 2022"
     **FLT3-ITD ya no es automáticamente adverso.** La ratio alélica (alta/baja) dejó de ser criterio; FLT3-ITD con NPM1 mutado es **intermedio** (antes era desfavorable con ratio alta). FLT3-ITD sin NPM1 también es intermedio [32] **[V-RS]**.
 
+!!! info "Próxima actualización pendiente: ELN 2027"
+    En diciembre de 2026 se publicó la nueva edición **"2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults"** (Döhner et al., *Blood* 2026) [241] **[V-RS]**, que reemplazará a ELN 2022 como referencia de esta página. Según el resumen, revisa la clasificación diagnóstica (alineada con la futura OMS-HAL6), la **estratificación de riesgo genético**, los criterios de respuesta, la integración de la **enfermedad medible residual (EMR)** en la práctica clínica y el manejo de eventos adversos de terapias dirigidas más nuevas. **[PV]** — no se modifican aquí las tablas de riesgo ELN 2022, algoritmos ni criterios de respuesta (secciones 3 y 8) porque el resumen no detalla los cambios específicos por categoría; Pablo debe revisar el texto completo para decidir qué contenido actualizar.
+
 ## 4. Tratamiento de pacientes aptos (intensivo)
 
 ### 4.1 Algoritmo de primera línea — pacientes aptos
