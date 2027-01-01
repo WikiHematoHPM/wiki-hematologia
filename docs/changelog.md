@@ -5,6 +5,7 @@
 - LMA: se señala como pendiente de revisión la publicación de **2027 ELN Recommendations for AML** (Döhner et al., *Blood* 2026); no se modifican las tablas de riesgo/tratamiento vigentes (ELN 2022) a la espera de revisión del texto completo. Referencia nueva [241].
 - Anemias hemolíticas (HPN): se agrega el marco de clasificación en tres categorías y el umbral de clon ≥1 % del consenso Delphi IPIG 2026 (Calado et al., *Am J Hematol*), como complemento al consenso italiano ya citado [193]. Referencia nueva [242].
 - Mieloma: se señala como evidencia emergente la primera guía GRADE dedicada a mieloma de alto riesgo (An et al., *J Hematol Oncol* 2026) y el modelo genómico de consenso (CGS) de refinamiento de riesgo (Corona et al., *Leukemia* 2026); no se modifica el algoritmo de primera línea ni el R2-ISS vigentes. Referencias nuevas [243]–[244].
+- Neoplasias mieloproliferativas: se agrega como evidencia emergente el ensayo de fase III **VERIFY** (rusfertide vs. placebo en PV dependiente de flebotomía); no se modifica el algoritmo ni la tabla de fármacos al no tener aprobación regulatoria reportada. Referencia nueva [245].
 - Se revisaron ~90 artículos acumulados en `docs/novedades.md` desde las vigilancias semanales de PubMed; el resto no cumplió los tres criterios de incorporación (relevancia + cambio material + calidad de evidencia) y se descarta sin cambios de contenido — ver detalle en el PR.
 - `docs/novedades.md` se limpia y queda con la nota de revisión mensual.
 
